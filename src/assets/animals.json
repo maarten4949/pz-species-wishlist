@@ -9382,7 +9382,14 @@
   },
   {
     "name": "Wētā",
-    "votes": 2,
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "The Little Barrier giant wētā",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
