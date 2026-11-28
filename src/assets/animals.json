@@ -64,14 +64,14 @@
   },
   {
     "name": "Jaguar",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Cheetah",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -85,7 +85,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -239,7 +239,7 @@
   },
   {
     "name": "American black bear",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -674,7 +674,7 @@
   },
   {
     "name": "African pygmy goat",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -765,7 +765,7 @@
   },
   {
     "name": "Domestic Sheep",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1353,7 +1353,7 @@
   },
   {
     "name": "Emperor penguin",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -1766,7 +1766,7 @@
   },
   {
     "name": "Gentoo penguin",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -1794,7 +1794,7 @@
   },
   {
     "name": "Chinstrap penguin",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2116,7 +2116,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2319,7 +2319,7 @@
   },
   {
     "name": "Lake sturgeon",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2858,7 +2858,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4888,7 +4888,7 @@
   },
   {
     "name": "Common loon",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6281,7 +6281,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6442,7 +6442,7 @@
   },
   {
     "name": "Wolverine",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6904,7 +6904,7 @@
   },
   {
     "name": "Chinook salmon",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -7359,7 +7359,7 @@
   },
   {
     "name": "Hamadryas baboon",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7744,7 +7744,7 @@
   },
   {
     "name": "Dingo",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7793,7 +7793,7 @@
   },
   {
     "name": "Tamworth Pig",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7814,7 +7814,7 @@
   },
   {
     "name": "Sussex Chicken",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8061,7 +8061,7 @@
     "name": "Jersey Cow",
     "votes": 1,
     "habitatType": "Terrestrial",
-    "animalCategory": "Mammal",
+    "animalCategory": "Mammals",
     "isReturning": false
   },
   {
@@ -8766,7 +8766,7 @@
   },
   {
     "name": "Western rockhopper penguin",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12283,6 +12283,13 @@
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "American red squirrel",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
     "isReturning": false
   }
 ]
