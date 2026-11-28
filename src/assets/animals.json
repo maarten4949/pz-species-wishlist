@@ -9452,7 +9452,7 @@
   },
   {
     "name": "Rainbow boa",
-    "votes": 1,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -11166,13 +11166,6 @@
     "isReturning": false
   },
   {
-    "name": "Rainbow boa",
-    "votes": 1,
-    "habitatType": "Exhibit",
-    "animalCategory": "Reptiles",
-    "isReturning": false
-  },
-  {
     "name": "Rosy boa",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -12335,7 +12328,7 @@
     "isReturning": false
   },
   {
-    "name": "Fried egg jellyfish",
+    "name": "  egg jellyfish",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
