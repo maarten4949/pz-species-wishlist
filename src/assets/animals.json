@@ -1962,7 +1962,7 @@
   },
   {
     "name": "Blue spotted ribbontail ray",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8777,13 +8777,6 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
-  },
-  {
-    "name": "Bluespotted ribbontail ray",
-    "votes": 1,
-    "habitatType": "Aquarium",
-    "animalCategory": "Fish",
-    "isReturning": false
   },
   {
     "name": "Radiated tortoise",
