@@ -1723,13 +1723,6 @@
     "isReturning": false
   },
   {
-    "name": "Vulturine guineafowl",
-    "votes": 1,
-    "habitatType": "Terrestrial",
-    "animalCategory": "Birds",
-    "isReturning": false
-  },
-  {
     "name": "Olive egger chicken",
     "votes": 0,
     "habitatType": "Terrestrial",
@@ -8472,7 +8465,7 @@
   },
   {
     "name": "Vulturine Guinea Fowl",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
