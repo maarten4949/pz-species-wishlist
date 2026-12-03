@@ -1773,7 +1773,7 @@
   },
   {
     "name": "Northern rockhopper penguin",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6211,7 +6211,7 @@
   },
   {
     "name": "Asian water monitor",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -7177,7 +7177,7 @@
   },
   {
     "name": "Coquerel's Sifaka",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7793,7 +7793,7 @@
   },
   {
     "name": "Alpine Goat",
-    "votes": 4,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8759,7 +8759,7 @@
   },
   {
     "name": "Western rockhopper penguin",
-    "votes": 10,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
