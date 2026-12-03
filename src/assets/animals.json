@@ -3138,7 +3138,7 @@
   },
   {
     "name": "Thorny devil",
-    "votes": 5,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4853,7 +4853,7 @@
   },
   {
     "name": "Brown pelican",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5238,7 +5238,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 85,
+    "votes": 84,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5707,7 +5707,7 @@
   },
   {
     "name": "Ross's turaco",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6960,7 +6960,7 @@
   },
   {
     "name": "Texas Horned Lizard",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -7471,7 +7471,7 @@
   },
   {
     "name": "West Indian Ocean coelacanth",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9333,7 +9333,7 @@
   },
   {
     "name": "Barred Owl",
-    "votes": 4,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9354,7 +9354,7 @@
   },
   {
     "name": "Titan triggerfish",
-    "votes": 1,
+    "votes": 0,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9368,14 +9368,14 @@
   },
   {
     "name": "Wētā",
-    "votes": 1,
+    "votes": 0,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
   {
     "name": "The Little Barrier giant wētā",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
