@@ -65,7 +65,9 @@ const activeFilters = ref({
     habitatTypeFilters: "",
     animalCategoryFilters: "",
     returningAnimalsFilter: "ALL",
-    dlcPackFilter: "",
+  dlcPackFilter: "",
+  isPercentage: "NUM",
+
 });
 
 onMounted(async () => {

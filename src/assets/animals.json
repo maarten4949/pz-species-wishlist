@@ -70,13 +70,6 @@
     "isReturning": true
   },
   {
-    "name": "Cheetah",
-    "votes": 99,
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": true
-  },
-  {
     "name": "Spectacled Bear",
     "votes": 28,
     "habitatType": "Terrestrial",
