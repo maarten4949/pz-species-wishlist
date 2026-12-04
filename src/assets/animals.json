@@ -2780,6 +2780,13 @@
     "isReturning": false
   },
   {
+    "name": "Type B Killer Whale",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Pacific white-sided dolphin",
     "votes": 27,
     "habitatType": "Aquarium",
