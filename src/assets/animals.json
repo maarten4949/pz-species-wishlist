@@ -2081,7 +2081,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2102,7 +2102,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2123,7 +2123,7 @@
   },
   {
     "name": "American paddlefish",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2361,7 +2361,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3432,7 +3432,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3705,7 +3705,7 @@
   },
   {
     "name": "Spotted garden eel",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -6953,7 +6953,7 @@
   },
   {
     "name": "Basking Shark",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -7275,7 +7275,7 @@
   },
   {
     "name": "Giant cuttlefish",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -8066,7 +8066,7 @@
   },
   {
     "name": "Splitfin Flashlight Fish",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8409,7 +8409,7 @@
   },
   {
     "name": "Long-spine porcupinefish",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
