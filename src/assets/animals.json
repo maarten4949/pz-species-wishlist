@@ -8711,21 +8711,21 @@
   {
     "name": "Ochre sea star",
     "votes": 1,
-    "habitatType": "Aquarium",
+    "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
   {
     "name": "Sunflower sea star",
     "votes": 3,
-    "habitatType": "Aquarium",
+    "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
   {
     "name": "Chocolate chip sea star",
     "votes": 1,
-    "habitatType": "Aquarium",
+    "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
