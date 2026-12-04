@@ -64,7 +64,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -78,7 +78,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 101,
+    "votes": 102,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -127,7 +127,7 @@
   },
   {
     "name": "European Wildcat",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -169,7 +169,7 @@
   },
   {
     "name": "Serval",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1801,7 +1801,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -1997,7 +1997,7 @@
   },
   {
     "name": "Great white shark",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2081,7 +2081,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2732,14 +2732,14 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Beluga",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2774,7 +2774,7 @@
   },
   {
     "name": "Orca",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3432,7 +3432,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4671,7 +4671,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6302,7 +6302,7 @@
   },
   {
     "name": "Ocelot",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6344,7 +6344,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7156,7 +7156,7 @@
   },
   {
     "name": "Clouded leopard",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8577,7 +8577,7 @@
   },
   {
     "name": "Caracal",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8689,7 +8689,7 @@
   },
   {
     "name": "Pallas's cat",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
