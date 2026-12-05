@@ -39,9 +39,13 @@ const getVotes = (animal) => {
             <div class = "title-container">
                 <h2 class= "animal-name">{{animal.name}}</h2>
                 <div class= "subtitle">
-                    <span class="animal-habitat">{{animal.habitatType}}</span>
-                    <span class="animal-category">{{animal.animalCategory}} {{animal.animalSubCategory ? " - " + animal.animalSubCategory : ""}}</span>
+                    <span class="animal-habitat">{{animal.habitatType}} -</span>
+                    <span class="animal-category">{{animal.animalCategory}}{{animal.animalSubCategory ? " - " + animal.animalSubCategory : ""}}</span>
                 </div>
+                <div class= "subtitle">
+                    <span class="">{{animal.releaseDate}}</span>
+                </div>
+
                 <div class="dlc">
                     {{animal.dlc}}
                 </div>

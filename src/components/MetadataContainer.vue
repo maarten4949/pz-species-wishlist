@@ -9,7 +9,7 @@ const props = defineProps({
 <template>
     <div class="metadata-container">
         <span class="animal-count">{{animalCount}} animals</span>
-        <span class="total-votes">{{totalVotes}} votes ({{ props.totalPeople }} people)</span>
+        <span class="total-votes">{{totalVotes}} votes {{ props.totalPeople ? "(" + props.totalPeople + " people)" : ""}}</span>
     </div>
 </template>
 <style>
