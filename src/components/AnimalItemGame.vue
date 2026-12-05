@@ -9,6 +9,9 @@ const getRank = (animal) => {
   console.log("rank", rank)
   return rank;
 }
+const getVotes = (animal) => {
+  return activeFilters.value.isPercentage == "NUM" ? animal.votes : animal.percentageVotes;
+}
 </script>
 
 <template>
@@ -46,7 +49,7 @@ const getRank = (animal) => {
 
 
     </div>
-    <span class="votes">{{animal.votes}}</span>
+    <span class="votes">{{getVotes(animal)}}</span>
      </div>
 </div>
 
