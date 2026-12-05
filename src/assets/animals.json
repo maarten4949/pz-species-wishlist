@@ -5364,7 +5364,7 @@
   },
   {
     "name": "Common raven",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8801,7 +8801,7 @@
   },
   {
     "name": "American Crow",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9886,7 +9886,7 @@
   },
   {
     "name": "Blue whale",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
