@@ -64,7 +64,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -176,7 +176,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2081,7 +2081,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2774,7 +2774,7 @@
   },
   {
     "name": "Orca",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4188,7 +4188,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4636,7 +4636,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 61,
+    "votes": 62,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6253,7 +6253,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6379,7 +6379,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -6435,7 +6435,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9613,7 +9613,7 @@
   },
   {
     "name": "Arctic wolf",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
