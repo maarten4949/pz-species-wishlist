@@ -57,7 +57,7 @@
   },
   {
     "name": "Moose",
-    "votes": 73,
+    "votes": 74,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -660,7 +660,7 @@
   },
   {
     "name": "African forest buffalo",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -863,7 +863,7 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2004,7 +2004,7 @@
   },
   {
     "name": "Great white shark",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2718,7 +2718,7 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2781,7 +2781,7 @@
   },
   {
     "name": "Orca",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3089,7 +3089,7 @@
   },
   {
     "name": "Marine iguana",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4216,7 +4216,7 @@
   },
   {
     "name": "Leopard gecko",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4419,7 +4419,7 @@
   },
   {
     "name": "Fiery-throated hummingbird",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Exhibit",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4531,7 +4531,7 @@
   },
   {
     "name": "Andean condor",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4545,7 +4545,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4720,7 +4720,7 @@
   },
   {
     "name": "Crested caracara",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5035,7 +5035,7 @@
   },
   {
     "name": "Great white pelican",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6386,7 +6386,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7491,6 +7491,13 @@
     "isReturning": false
   },
   {
+    "name": "Southern right whale",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Snowflake moray eel",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -8325,7 +8332,7 @@
   },
   {
     "name": "Narwhal",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9935,7 +9942,7 @@
   },
   {
     "name": "Blue whale",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10838,7 +10845,7 @@
   },
   {
     "name": "Humpback Whale",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11279,7 +11286,7 @@
   },
   {
     "name": "Common silky anteater",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12398,6 +12405,13 @@
     "isReturning": false
   },
   {
+    "name": "Black-faced ibis",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Siberian flying squirrel",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -12597,6 +12611,20 @@
     "name": "Giant squid",
     "votes": 1,
     "habitatType": "Aquarium",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Monito del monte",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Darwin's beetle",
+    "votes": 1,
+    "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   }
