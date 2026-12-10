@@ -22,7 +22,7 @@
   },
   {
     "name": "Giant otter",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -176,7 +176,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 73,
+    "votes": 74,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -211,7 +211,7 @@
   },
   {
     "name": "Steller sea lion",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1759,7 +1759,7 @@
   },
   {
     "name": "Gentoo penguin",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -1808,7 +1808,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5196,7 +5196,7 @@
   },
   {
     "name": "Rainbow lorikeet",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5238,7 +5238,7 @@
   },
   {
     "name": "Red and green macaw",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6183,7 +6183,7 @@
   },
   {
     "name": "White-faced saki",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6491,7 +6491,7 @@
   },
   {
     "name": "Pygmy hippopotamus",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9753,6 +9753,13 @@
   },
   {
     "name": "Lesser Devil Ray",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Giant Devil Ray",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
