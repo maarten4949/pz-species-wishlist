@@ -72,9 +72,9 @@ import animalsJson from "../assets/animals.json";
 import prevAnimalsJson from "../assets/prev-animals.json";
 import prevPrevAnimalsJson from "../assets/prev-prev-animals.json";
 // variable definition
-const totalPeople = 275;
-const prevTotalPeople = 264;
-const prevPrevTotalPeople = 238;
+const totalPeople = 289;
+const prevTotalPeople = 275;
+const prevPrevTotalPeople = 264;
 const animals = ref(structuredClone(animalsJson));
 const prevanimals = ref(structuredClone(prevAnimalsJson));
 const prevPrevAnimals = ref(structuredClone(prevPrevAnimalsJson));
