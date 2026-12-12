@@ -246,7 +246,7 @@
   },
   {
     "name": "Kodiak brown bear",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -429,7 +429,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 94,
+    "votes": 95,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -968,7 +968,7 @@
   },
   {
     "name": "Red-rumped agouti",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2151,7 +2151,7 @@
   },
   {
     "name": "Alligator gar",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2172,7 +2172,7 @@
   },
   {
     "name": "Asian arowana",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2200,7 +2200,7 @@
   },
   {
     "name": "Cardinal tetra",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2487,7 +2487,7 @@
   },
   {
     "name": "Murray cod",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2662,7 +2662,7 @@
   },
   {
     "name": "Moorish idol",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2781,14 +2781,14 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Beluga",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2823,7 +2823,7 @@
   },
   {
     "name": "Orca",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3194,7 +3194,7 @@
   },
   {
     "name": "Roti Island snake-necked turtle",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4720,7 +4720,7 @@
   },
   {
     "name": "African fish eagle",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4783,7 +4783,7 @@
   },
   {
     "name": "Osprey",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4811,7 +4811,7 @@
   },
   {
     "name": "American kestrel",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5098,7 +5098,7 @@
   },
   {
     "name": "Great cormorant",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5525,7 +5525,7 @@
   },
   {
     "name": "Himalayan monal",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6183,7 +6183,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6323,14 +6323,14 @@
   },
   {
     "name": "Greater Amberjack",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Hogfish",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -6470,7 +6470,7 @@
   },
   {
     "name": "Alpine Ibex",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6568,7 +6568,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7261,14 +7261,14 @@
   },
   {
     "name": "Golden takin",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Dama gazelle",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7534,7 +7534,7 @@
   },
   {
     "name": "Mangrove Snapper",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -7723,7 +7723,7 @@
   },
   {
     "name": "Dall sheep",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7912,7 +7912,7 @@
   },
   {
     "name": "Bengal Tiger",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8073,7 +8073,7 @@
   },
   {
     "name": "Asiatic black bear",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8675,7 +8675,7 @@
   },
   {
     "name": "Japanese angel shark",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9648,7 +9648,7 @@
   },
   {
     "name": "Dragon Snake",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -11167,7 +11167,7 @@
   },
   {
     "name": "Great basin gopher snake",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -12630,7 +12630,7 @@
   },
   {
     "name": "Timber rattlesnake",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
