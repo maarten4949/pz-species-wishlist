@@ -105,6 +105,13 @@
     "isReturning": false
   },
   {
+    "name": "Tsushima leopard cat",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Asian golden cat",
     "votes": 13,
     "habitatType": "Terrestrial",
@@ -317,7 +324,7 @@
   },
   {
     "name": "Banded Civet",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -394,7 +401,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1549,7 +1556,7 @@
   },
   {
     "name": "Brazilian porcupine",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1605,7 +1612,7 @@
   },
   {
     "name": "False gharial",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -1745,14 +1752,14 @@
   },
   {
     "name": "Kakapo",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Kagu",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2025,7 +2032,7 @@
   },
   {
     "name": "Horn shark",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2431,7 +2438,7 @@
   },
   {
     "name": "Australian lungfish",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2606,7 +2613,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3061,7 +3068,7 @@
   },
   {
     "name": "Northern White-lipped Python",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3250,7 +3257,7 @@
   },
   {
     "name": "Slipper lobster",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3404,7 +3411,7 @@
   },
   {
     "name": "Hairy-headed leafcutter ant",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3817,7 +3824,7 @@
   },
   {
     "name": "Chinese giant salamander",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4202,7 +4209,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4265,7 +4272,7 @@
   },
   {
     "name": "Parson's chameleon",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5056,7 +5063,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5161,7 +5168,7 @@
   },
   {
     "name": "Kea",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5308,7 +5315,7 @@
   },
   {
     "name": "Great argus",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5427,6 +5434,13 @@
   },
   {
     "name": "Greater bird of paradise",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Lesser bird of paradise",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -5609,7 +5623,7 @@
   },
   {
     "name": "Greater roadrunner",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6155,7 +6169,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6596,7 +6610,7 @@
   },
   {
     "name": "Japanese giant flying squirrel",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -7107,7 +7121,7 @@
   },
   {
     "name": "Violet turaco",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7254,7 +7268,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8184,6 +8198,13 @@
     "isReturning": false
   },
   {
+    "name": "White-striped dorcopsis",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Agile Wallaby",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -8458,7 +8479,7 @@
   },
   {
     "name": "Capuchinbird",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8969,7 +8990,7 @@
   },
   {
     "name": "Common Eider",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9291,7 +9312,7 @@
   },
   {
     "name": "Greater Siren",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -9445,7 +9466,7 @@
   },
   {
     "name": "The Little Barrier giant wētā",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -10110,7 +10131,7 @@
   },
   {
     "name": "Prevost's Squirrel",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12633,6 +12654,132 @@
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Potter wasp",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "ambush bug",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "horrid king assassin bug",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "African giant millipede",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Darwin's bark spider",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Jerusalem cricket",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Red siskin",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "New Zealand kākā",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Woolly monkey",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Stump-tailed macaque",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "frogmouth catfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Tiger shovelnose catfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Sea Robin",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Japanese prickleback",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Malaysian giant turtle",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+  {
+    "name": "Elephant trunk snake",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+  {
+    "name": "Arboreal salamander",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Javan tubercle snake",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
     "isReturning": false
   }
 ]
