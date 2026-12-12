@@ -2123,7 +2123,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 107,
+    "votes": 108,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2760,7 +2760,7 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2781,14 +2781,14 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Beluga",
-    "votes": 85,
+    "votes": 86,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2823,7 +2823,7 @@
   },
   {
     "name": "Orca",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4699,7 +4699,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4755,7 +4755,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5056,7 +5056,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6281,7 +6281,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -6372,7 +6372,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 73,
+    "votes": 74,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
