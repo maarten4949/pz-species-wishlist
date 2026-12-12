@@ -10886,13 +10886,6 @@
     "isReturning": false
   },
   {
-    "name": "Blue glaucus",
-    "votes": 1,
-    "habitatType": "Exhibit",
-    "animalCategory": "Invertebrates",
-    "isReturning": false
-  },
-  {
     "name": "Marbled polecat",
     "votes": 2,
     "habitatType": "Terrestrial",
@@ -13064,10 +13057,11 @@
   },
   {
     "name": "blue sea dragon",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["blue glaucus"]
   },
   {
     "name": "Vampire squid",
