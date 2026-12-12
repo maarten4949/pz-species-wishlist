@@ -464,7 +464,7 @@
   },
   {
     "name": "Aye-Aye",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -604,7 +604,7 @@
   },
   {
     "name": "Pygmy Slow loris",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4496,7 +4496,7 @@
   },
   {
     "name": "Naked mole rat",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5196,7 +5196,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5238,7 +5238,7 @@
   },
   {
     "name": "Palm cockatoo",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6505,14 +6505,14 @@
   },
   {
     "name": "Mandrill",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Platypus",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6918,7 +6918,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7345,7 +7345,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -13067,6 +13067,13 @@
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "West African potto",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
     "isReturning": false
   }
 ]
