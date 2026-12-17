@@ -3,6 +3,7 @@ import "../styles/global.css";
 import { Font } from "astro:assets";
 import Footer from "../components/Footer.astro";
 import Navbar from "../components/Navbar.astro";
+import FAQ from "../components/FAQ.vue";
 const { active } = Astro.props;
 ---
 
@@ -35,6 +36,7 @@ const { active } = Astro.props;
                         <a
                             class="nav-button"
                             href="https://discord.com/channels/1233371459993469028/1559232288410042551"
+                            target="_blank"
                         >
                             Vote here
                         </a>
@@ -42,6 +44,7 @@ const { active } = Astro.props;
                 </div>
             </div>
             <slot />
+            <FAQ />
         </main>
         <Footer />
     </body>
