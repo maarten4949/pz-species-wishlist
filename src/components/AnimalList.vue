@@ -96,7 +96,6 @@ const activeFilters = ref({
     returningAnimalsFilter: "ALL",
     isPercentage: "NUM",
 });
-
 try {
     animalsWithVotes.value = removeAnimalsWithNoVotes(animals.value);
     animalCategories.value = getAnimalCategories(animals.value);
@@ -108,22 +107,22 @@ try {
 
     prevanimals.value.sort(compareAnimals);
     prevanimals.value.forEach((animal, index) => {
-      animal.rank = index + 1;
-      const prevPrevAnimalLookup = prevPrevAnimals.value.find(
-          (prevPrevAnimal) => prevPrevAnimal.name === animal.name,
-      );
-      if (prevPrevAnimalLookup?.votes == 0) {
-          animal.rankDifference = undefined;
-          animal.voteDifference = undefined;
-          animal.prevVotes = undefined;
-      } else {
-          animal.rankDifference = prevPrevAnimalLookup?.rank - animal.rank;
-          animal.voteDifference = animal.votes - prevPrevAnimalLookup?.votes;
-          animal.prevVotes = prevPrevAnimalLookup?.votes;
-          animal.percentageVoteDifference =
-              (animal.votes / prevTotalPeople) * 100 -
-              (animal.prevVotes / prevPrevTotalPeople) * 100;
-      }
+        animal.rank = index + 1;
+        const prevPrevAnimalLookup = prevPrevAnimals.value.find(
+            (prevPrevAnimal) => prevPrevAnimal.name === animal.name,
+        );
+        if (prevPrevAnimalLookup?.votes == 0) {
+            animal.rankDifference = undefined;
+            animal.voteDifference = undefined;
+            animal.prevVotes = undefined;
+        } else {
+            animal.rankDifference = prevPrevAnimalLookup?.rank - animal.rank;
+            animal.voteDifference = animal.votes - prevPrevAnimalLookup?.votes;
+            animal.prevVotes = prevPrevAnimalLookup?.votes;
+            animal.percentageVoteDifference =
+                (animal.votes / prevTotalPeople) * 100 -
+                (animal.prevVotes / prevPrevTotalPeople) * 100;
+        }
     });
 
     animals.value.sort(compareAnimals);
@@ -152,19 +151,30 @@ try {
     console.error("Failed to load animal data:", err);
     errorMessage.value = "Failed to load animal data.";
 }
-watch(() => activeFilters.value.animalCategoryFilters, () => resetCurrentPage());
-watch(() => activeFilters.value.habitatTypeFilters, () => resetCurrentPage());
-watch(() => activeFilters.value.sortDropdown, () => resetCurrentPage());
-watch(() => activeFilters.value.returningAnimalsFilter, () => resetCurrentPage());
+watch(
+    () => activeFilters.value.animalCategoryFilters,
+    () => resetCurrentPage(),
+);
+watch(
+    () => activeFilters.value.habitatTypeFilters,
+    () => resetCurrentPage(),
+);
+watch(
+    () => activeFilters.value.sortDropdown,
+    () => resetCurrentPage(),
+);
+watch(
+    () => activeFilters.value.returningAnimalsFilter,
+    () => resetCurrentPage(),
+);
 
 const resetCurrentPage = () => {
-  console.log("resetting current page");
+    console.log("resetting current page");
     currentPage.value = 1;
 };
 const filteredAnimals = computed(() => {
     let animalsFiltered = removeAnimalsWithNoVotes(animals.value);
-  let prevAnimalsFiltered = removeAnimalsWithNoVotes(prevanimals.value);
-  // let prevPrevAnimalsFiltered = removeAnimalsWithNoVotes(prevPrevAnimals.value);
+    let prevAnimalsFiltered = removeAnimalsWithNoVotes(prevanimals.value);
 
     ({ animalsFiltered, prevAnimalsFiltered } = filterAnimalsSearch(
         searchInput.value,
@@ -188,8 +198,6 @@ const filteredAnimals = computed(() => {
     ));
     const isPercentage =
         activeFilters.value.isPercentage == "PER" ? true : false;
-    // console.log("animalsFiltered before sort: ", animalsFiltered)
-    // console.log("prevanimalsFiltered before sort: ", prevAnimalsFiltered)
     animalsFiltered = sortAnimals(
         activeFilters.value.sortDropdown,
         animalsFiltered,
@@ -202,20 +210,22 @@ const filteredAnimals = computed(() => {
     );
 
     animalCount.value = animalsFiltered.length;
-    console.log("animalsFiltered before relative rank: ", animalsFiltered)
-    console.log("prevanimalsFiltered before relative rank: ", prevAnimalsFiltered)
+    console.log("animalsFiltered before relative rank: ", animalsFiltered);
+    console.log(
+        "prevanimalsFiltered before relative rank: ",
+        prevAnimalsFiltered,
+    );
     animalsFiltered = calculateRelativeRank(
         animalsFiltered,
         prevAnimalsFiltered,
     );
-    // console.log("animalsFiltered after relative rank: ", animalsFiltered)
-    // console.log("prevanimalsFiltered after relative rank: ", prevAnimalsFiltered)
 
     animalsFiltered = animalsFiltered.slice(
         (currentPage.value - 1) * pageSize.value,
         currentPage.value * pageSize.value,
     );
     console.log(animalsFiltered);
+
     return animalsFiltered;
 });
 </script>
