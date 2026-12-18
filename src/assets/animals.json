@@ -64,7 +64,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -912,7 +912,7 @@
   },
   {
     "name": "Sumatran rhinoceros",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2769,21 +2769,21 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Ganges river dolphin",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Indus river dolphin",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2832,7 +2832,7 @@
   },
   {
     "name": "Orca",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -6989,7 +6989,7 @@
   },
   {
     "name": "Southern white rhinoceros",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7934,7 +7934,7 @@
   },
   {
     "name": "Bornean Orangutan",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -13289,6 +13289,20 @@
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Asiatic cheetah",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Persian leopard",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
     "isReturning": false
   }
 ]
