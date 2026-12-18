@@ -1059,7 +1059,7 @@
   },
   {
     "name": "Southern elephant seal",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1452,7 +1452,7 @@
   },
   {
     "name": "Virginia opossum",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3431,7 +3431,7 @@
   },
   {
     "name": "Giant isopod",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3796,7 +3796,7 @@
   },
   {
     "name": "Spotted garden eel",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4498,7 +4498,7 @@
   },
   {
     "name": "Fiery-throated hummingbird",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5124,7 +5124,7 @@
   },
   {
     "name": "Great cormorant",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6241,7 +6241,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 115,
+    "votes": 116,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6544,7 +6544,7 @@
   },
   {
     "name": "Brown-throated sloth",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6992,7 +6992,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7412,7 +7412,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8479,7 +8479,7 @@
   },
   {
     "name": "Warty Comb Jelly",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -9417,7 +9417,7 @@
   },
   {
     "name": "Laysan Albatross",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12015,7 +12015,7 @@
   },
   {
     "name": "Goblin shark",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -13365,6 +13365,20 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "elephantfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Black oystercatcher",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
     "isReturning": false
   }
 ]
