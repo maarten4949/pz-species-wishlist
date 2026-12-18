@@ -50,7 +50,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -127,7 +127,7 @@
   },
   {
     "name": "Black-footed cat",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -234,7 +234,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -361,7 +361,7 @@
   },
   {
     "name": "Common genet",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -432,14 +432,14 @@
   },
   {
     "name": "Sea otter",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "North American river otter",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -610,7 +610,7 @@
   },
   {
     "name": "Pygmy Slow loris",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -996,7 +996,7 @@
   },
   {
     "name": "Patagonian mara",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1192,7 +1192,7 @@
   },
   {
     "name": "Pygmy marmoset",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1409,10 +1409,11 @@
   },
   {
     "name": "Black and rufous sengi",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Black and rufous elephant shrew"]
   },
   {
     "name": "Domestic rabbit",
@@ -1423,7 +1424,7 @@
   },
   {
     "name": "European hedgehog",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1444,13 +1445,13 @@
   },
   {
     "name": "Virginia opossum",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
-    "name": "Water opposum",
+    "name": "Water opossum",
     "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -1465,7 +1466,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1473,7 +1474,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1571,7 +1572,7 @@
   },
   {
     "name": "Eurasian red squirrel",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2797,7 +2798,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3274,7 +3275,7 @@
   },
   {
     "name": "American pika",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4516,7 +4517,7 @@
   },
   {
     "name": "Linnaeus' two-toed sloth",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -6364,7 +6365,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6399,14 +6400,14 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 77,
+    "votes": 78,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Common wombat",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6462,7 +6463,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 56,
+    "votes": 57,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6527,7 +6528,7 @@
   },
   {
     "name": "Koala",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6541,7 +6542,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 55,
+    "votes": 56,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6555,7 +6556,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6590,7 +6591,7 @@
   },
   {
     "name": "Pygmy hippopotamus",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6695,7 +6696,7 @@
   },
   {
     "name": "Japanese dwarf flying squirrel",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -6744,7 +6745,7 @@
   },
   {
     "name": "Eastern quoll",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -6765,7 +6766,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6821,7 +6822,7 @@
   },
   {
     "name": "Quokka",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7500,7 +7501,7 @@
   },
   {
     "name": "Brazilian guinea pig",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -7885,7 +7886,7 @@
   },
   {
     "name": "European mink",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8461,7 +8462,7 @@
   },
   {
     "name": "Gray fox",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9014,7 +9015,7 @@
   },
   {
     "name": "Kirk's dik-dik",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9602,7 +9603,7 @@
   },
   {
     "name": "Resplendent quetzal",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9819,10 +9820,11 @@
   },
   {
     "name": "Japanese raccoon dog",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": true,
+    "alternativeNames":["tanuki"]
   },
   {
     "name": "Madagascar fish eagle",
@@ -11023,7 +11025,7 @@
   },
   {
     "name": "Stoat",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11499,7 +11501,7 @@
   },
   {
     "name": "Chevrotain",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12661,7 +12663,7 @@
   },
   {
     "name": "Siberian flying squirrel",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -13237,7 +13239,7 @@
   },
   {
     "name": "Rusty-spotted cat",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -13307,6 +13309,13 @@
   },
   {
     "name": "Persian leopard",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Alaotran gentle lemur",
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
