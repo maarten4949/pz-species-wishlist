@@ -5315,10 +5315,11 @@
   },
   {
     "name": "Sulphur crested cockatoo",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Sulphur-Crested Cockatoo"]
   },
   {
     "name": "Yellow-headed amazon",
