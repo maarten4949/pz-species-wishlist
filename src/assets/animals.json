@@ -64,7 +64,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -78,7 +78,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 124,
+    "votes": 125,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -248,7 +248,7 @@
   },
   {
     "name": "Kodiak brown bear",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -439,7 +439,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2140,7 +2140,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 115,
+    "votes": 116,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2807,7 +2807,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3522,7 +3522,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5328,10 +5328,11 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Blue macaw"]
   },
   {
     "name": "Scarlet macaw",
@@ -6430,7 +6431,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6558,7 +6559,7 @@
   },
   {
     "name": "Koala",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6985,7 +6986,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7363,7 +7364,7 @@
   },
   {
     "name": "Clouded leopard",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7980,7 +7981,7 @@
   },
   {
     "name": "Bengal Tiger",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7994,7 +7995,7 @@
   },
   {
     "name": "Siberian Tiger",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11539,10 +11540,11 @@
   },
   {
     "name": "Common silky anteater",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Tamanduaí"]
   },
   {
     "name": "Kitti’s hog-nosed bat",
