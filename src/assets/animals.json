@@ -57,7 +57,7 @@
   },
   {
     "name": "Moose",
-    "votes": 86,
+    "votes": 87,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -184,7 +184,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -367,6 +367,13 @@
     "isReturning": false
   },
   {
+    "name": "Giant Forest Genet",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Dwarf mongoose",
     "votes": 2,
     "habitatType": "Terrestrial",
@@ -389,14 +396,14 @@
   },
   {
     "name": "Masked palm civet",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "European pine marten",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -446,7 +453,7 @@
   },
   {
     "name": "White-nosed coati",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -961,7 +968,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1565,7 +1572,7 @@
   },
   {
     "name": "Northern tamandua",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1579,10 +1586,11 @@
   },
   {
     "name": "Brazilian porcupine",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Prehensile-tailed porcupine"]
   },
   {
     "name": "European polecat",
@@ -1845,7 +1853,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2132,7 +2140,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5475,6 +5483,13 @@
     "isReturning": false
   },
   {
+    "name": "Pied kingfisher",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "European robin",
     "votes": 1,
     "habitatType": "Aviary",
@@ -5574,7 +5589,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5799,6 +5814,20 @@
   },
   {
     "name": "Oriental Pied Hornbill",
+    "votes": 2,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Rufous Hornbill",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "White-thighed hornbill",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -6240,7 +6269,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6394,7 +6423,7 @@
   },
   {
     "name": "European badger",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6571,7 +6600,7 @@
   },
   {
     "name": "Wolverine",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6767,7 +6796,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6963,7 +6992,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7243,7 +7272,7 @@
   },
   {
     "name": "Striped skunk",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7622,7 +7651,7 @@
   },
   {
     "name": "North Atlantic Right Whale",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11027,7 +11056,7 @@
   },
   {
     "name": "Stoat",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -13318,6 +13347,21 @@
   },
   {
     "name": "Alaotran gentle lemur",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Northern olingo",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames":["olingo", "bushy-tailed olingo"]
+  },
+  {
+    "name": "Javan ferret-badger",
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
