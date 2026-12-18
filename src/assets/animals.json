@@ -64,7 +64,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 110,
+    "votes": 111,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -78,7 +78,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 122,
+    "votes": 123,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -234,7 +234,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -1473,7 +1473,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2131,7 +2131,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 111,
+    "votes": 112,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2152,7 +2152,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2173,7 +2173,7 @@
   },
   {
     "name": "American paddlefish",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2250,7 +2250,7 @@
   },
   {
     "name": "Congo tetra",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2468,7 +2468,7 @@
   },
   {
     "name": "Australian lungfish",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3512,7 +3512,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3694,7 +3694,7 @@
   },
   {
     "name": "Atlantic mudskipper",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4825,7 +4825,7 @@
   },
   {
     "name": "American kestrel",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5149,7 +5149,7 @@
   },
   {
     "name": "African grey parrot",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5213,7 +5213,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6210,7 +6210,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 110,
+    "votes": 111,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6569,7 +6569,7 @@
   },
   {
     "name": "Wolverine",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6954,7 +6954,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7661,7 +7661,7 @@
   },
   {
     "name": "West Indian Ocean coelacanth",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -7906,7 +7906,7 @@
   },
   {
     "name": "Bobcat",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8510,6 +8510,13 @@
   },
   {
     "name": "European common squid",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Humboldt squid",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
