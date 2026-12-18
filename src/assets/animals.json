@@ -29,7 +29,7 @@
   },
   {
     "name": "Alpaca",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -64,7 +64,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -78,7 +78,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -219,7 +219,7 @@
   },
   {
     "name": "Steller sea lion",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -430,7 +430,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1379,7 +1379,7 @@
   },
   {
     "name": "Emperor penguin",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2129,7 +2129,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 110,
+    "votes": 111,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2788,14 +2788,14 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Beluga",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2830,7 +2830,7 @@
   },
   {
     "name": "Orca",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -5146,7 +5146,7 @@
   },
   {
     "name": "African grey parrot",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6354,7 +6354,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6459,14 +6459,15 @@
   },
   {
     "name": "Cougar",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": true,
+    "alternativeNames":["mountain lion", "puma"]
   },
   {
     "name": "Reindeer",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6943,7 +6944,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11795,7 +11796,7 @@
   },
   {
     "name": "western honey bee",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
