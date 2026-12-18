@@ -22,7 +22,7 @@
   },
   {
     "name": "Giant otter",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -184,7 +184,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -220,7 +220,7 @@
   },
   {
     "name": "Steller sea lion",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1796,7 +1796,7 @@
   },
   {
     "name": "Gentoo penguin",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -1845,7 +1845,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2132,7 +2132,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5270,7 +5270,7 @@
   },
   {
     "name": "Rainbow lorikeet",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5326,7 +5326,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6274,7 +6274,7 @@
   },
   {
     "name": "White-faced saki",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6591,7 +6591,7 @@
   },
   {
     "name": "Pygmy hippopotamus",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
