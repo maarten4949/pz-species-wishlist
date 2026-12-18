@@ -13175,5 +13175,12 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
+  },
+  {
+    "name": "Dibatag",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
   }
 ]
