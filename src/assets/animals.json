@@ -43,7 +43,7 @@
   },
   {
     "name": "Amur leopard",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -57,7 +57,7 @@
   },
   {
     "name": "Moose",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -71,7 +71,7 @@
   },
   {
     "name": "Spectacled Bear",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -439,7 +439,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1853,7 +1853,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2492,7 +2492,7 @@
   },
   {
     "name": "Beluga sturgeon",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2555,7 +2555,7 @@
   },
   {
     "name": "White sturgeon",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2800,14 +2800,14 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Beluga",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2842,7 +2842,7 @@
   },
   {
     "name": "Orca",
-    "votes": 105,
+    "votes": 106,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2857,7 +2857,7 @@
   },
   {
     "name": "Pacific white-sided dolphin",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3431,7 +3431,7 @@
   },
   {
     "name": "Giant isopod",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3529,7 +3529,7 @@
   },
   {
     "name": "Pacific sea nettle",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -6241,7 +6241,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6374,7 +6374,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -6458,7 +6458,7 @@
   },
   {
     "name": "Ocelot",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6508,7 +6508,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6628,14 +6628,14 @@
   },
   {
     "name": "Grey seal",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Red river hog",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6985,7 +6985,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 94,
+    "votes": 95,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7279,7 +7279,7 @@
   },
   {
     "name": "Indian rhinoceros",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7826,7 +7826,7 @@
   },
   {
     "name": "Purple sea urchin",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -11091,7 +11091,7 @@
   },
   {
     "name": "Humpback Whale",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -13136,7 +13136,7 @@
   },
   {
     "name": "blue sea dragon",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
