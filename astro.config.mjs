@@ -12,6 +12,9 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   integrations: [vue(), sitemap()],
   site: "https://pz2-metawishlist.maarten494.workers.dev/",
+  build: {
+     inlineStylesheets: 'always',
+   },
   fonts: [
     {
       provider: fontProviders.local(),
