@@ -120,8 +120,8 @@ const getAnimalVoteDifferenceValue = (animal) => {
 </script>
 
 <template>
-<div class="animal">
-      <img class="animal-picture" :style="{ clipPath: `url(#${animal.name.replace(/\s/g, '')}-shape)` }" :src="`/images/${encodeURIComponent(animal.name)}.webp`" :alt="`${ animal.name } picture`">
+<li class="animal">
+      <img class="animal-picture" :style="{ clipPath: `url(#${animal.name.replace(/\s/g, '')}-shape)` }" :src="`/images/${encodeURIComponent(animal.name)}.webp`" :alt="`${ animal.name } picture`" loading="lazy">
      <svg viewBox="0 0 131 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="svg-clip-path">
         <defs>
         <clipPath :id="`${animal.name.replace(/\s/g, '')}-shape`" transform="scale(0.007634, 0.026667)" clipPathUnits="objectBoundingBox">
@@ -155,7 +155,7 @@ const getAnimalVoteDifferenceValue = (animal) => {
         <span :class="`vote-difference ${getVoteDifferenceClass(animal)}`">{{activeFilters.isPercentage == "NUM" ? getVoteDifferenceSign(animal) + getAnimalVoteDifferenceValue(animal) : percentageDifferenceSign + getAnimalVoteDifferenceValue(animal) }}</span>
     </div>
      </div>
-</div>
+</li>
 
 </template>
 <style>

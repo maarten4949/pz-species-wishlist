@@ -3,7 +3,7 @@ import "../styles/global.css";
 import { Font } from "astro:assets";
 import Footer from "../components/Footer.astro";
 import Navbar from "../components/Navbar.astro";
-import FAQ from "../components/FAQ.vue";
+import FAQ from "../components/FAQ.astro";
 const { active } = Astro.props;
 ---
 
@@ -20,27 +20,25 @@ const { active } = Astro.props;
             content="View the top requested animals for Planet Zoo 2, voted on by the community."
         />
         <link rel="sitemap" href="/sitemap-index.xml" />
-        <Font cssVariable="--font-noto-sans" />
-        <Font cssVariable="--font-eagle-bold" />
-        <Font cssVariable="--font-eagle" />
+        <Font cssVariable="--font-noto-sans" preload />
+        <Font cssVariable="--font-eagle-bold" preload />
+        <Font cssVariable="--font-eagle" preload />
         <title>Planet Zoo 2 Species Wishlist</title>
     </head>
     <body>
         <Navbar active={active} />
         <main>
-            <div class="">
-                <div class="title-header">
-                    <h1>Planet Zoo 2 Species Wishlist</h1>
-                    <p class="subtitle">Data from: 19/12/2026</p>
-                    <div class="nav-group right no-grow show-small">
-                        <a
-                            class="nav-button"
-                            href="https://discord.com/channels/1233371459993469028/1559232288410042551"
-                            target="_blank"
-                        >
-                            Vote here
-                        </a>
-                    </div>
+            <div class="title-header">
+                <h1>Planet Zoo 2 Species Wishlist</h1>
+                <p class="subtitle">Data from: 19/12/2026</p>
+                <div class="nav-group right no-grow show-small">
+                    <a
+                        class="nav-button"
+                        href="https://discord.com/channels/1233371459993469028/1559232288410042551"
+                        target="_blank"
+                    >
+                        Vote here
+                    </a>
                 </div>
             </div>
             <slot />
@@ -77,6 +75,7 @@ const { active } = Astro.props;
         flex-direction: column;
         justify-content: center;
         align-items: center;
+        view-transition-name: page-header;
     }
 
     .subtitle {

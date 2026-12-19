@@ -15,7 +15,7 @@ const getVotes = (animal) => {
 </script>
 
 <template>
-<div class="animal">
+<li class="animal">
       <img class="animal-picture" :style="{ clipPath: `url(#${animal.name.replace(/\s/g, '')}-shape)` }" :src="`/images/${encodeURIComponent(animal.name)}.webp`" :alt="`${ animal.name } picture`">
      <svg viewBox="0 0 131 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="svg-clip-path">
         <defs>
@@ -55,7 +55,7 @@ const getVotes = (animal) => {
     </div>
     <span class="votes">{{getVotes(animal)}}</span>
      </div>
-</div>
+</li>
 
 </template>
 <style>
