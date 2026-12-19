@@ -16,14 +16,14 @@ const calculateTotalVotes = (animals) => {
   return animals.reduce((acc, animal) => acc + animal.votes, 0);
 };
 const calculateRelativeRank = (animals, prevAnimals) => {
+  const map = new Map();
   prevAnimals.forEach((animal, index) => {
     animal.relativeRank = index + 1;
+    map.set(animal.name, animal)
   });
   animals.forEach((animal, index) => {
     animal.relativeRank = index + 1;
-    const prevAnimal = prevAnimals.find(
-      (prevAnimal) => prevAnimal.name === animal.name,
-    );
+    const prevAnimal = map.get(animal.name)
     if (prevAnimal === undefined) {
       animal.relativeRankDifference = undefined;
     } else if (prevAnimal.votes == 0) {
@@ -174,6 +174,9 @@ const sortAnimals = (sortValue, animalsFiltered, isPercentage) => {
     if (sortValue === "GAIN-DESC" || sortValue === "GAIN-ASC") {
       animalsFiltered = [...animalsFiltered, ...newAnimals];
     }
+  }
+  else {
+    console.error("sortvalue is undefined in sort function");
   }
   return animalsFiltered;
 };
