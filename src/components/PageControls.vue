@@ -19,28 +19,14 @@ const scrollToTop = () => {
 };
 const GoPageBack = () => {
     if (currentPage.value > 1) {
-        if (!document.startViewTransition) {
-            currentPage.value -= 1;
-            scrollToTop();
-            return;
-        }
-        document.startViewTransition(() => {
-            currentPage.value -= 1;
-            scrollToTop();
-        });
+        currentPage.value -= 1;
+        scrollToTop();
     }
 };
 const GoPageForward = () => {
     if (currentPage.value < totalPages.value) {
-        if (!document.startViewTransition) {
-            currentPage.value += 1;
-            scrollToTop();
-            return;
-        }
-        document.startViewTransition(() => {
-            currentPage.value += 1;
-            scrollToTop();
-        });
+        currentPage.value += 1;
+        scrollToTop();
     }
 };
 const isBackButtonDisabled = computed(() => {
