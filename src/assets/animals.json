@@ -11004,10 +11004,11 @@
   },
   {
     "name": "Chinese high fin banded shark",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["chinese sailfin sucker"]
   },
   {
     "name": "Common hill myna",
@@ -13377,13 +13378,6 @@
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
-  },
-  {
-    "name": "Chinese sailfin sucker",
-    "votes": 1,
-    "habitatType": "Aquarium",
-    "animalCategory": "Fish",
     "isReturning": false
   },
   {
