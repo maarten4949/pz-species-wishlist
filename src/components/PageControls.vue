@@ -114,7 +114,7 @@ const isForwardButtonDisabled = computed(() => {
         }
     }
     & .page-number {
-        min-width: var(--spacing-06);
+        min-width: var(--spacing-08);
         text-align: center;
         font-family: var(--font-eagle-bold);
         font-size: var(--type-08);
