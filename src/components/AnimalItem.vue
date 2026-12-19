@@ -7,7 +7,6 @@ const props = defineProps({
 })
 // console.log(props.animal)
 const activeFilters = defineModel("activeFilters")
-
 const getAnimalRankDifference = (animal) => {
   const rankDiff = getRankDifference(animal);
   if (rankDiff > 0)
@@ -117,21 +116,23 @@ const getAnimalVoteDifferenceValue = (animal) => {
       return (Math.abs(animal.percentageVoteDifference)).toFixed(2).toString() + "%";
   }
 }
+const sanitizedAnimalName = props.animal.name.replace(/[\s'-]/g, '');
+
 </script>
 
 <template>
 <li class="animal">
-      <img class="animal-picture" :style="{ clipPath: `url(#${animal.name.replace(/\s/g, '')}-shape)` }" :src="`/images/${encodeURIComponent(animal.name)}.webp`" :alt="`${ animal.name } picture`" loading="lazy">
+      <img class="animal-picture" :style="{ clipPath: `url(#${sanitizedAnimalName}-shape)` }" :src="`/images/${encodeURIComponent(animal.name)}.webp`" :alt="`${ animal.name } picture`" loading="lazy">
      <svg viewBox="0 0 131 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="svg-clip-path">
         <defs>
-        <clipPath :id="`${animal.name.replace(/\s/g, '')}-shape`" transform="scale(0.007634, 0.026667)" clipPathUnits="objectBoundingBox">
+        <clipPath :id="`${sanitizedAnimalName}-shape`" transform="scale(0.007634, 0.026667)" clipPathUnits="objectBoundingBox">
             <path d="M0.000815244 0.684026L32.9195 0.220812L40.1796 1.07268L83.7406 0L88.9951 1.06768L130.177 0.684026L129.161 7.57126L131 22.7487L130.177 29.818L128.791 33.2602V34.9367L130.177 37.1015L131 51.7053L130.177 58.9519L96.4505 57.6944L81.3609 58.9519L64.4764 58.0318L31.2458 60L0.000815244 58.9519L1.58989 51.9844L5.5546e-05 41.2032L0.000815244 30.1075L0.443453 22.6338V15.2175L1.12848 10.5826L2.54244 9.5774L1.12848 8.46052V3.73237L0.000815244 0.684026Z" fill="#E6DAC7"/>
         </clipPath>
         </defs>
     </svg>
     <svg viewBox="0 0 1208 152" fill="none" xmlns="http://www.w3.org/2000/svg" class="svg-clip-path">
         <defs>
-        <clipPath :id="`${animal.name.replace(/\s/g, '')}`" transform="scale(0.000829, 0.00657)" clipPathUnits="objectBoundingBox">
+        <clipPath :id="`${sanitizedAnimalName}`" transform="scale(0.000829, 0.00657)" clipPathUnits="objectBoundingBox">
             <path d="M0.00700545 2.06403L133.914 6.67735L303.562 0.89314L370.51 3.04644L470.933 2.36858L484.18 0L496.039 2.19911L521.145 2.02965L571.356 1.69071L619.56 3.0338L671.779 1.01285L772.202 0.334983L820.655 3.0338L1003.09 0.334983L1056.57 1.18023L1078.82 2.54892L1105.47 2.30647L1200.41 2.06403L1191.04 19.4732L1208 57.8381L1200.41 75.7074L1187.62 84.4086V88.6463L1200.41 94.1182L1208 131.033L1200.41 149.351L1056.57 146.172L985.51 150.675L889.405 146.172L750.257 149.351L682.744 149.512L594.559 147.025L441.344 149.512L288.128 152L144.068 150.675L0.00700545 149.351L14.6604 131.739L0 104.486L0.00700545 76.4393L4.08873 57.5475V38.801L10.4056 27.0852L23.4443 24.5443L10.4056 21.7211V9.76948L0.00700545 2.06403Z" fill="#E6DAC7"/>
         </clipPath>
         </defs>

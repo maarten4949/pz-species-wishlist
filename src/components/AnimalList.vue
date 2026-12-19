@@ -27,7 +27,7 @@
                 :animal="animal"
                 :totalPeople="totalPeople"
                 :prevTotalPeople="prevTotalPeople"
-                :style="{ clipPath: `url(#${animal.name.replace(/\s/g, '')})` }"
+                :style="{ clipPath: `url(#${animal.name.replace(/[\s'-]/g, '')})` }"
             />
         </ul>
         <Message
