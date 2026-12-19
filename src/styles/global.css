@@ -94,6 +94,7 @@ html{
     font-family: var(--font-noto-sans);
     color: var(--text-normal);
     background-color: var(--bg-1, hsla(37, 100%, 93%, 1));
+    scrollbar-gutter: stable;
 }
 button, input, select, textarea {
     font-family: var(--font-noto-sans);

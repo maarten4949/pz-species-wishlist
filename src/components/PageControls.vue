@@ -118,6 +118,7 @@ const isForwardButtonDisabled = computed(() => {
         align-items: center;
         padding: var(--spacing-04);
         border-radius: var(--radii-m);
+        transition: opacity 200ms ease-in-out;
         &:disabled {
             opacity: 50%;
         }

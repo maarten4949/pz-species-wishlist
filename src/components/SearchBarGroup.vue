@@ -23,4 +23,13 @@
         padding: var(--spacing-04) var(--spacing-05);
     }
 }
+@media (width < 350px)
+{
+    .group {
+        & .big {
+            font-size: var(--type-03);
+            padding: var(--spacing-03) var(--spacing-04);
+        }
+    }
+}
 </style>
