@@ -90,11 +90,10 @@
     margin: 0;
     box-sizing: border-box;
 }
-body {
+html{
     font-family: var(--font-noto-sans);
     color: var(--text-normal);
-    background-color: var(--bg-1);
-
+    background-color: var(--bg-1, hsla(37, 100%, 93%, 1));
 }
 button, input, select, textarea {
     font-family: var(--font-noto-sans);
