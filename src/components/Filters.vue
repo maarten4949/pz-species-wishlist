@@ -1,21 +1,43 @@
 <script setup>
-import InputGroup from './InputGroup.vue';
+import InputGroup from "./InputGroup.vue";
 
 const props = defineProps({
-  animalCategories: Array,
-  habitatTypes: Array,
-  dlcs: Array
-})
+    animalCategories: Array,
+    habitatTypes: Array,
+    dlcs: Array,
+});
 const filters = defineModel({
-  default: () => ({ sortDropdown: '', animalPositionDropdown: '', habitatTypeFilters: '', animalCategoryFilters: '', returningAnimalsFilter: '', isPercentage: '', dlcPackFilter: '' })
-})
+    default: () => ({
+        sortDropdown: "",
+        animalPositionDropdown: "",
+        habitatTypeFilters: "",
+        animalCategoryFilters: "",
+        returningAnimalsFilter: "",
+        isPercentage: "",
+        dlcPackFilter: "",
+    }),
+});
 </script>
 
 <template>
     <details class="filter-container">
         <summary class="filter-container-button">
             Filters
-            <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6"/></svg></span>
+            <span class="icon"
+                ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down preview-icon"
+                >
+                    <path d="m6 9 6 6 6-6" /></svg
+            ></span>
         </summary>
         <div class="header">
             <InputGroup>
@@ -33,28 +55,54 @@ const filters = defineModel({
             </InputGroup>
             <InputGroup>
                 <label for="habitatType">Habitat Type:</label>
-                    <select name="habitatType" id="habitatType" v-model="filters.habitatTypeFilters">
-                        <option value="">Any Habitat Type</option>
-                        <option v-for="habitatType in habitatTypes" :value="habitatType">{{habitatType}}</option>
-                    </select>
+                <select
+                    name="habitatType"
+                    id="habitatType"
+                    v-model="filters.habitatTypeFilters"
+                >
+                    <option value="">Any Habitat Type</option>
+                    <option
+                        v-for="habitatType in habitatTypes"
+                        :value="habitatType"
+                    >
+                        {{ habitatType }}
+                    </option>
+                </select>
             </InputGroup>
             <InputGroup>
                 <label for="animalCategory">Animal Category:</label>
-                <select name="animalCategory" id="animalCategory" v-model="filters.animalCategoryFilters">
+                <select
+                    name="animalCategory"
+                    id="animalCategory"
+                    v-model="filters.animalCategoryFilters"
+                >
                     <option value="">Any Animal Category</option>
-                    <option v-for="category in animalCategories" :value="category">{{category}}</option>
+                    <option
+                        v-for="category in animalCategories"
+                        :value="category"
+                    >
+                        {{ category }}
+                    </option>
                 </select>
             </InputGroup>
             <InputGroup>
                 <label for="animalPosition">Absolute/Relative position:</label>
-                <select name="animalPosition" id="animalPosition" v-model="filters.animalPositionDropdown">
+                <select
+                    name="animalPosition"
+                    id="animalPosition"
+                    v-model="filters.animalPositionDropdown"
+                >
                     <option value="ABS">Absolute positioning</option>
                     <option value="REL">Relative postitioning</option>
                 </select>
             </InputGroup>
             <InputGroup>
                 <label for="returningAnimalsFilter">Returning animals:</label>
-                <select name="returningAnimalsFilter" id="returningAnimalsFilter" v-model="filters.returningAnimalsFilter">
+                <select
+                    name="returningAnimalsFilter"
+                    id="returningAnimalsFilter"
+                    v-model="filters.returningAnimalsFilter"
+                >
                     <option value="ALL">All animals</option>
                     <option value="RET">Only Returning Animals</option>
                     <option value="NEW">Only New Animals</option>
@@ -62,16 +110,24 @@ const filters = defineModel({
             </InputGroup>
             <InputGroup>
                 <label for="isPercentage">Show votes in:</label>
-                <select name="isPercentage" id="isPercentage" v-model="filters.isPercentage">
+                <select
+                    name="isPercentage"
+                    id="isPercentage"
+                    v-model="filters.isPercentage"
+                >
                     <option value="NUM">Numbers</option>
                     <option value="PER">Percentage of people</option>
                 </select>
             </InputGroup>
             <InputGroup v-if="dlcs && dlcs.length > 0">
                 <label for="dlcPackFilter">DLC Pack:</label>
-                <select name="dlcPackFilter" id="dlcPackFilter" v-model="filters.dlcPackFilter">
+                <select
+                    name="dlcPackFilter"
+                    id="dlcPackFilter"
+                    v-model="filters.dlcPackFilter"
+                >
                     <option value="">All DLC's</option>
-                    <option v-for="dlc in dlcs" :value="dlc">{{dlc}}</option>
+                    <option v-for="dlc in dlcs" :value="dlc">{{ dlc }}</option>
                 </select>
             </InputGroup>
         </div>
@@ -87,7 +143,7 @@ select {
     outline: solid transparent 2px;
     transition: 0.2s outline ease-in-out;
     font-size: var(--type-03);
-    flex-grow:1;
+    flex-grow: 1;
     line-height: 15px;
 }
 .filter-container {
@@ -96,29 +152,29 @@ select {
     background-color: var(--text-soft);
     border-radius: var(--radii-m);
     color: var(--text-white);
-
+    view-transition-name: filters;
 }
-.filter-container>.filter-container-button span.icon {
-  width: 24px;
-  height: 24px;
-  transition: all 0.2s ease-in-out;
-  margin-left: auto;
+.filter-container > .filter-container-button span.icon {
+    width: 24px;
+    height: 24px;
+    transition: all 0.2s ease-in-out;
+    margin-left: auto;
 }
 .filter-container[open] .filter-container-button span.icon {
-  transform: rotate(180deg);
+    transform: rotate(180deg);
 }
 
 .filter-container-button {
-  display: flex;
-  align-items: center;
-  cursor: pointer;
-  padding: var(--spacing-04) var(--spacing-05);
-  font-family: var(--font-eagle);
-  vertical-align:middle;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: var(--spacing-04) var(--spacing-05);
+    font-family: var(--font-eagle);
+    vertical-align: middle;
 }
 
 .filter-container-button::-webkit-details-marker {
-  display: none;
+    display: none;
 }
 .filter-container-button {
     background-color: var(--text-soft);

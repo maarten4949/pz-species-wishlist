@@ -1,16 +1,14 @@
-<script setup>
-</script>
-
+<script setup></script>
 
 <template>
-<div class="group">
-<slot></slot>
-</div>
+    <div class="group">
+        <slot></slot>
+    </div>
 </template>
-
 
 <style>
 .group {
+    view-transition-name: searchbargroup;
     margin-top: var(--spacing-04);
     margin-bottom: var(--spacing-02);
     display: flex;
