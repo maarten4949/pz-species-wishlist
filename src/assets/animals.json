@@ -1157,7 +1157,7 @@
   },
   {
     "name": "Common marmoset",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1473,7 +1473,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3438,7 +3438,7 @@
   },
   {
     "name": "Rubber Ducky Isopod",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4027,7 +4027,7 @@
   },
   {
     "name": "Alligator snapping turtle",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4611,7 +4611,7 @@
   },
   {
     "name": "Andean condor",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
