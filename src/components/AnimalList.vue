@@ -1,5 +1,5 @@
 <template>
-    <div>
+    <div class="wrapper">
         <Filters
             v-model="activeFilters"
             :animalCategories="animalCategories"
@@ -19,24 +19,31 @@
             :totalPeople="totalPeople"
         />
         <ErrorMessage :message="errorMessage" />
-        <ul class="animal-list" v-if="animalsWithVotes.length > 0">
-            <AnimalItem
-                v-for="animal in filteredAnimals"
-                :key="animal.name"
-                v-model:activeFilters="activeFilters"
-                :animal="animal"
-                :totalPeople="totalPeople"
-                :prevTotalPeople="prevTotalPeople"
-                :style="{ clipPath: `url(#${animal.name.replace(/[\s'-]/g, '')})` }"
-            />
-        </ul>
-        <Message
-            title="Voting is now open!"
-            text="You can submit your own wishlist in the PZ2 Metawishlist thread on the "
-            link="https://discord.com/channels/1233371459993469028/1559232288410042551"
-            linkText="Frontier Unlocked Discord server"
-            v-else
-        />
+        <div class="loading-container" v-if="isLoading">Loading...</div>
+        <Transition name="fade">
+            <div v-if="!isLoading">
+                <ul class="animal-list" v-if="animalsWithVotes.length > 0">
+                    <AnimalItem
+                        v-for="animal in filteredAnimals"
+                        :key="animal.name"
+                        v-model:activeFilters="activeFilters"
+                        :animal="animal"
+                        :totalPeople="totalPeople"
+                        :prevTotalPeople="prevTotalPeople"
+                        :style="{
+                            clipPath: `url(#${animal.name.replace(/[\s'-]/g, '')})`,
+                        }"
+                    />
+                </ul>
+                <Message
+                    title="Voting is now open!"
+                    text="You can submit your own wishlist in the PZ2 Metawishlist thread on the "
+                    link="https://discord.com/channels/1233371459993469028/1559232288410042551"
+                    linkText="Frontier Unlocked Discord server"
+                    v-else
+                />
+            </div>
+        </Transition>
         <PageControls
             v-model:currentPage="currentPage"
             v-model:animalCount="animalCount"
@@ -46,7 +53,7 @@
 </template>
 <script setup>
 // imports
-import { ref, computed, watch } from "vue";
+import { ref, computed, watch, onMounted } from "vue";
 import Filters from "./Filters.vue";
 import SearchBar from "./SearchBar.vue";
 import PageControls from "./PageControls.vue";
@@ -56,11 +63,7 @@ import Message from "./Message.vue";
 import ErrorMessage from "./ErrorMessage.vue";
 import SearchBarGroup from "./SearchBarGroup.vue";
 import {
-    compareAnimals,
-    getAnimalCategories,
-    getHabitatTypes,
     removeAnimalsWithNoVotes,
-    calculateTotalVotes,
     calculateRelativeRank,
     filterAnimalsSearch,
     filterAnimalsReturning,
@@ -68,16 +71,13 @@ import {
     filterAnimalCategories,
     sortAnimals,
 } from "../lib/utils.js";
-import animalsJson from "../assets/animals.json";
-import prevAnimalsJson from "../assets/prev-animals.json";
-import prevPrevAnimalsJson from "../assets/prev-prev-animals.json";
 // variable definition
 const totalPeople = 344;
 const prevTotalPeople = 315;
 const prevPrevTotalPeople = 275;
-const animals = ref(structuredClone(animalsJson));
-const prevanimals = ref(structuredClone(prevAnimalsJson));
-const prevPrevAnimals = ref(structuredClone(prevPrevAnimalsJson));
+let animals = ref([]);
+let prevanimals = ref([]);
+let prevPrevAnimals = ref([]);
 const searchInput = ref("");
 const animalsWithVotes = ref(animals);
 const currentPage = ref(1);
@@ -88,6 +88,7 @@ const animalCategories = ref([]);
 const animalCount = ref(0);
 const totalAnimalCount = ref(0);
 const habitatTypes = ref([]);
+const isLoading = ref(true);
 const activeFilters = ref({
     sortDropdown: "VOTES-DESC",
     animalPositionDropdown: "ABS",
@@ -96,61 +97,46 @@ const activeFilters = ref({
     returningAnimalsFilter: "ALL",
     isPercentage: "NUM",
 });
-try {
-    animalsWithVotes.value = removeAnimalsWithNoVotes(animals.value);
-    animalCategories.value = getAnimalCategories(animals.value);
-    habitatTypes.value = getHabitatTypes(animals.value);
-    prevPrevAnimals.value.sort(compareAnimals);
-    prevPrevAnimals.value.forEach((animal, index) => {
-        animal.rank = index + 1;
+let worker;
+onMounted(async () => {
+    worker = new Worker(new URL("../lib/worker.js", import.meta.url), {
+        type: "module",
+        name: "data-worker",
     });
+    worker.onmessage = (e) => {
+        prevanimals.value = e.data.prevAnimals;
+        animals.value = e.data.animals;
+        prevPrevAnimals.value = e.data.prevPrevAnimals;
+        animalsWithVotes.value = e.data.animalsWithVotes;
+        animalCategories.value = e.data.animalCategories;
+        habitatTypes.value = e.data.habitatTypes;
+        totalAnimalCount.value = e.data.totalAnimalCount;
+        totalVotes.value = e.data.totalVotes;
+        isLoading.value = false;
 
-    prevanimals.value.sort(compareAnimals);
-    prevanimals.value.forEach((animal, index) => {
-        animal.rank = index + 1;
-        const prevPrevAnimalLookup = prevPrevAnimals.value.find(
-            (prevPrevAnimal) => prevPrevAnimal.name === animal.name,
-        );
-        if (prevPrevAnimalLookup?.votes == 0) {
-            animal.rankDifference = undefined;
-            animal.voteDifference = undefined;
-            animal.prevVotes = undefined;
-        } else {
-            animal.rankDifference = prevPrevAnimalLookup?.rank - animal.rank;
-            animal.voteDifference = animal.votes - prevPrevAnimalLookup?.votes;
-            animal.prevVotes = prevPrevAnimalLookup?.votes;
-            animal.percentageVoteDifference =
-                (animal.votes / prevTotalPeople) * 100 -
-                (animal.prevVotes / prevPrevTotalPeople) * 100;
-        }
+    };
+    worker.onerror = (e) => {
+        isLoading.value = false;
+        console.error("Error with worker: ");
+        console.error(e);
+    };
+    worker.onmessageerror = (e) => {
+        isLoading.value = false;
+        console.error("Error with worker: " + e);
+    };
+    const dataUrls = {
+        animals: "/data/animals.json",
+        prevAnimals: "/data/prev-animals.json",
+        prevPrevAnimals: "/data/prev-prev-animals.json",
+    };
+    worker.postMessage({
+        urls: dataUrls,
+        prevTotalPeople: prevTotalPeople,
+        prevPrevTotalPeople: prevPrevTotalPeople,
+        totalPeople: totalPeople,
     });
+});
 
-    animals.value.sort(compareAnimals);
-    animals.value.forEach((animal, index) => {
-        animal.rank = index + 1;
-        const prevAnimalLookup = prevanimals.value.find(
-            (prevAnimal) => prevAnimal.name === animal.name,
-        );
-        if (prevAnimalLookup?.votes == 0) {
-            animal.rankDifference = undefined;
-            animal.voteDifference = undefined;
-            animal.prevVotes = undefined;
-        } else {
-            animal.rankDifference = prevAnimalLookup?.rank - animal.rank;
-            animal.voteDifference = animal.votes - prevAnimalLookup?.votes;
-            animal.prevVotes = prevAnimalLookup?.votes;
-            animal.percentageVoteDifference =
-                (animal.votes / totalPeople) * 100 -
-                (animal.prevVotes / prevTotalPeople) * 100;
-        }
-    });
-
-    totalAnimalCount.value = animals.value.length;
-    totalVotes.value = calculateTotalVotes(animals.value);
-} catch (err) {
-    console.error("Failed to load animal data:", err);
-    errorMessage.value = "Failed to load animal data.";
-}
 watch(
     () => activeFilters.value.animalCategoryFilters,
     () => resetCurrentPage(),
@@ -173,6 +159,9 @@ const resetCurrentPage = () => {
     currentPage.value = 1;
 };
 const filteredAnimals = computed(() => {
+    if (animals.value == []) {
+        return [];
+    }
     let animalsFiltered = removeAnimalsWithNoVotes(animals.value);
     let prevAnimalsFiltered = removeAnimalsWithNoVotes(prevanimals.value);
 
@@ -208,13 +197,7 @@ const filteredAnimals = computed(() => {
         prevAnimalsFiltered,
         isPercentage,
     );
-
     animalCount.value = animalsFiltered.length;
-    console.log("animalsFiltered before relative rank: ", animalsFiltered);
-    console.log(
-        "prevanimalsFiltered before relative rank: ",
-        prevAnimalsFiltered,
-    );
     animalsFiltered = calculateRelativeRank(
         animalsFiltered,
         prevAnimalsFiltered,
@@ -230,10 +213,39 @@ const filteredAnimals = computed(() => {
 });
 </script>
 <style>
+.wrapper {
+    min-height: 100vh;
+}
 .animal-list {
     padding: var(--spacing-05) 0;
     list-style: none;
     display: grid;
     gap: var(--spacing-04);
+}
+.loading-container{
+    height:80vh;
+    font-family: var(--font-eagle-bold);
+    text-align: center;
+    padding: var(--spacing-05);
+    animation: fade 0.4s ease-in-out;
+    opacity: 0;
+    animation-delay: 300ms;
+}
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.fade-enter-active,
+.fade-leave-active {
+    transition: opacity 0.5s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+    opacity: 0;
 }
 </style>
