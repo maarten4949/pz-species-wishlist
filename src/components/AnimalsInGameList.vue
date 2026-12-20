@@ -87,7 +87,7 @@ const activeFilters = ref({
 
 onMounted(async () => {
     try {
-        const resAnimals = await fetch("data/animals-in-game.json");
+        const resAnimals = await fetch("/data/animals-in-game.json");
         const animalResult = await resAnimals.json();
         animals = structuredClone(animalResult);
 
