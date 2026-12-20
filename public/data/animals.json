@@ -190,8 +190,7 @@
     "votes": 87,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false,
-    "alternativeNames":["Pacific Walrus"]
+    "isReturning": false
   },
   {
     "name": "Harbour seal",
