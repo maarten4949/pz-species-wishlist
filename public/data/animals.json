@@ -43,21 +43,22 @@
   },
   {
     "name": "Amur leopard",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": true,
+    "alternativeNames":["Siberian leopard"]
   },
   {
     "name": "Capybara",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Moose",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -234,14 +235,14 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "American black bear",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1314,7 +1315,7 @@
   },
   {
     "name": "Hartmann's Mountain zebra",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1335,7 +1336,7 @@
   },
   {
     "name": "South american tapir",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1378,7 +1379,7 @@
   },
   {
     "name": "Eastern grey kangaroo",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1675,7 +1676,7 @@
   },
   {
     "name": "Nile crocodile",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -1997,7 +1998,7 @@
   },
   {
     "name": "Atlantic nurse shark",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2882,7 +2883,7 @@
   },
   {
     "name": "Orca",
-    "votes": 107,
+    "votes": 108,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4538,7 +4539,7 @@
   },
   {
     "name": "Fiery-throated hummingbird",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Exhibit",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4805,7 +4806,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4819,14 +4820,14 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Philippine eagle",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6311,7 +6312,7 @@
   },
   {
     "name": "Green iguana",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -6332,7 +6333,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 56,
+    "votes": 57,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6444,7 +6445,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -6593,7 +6594,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -6614,7 +6615,7 @@
   },
   {
     "name": "Brown-throated sloth",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6649,7 +6650,7 @@
   },
   {
     "name": "Raccoon",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7107,7 +7108,7 @@
   },
   {
     "name": "Southern white rhinoceros",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7219,7 +7220,7 @@
   },
   {
     "name": "Tiger shark",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -7499,7 +7500,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7646,7 +7647,7 @@
   },
   {
     "name": "Hamadryas baboon",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7843,10 +7844,11 @@
   },
   {
     "name": "Baird's tapir",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": true,
+    "alternativeNames":["Central american tapir"]
   },
   {
     "name": "Brazilian salmon pink birdeater",
@@ -7899,7 +7901,7 @@
   },
   {
     "name": "Goliath birdeater",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": true
@@ -8088,6 +8090,13 @@
     "isReturning": false
   },
   {
+    "name": "Indochinese tiger",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Siberian Tiger",
     "votes": 35,
     "habitatType": "Terrestrial",
@@ -8103,7 +8112,7 @@
   },
   {
     "name": "Tamworth Pig",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8117,14 +8126,14 @@
   },
   {
     "name": "Highland Cattle",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Sussex Chicken",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8420,7 +8429,7 @@
   },
   {
     "name": "Domestic Horse",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12645,6 +12654,13 @@
   },
   {
     "name": "Eastern roe deer",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Black-tailed deer",
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
