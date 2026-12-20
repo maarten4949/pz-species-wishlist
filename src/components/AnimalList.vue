@@ -227,7 +227,7 @@ const filteredAnimals = computed(() => {
     font-family: var(--font-eagle-bold);
     text-align: center;
     padding: var(--spacing-05);
-    animation: fade 0.4s ease-in-out;
+    animation: fade 0.4s ease-in-out forwards;
     opacity: 0;
     animation-delay: 300ms;
 }
