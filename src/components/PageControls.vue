@@ -19,28 +19,14 @@ const scrollToTop = () => {
 };
 const GoPageBack = () => {
     if (currentPage.value > 1) {
-        if (!document.startViewTransition) {
-            currentPage.value -= 1;
-            scrollToTop();
-            return;
-        }
-        document.startViewTransition(() => {
-            currentPage.value -= 1;
-            scrollToTop();
-        });
+        currentPage.value -= 1;
+        scrollToTop();
     }
 };
 const GoPageForward = () => {
     if (currentPage.value < totalPages.value) {
-        if (!document.startViewTransition) {
-            currentPage.value += 1;
-            scrollToTop();
-            return;
-        }
-        document.startViewTransition(() => {
-            currentPage.value += 1;
-            scrollToTop();
-        });
+        currentPage.value += 1;
+        scrollToTop();
     }
 };
 const isBackButtonDisabled = computed(() => {
@@ -118,6 +104,7 @@ const isForwardButtonDisabled = computed(() => {
         align-items: center;
         padding: var(--spacing-04);
         border-radius: var(--radii-m);
+        transition: opacity 200ms ease-in-out;
         &:disabled {
             opacity: 50%;
         }
@@ -127,7 +114,7 @@ const isForwardButtonDisabled = computed(() => {
         }
     }
     & .page-number {
-        min-width: var(--spacing-06);
+        min-width: var(--spacing-08);
         text-align: center;
         font-family: var(--font-eagle-bold);
         font-size: var(--type-08);

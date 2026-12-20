@@ -23,5 +23,6 @@ const props = defineProps({
     justify-content: space-between;
     flex-wrap: wrap;
     margin-bottom: var(--spacing-03);
+    view-transition-name: metadata;
 }
 </style>
