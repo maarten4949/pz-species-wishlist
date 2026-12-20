@@ -120,7 +120,7 @@ const filters = defineModel({
                 </select>
             </InputGroup>
             <InputGroup v-if="dlcs && dlcs.length > 0">
-                <label for="dlcPackFilter">DLC Pack:</label>
+                <label for="dlcPackFilter">DLC Pack/Update:</label>
                 <select
                     name="dlcPackFilter"
                     id="dlcPackFilter"
