@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 125,
+    "votes": 126,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -187,7 +187,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -419,7 +419,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -734,7 +734,7 @@
   },
   {
     "name": "African pygmy goat",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -875,7 +875,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4728,7 +4728,7 @@
   },
   {
     "name": "King vulture",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4771,6 +4771,13 @@
   {
     "name": "Eurasian eagle owl",
     "votes": 8,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+ {
+    "name": "African spotted eagle owl",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5221,7 +5228,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5390,7 +5397,7 @@
   },
   {
     "name": "Rainbow lorikeet",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7160,7 +7167,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
