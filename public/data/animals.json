@@ -720,14 +720,14 @@
   },
   {
     "name": "Ankole-watusi cattle",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "African forest buffalo",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -742,7 +742,14 @@
   },
   {
     "name": "Banteng",
-    "votes": 14,
+    "votes": 15,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+ {
+    "name": "Braham",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -784,14 +791,14 @@
   },
   {
     "name": "Gaur",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Tamaraw",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -861,14 +868,14 @@
   },
   {
     "name": "Lowland Anoa",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Mountain Anoa",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -945,7 +952,7 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -960,7 +967,7 @@
   },
   {
     "name": "Saola",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1002,7 +1009,7 @@
   },
   {
     "name": "White-tailed deer",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1319,14 +1326,14 @@
   },
   {
     "name": "Domestic yak",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Wild yak",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2516,8 +2523,8 @@
     "isReturning": false
   },
   {
-    "name": "Tiger barb",
-    "votes": 0,
+    "name": "Oscar cichlid",
+    "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3513,7 +3520,7 @@
   },
   {
     "name": "Giant isopod",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -7174,7 +7181,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7182,7 +7189,7 @@
   },
   {
     "name": "Wood bison",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8391,14 +8398,14 @@
   },
   {
     "name": "Domestic water buffalo",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Wild Water Buffalo",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -13607,6 +13614,13 @@
   },
   {
     "name": "Tomato clownfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "Blood parrot cichlid",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
