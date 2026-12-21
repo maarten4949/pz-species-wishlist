@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 120,
+    "votes": 121,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -187,14 +187,14 @@
   },
   {
     "name": "Walrus",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Harbour seal",
-    "votes": 61,
+    "votes": 62,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -448,7 +448,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 112,
+    "votes": 113,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1912,7 +1912,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2158,7 +2158,7 @@
   },
   {
     "name": "Ocellate river stingray",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2207,7 +2207,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 126,
+    "votes": 127,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2846,7 +2846,7 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2932,7 +2932,7 @@
   },
   {
     "name": "Atlantic White-sided Dolphin",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3836,7 +3836,7 @@
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4391,7 +4391,7 @@
   },
   {
     "name": "Panther chameleon",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4833,7 +4833,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6340,7 +6340,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 134,
+    "votes": 135,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6630,7 +6630,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -6680,7 +6680,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7033,7 +7033,7 @@
   },
   {
     "name": "Emu",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7231,7 +7231,7 @@
   },
   {
     "name": "California spiny lobster",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -7266,7 +7266,7 @@
   },
   {
     "name": "Tiger shark",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -7848,7 +7848,7 @@
   },
   {
     "name": "Australian pelican",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8151,7 +8151,7 @@
   },
   {
     "name": "Siberian Tiger",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8179,7 +8179,7 @@
   },
   {
     "name": "Highland Cattle",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8693,7 +8693,7 @@
   },
   {
     "name": "Narwhal",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8980,7 +8980,7 @@
   },
   {
     "name": "Mountain gorilla",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
