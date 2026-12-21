@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -165,7 +165,7 @@
   },
   {
     "name": "Canadian lynx",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -448,7 +448,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 111,
+    "votes": 112,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -620,7 +620,7 @@
   },
   {
     "name": "Golden snub-nosed monkey",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -868,7 +868,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -938,7 +938,7 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1016,7 +1016,7 @@
   },
   {
     "name": "North American porcupine",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1509,7 +1509,7 @@
   },
   {
     "name": "Virginia opossum",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4094,7 +4094,7 @@
   },
   {
     "name": "Alligator snapping turtle",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4593,11 +4593,11 @@
   },
   {
     "name": "Linnaeus' two-toed sloth",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames": ["Linne's two-toed sloth"]
+    "alternativeNames": ["Linne's two-toed sloth", "Southern two-toed Sloth"]
   },
   {
     "name": "Hoffmann’s two-toed sloth",
@@ -4720,7 +4720,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 50,
+    "votes": 51,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4790,7 +4790,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4832,7 +4832,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 90,
+    "votes": 91,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5411,7 +5411,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6535,14 +6535,14 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Common wombat",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6665,7 +6665,7 @@
   },
   {
     "name": "Koala",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6679,14 +6679,14 @@
   },
   {
     "name": "Platypus",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Raccoon",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7124,7 +7124,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7237,7 +7237,7 @@
   },
   {
     "name": "Chinook salmon",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -7426,7 +7426,7 @@
   },
   {
     "name": "Dhole",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7454,7 +7454,7 @@
   },
   {
     "name": "Sichuan takin",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7507,6 +7507,13 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
+  },
+  {
+    "name": "Fat-tailed Dwarf Lemur",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
   },
   {
     "name": "Red ruffed lemur",
@@ -7882,7 +7889,7 @@
   },
   {
     "name": "North American Beaver",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
