@@ -52,21 +52,21 @@
   },
   {
     "name": "Capybara",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Moose",
-    "votes": 101,
+    "votes": 102,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Jaguar",
-    "votes": 133,
+    "votes": 134,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -81,7 +81,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 140,
+    "votes": 141,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -180,7 +180,7 @@
   },
   {
     "name": "Serval",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -455,7 +455,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1016,7 +1016,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1453,7 +1453,7 @@
   },
   {
     "name": "Emperor penguin",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -1877,7 +1877,7 @@
   },
   {
     "name": "Humboldt penguin",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -1919,7 +1919,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2214,7 +2214,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 127,
+    "votes": 128,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2235,7 +2235,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2853,7 +2853,7 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2867,14 +2867,14 @@
   },
   {
     "name": "Indus river dolphin",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2882,7 +2882,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2917,7 +2917,7 @@
   },
   {
     "name": "Orca",
-    "votes": 116,
+    "votes": 117,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3604,7 +3604,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5108,7 +5108,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5221,7 +5221,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5447,7 +5447,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 112,
+    "votes": 113,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6375,7 +6375,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 136,
+    "votes": 137,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6665,7 +6665,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -6771,7 +6771,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6948,7 +6948,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7153,7 +7153,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 105,
+    "votes": 106,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7189,7 +7189,7 @@
   },
   {
     "name": "Southern white rhinoceros",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8129,7 +8129,7 @@
   },
   {
     "name": "Little penguin",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8651,7 +8651,7 @@
   },
   {
     "name": "Indo-Pacifc Bottlenose dolphin",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8735,7 +8735,7 @@
   },
   {
     "name": "Short-beaked common dolphin",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11185,7 +11185,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
-  }
+  },
   {
     "name": "Great eared nightjar",
     "votes": 1,
