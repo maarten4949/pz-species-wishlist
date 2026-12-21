@@ -59,7 +59,7 @@
   },
   {
     "name": "Moose",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -236,7 +236,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -412,7 +412,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -542,7 +542,7 @@
   },
   {
     "name": "Mantled guereza",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1008,7 +1008,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1502,7 +1502,7 @@
   },
   {
     "name": "Numbat",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1530,7 +1530,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4692,7 +4692,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5093,7 +5093,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 90,
+    "votes": 91,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5135,7 +5135,7 @@
   },
   {
     "name": "Grey-crowned crane",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5298,7 +5298,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5411,7 +5411,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 107,
+    "votes": 108,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6367,7 +6367,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6614,7 +6614,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6707,7 +6707,7 @@
   },
   {
     "name": "Wolverine",
-    "votes": 57,
+    "votes": 58,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6912,7 +6912,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 106,
+    "votes": 107,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7496,7 +7496,7 @@
   },
   {
     "name": "Clouded leopard",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
