@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 123,
+    "votes": 124,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -81,7 +81,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 143,
+    "votes": 144,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -2214,7 +2214,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 128,
+    "votes": 129,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2882,7 +2882,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 105,
+    "votes": 106,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2917,7 +2917,7 @@
   },
   {
     "name": "Orca",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -5221,7 +5221,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5333,21 +5333,21 @@
     "isReturning": false
   },
 {
-    "name": "Tīeke",
+    "name": "Tieke",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
  {
-    "name": "Tūī",
+    "name": "Tui",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
 {
-    "name": "North Island Kōkako",
+    "name": "North Island Kokako",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -6375,7 +6375,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 138,
+    "votes": 139,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6642,7 +6642,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6701,7 +6701,7 @@
   },
   {
     "name": "Koala",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6729,7 +6729,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
