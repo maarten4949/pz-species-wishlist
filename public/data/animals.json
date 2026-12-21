@@ -66,7 +66,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 132,
+    "votes": 133,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -81,7 +81,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 137,
+    "votes": 138,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -180,7 +180,7 @@
   },
   {
     "name": "Serval",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -412,7 +412,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -448,7 +448,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5687,7 +5687,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 86,
+    "votes": 87,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6621,14 +6621,14 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Cougar",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6687,7 +6687,7 @@
   },
   {
     "name": "Koala",
-    "votes": 101,
+    "votes": 102,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7518,7 +7518,7 @@
   },
   {
     "name": "Clouded leopard",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
