@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 116,
+    "votes": 117,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -66,7 +66,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 126,
+    "votes": 127,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -81,7 +81,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 132,
+    "votes": 133,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -784,7 +784,7 @@
   },
   {
     "name": "Greater kudu",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2480,7 +2480,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -4825,7 +4825,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4839,7 +4839,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6437,7 +6437,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7110,7 +7110,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8136,7 +8136,7 @@
   },
   {
     "name": "Siberian Tiger",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
