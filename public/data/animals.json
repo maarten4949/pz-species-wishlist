@@ -441,7 +441,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1855,7 +1855,7 @@
   },
   {
     "name": "Gentoo penguin",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2171,7 +2171,7 @@
   },
   {
     "name": "Sandbar shark",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2220,7 +2220,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 104,
+    "votes": 105,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2423,7 +2423,7 @@
   },
   {
     "name": "Lake sturgeon",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2551,7 +2551,7 @@
   },
   {
     "name": "Beluga sturgeon",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2614,7 +2614,7 @@
   },
   {
     "name": "White sturgeon",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2859,7 +2859,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2867,7 +2867,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2902,7 +2902,7 @@
   },
   {
     "name": "Orca",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3169,7 +3169,7 @@
   },
   {
     "name": "Ribbon eel",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3239,7 +3239,7 @@
   },
   {
     "name": "Asian vine snake",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4157,7 +4157,7 @@
   },
   {
     "name": "Corn snake",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4248,7 +4248,7 @@
   },
   {
     "name": "Frilled-neck lizard",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -4333,7 +4333,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -4706,7 +4706,7 @@
   },
   {
     "name": "King vulture",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4825,7 +4825,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4867,7 +4867,7 @@
   },
   {
     "name": "Osprey",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4895,7 +4895,7 @@
   },
   {
     "name": "American kestrel",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4994,7 +4994,7 @@
   },
   {
     "name": "Wood duck",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5945,7 +5945,7 @@
   },
   {
     "name": "Turkey vulture",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6219,7 +6219,7 @@
   },
   {
     "name": "Green peafowl",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6331,14 +6331,14 @@
   },
   {
     "name": "California sea lion",
-    "votes": 129,
+    "votes": 130,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Green iguana",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -6726,7 +6726,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7263,7 +7263,7 @@
   },
   {
     "name": "Thresher shark",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8704,7 +8704,7 @@
   },
   {
     "name": "Great horned owl",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9278,7 +9278,7 @@
   },
   {
     "name": "Tentacled Snake",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -11506,7 +11506,7 @@
   },
   {
     "name": "Northwestern garter snake",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -11583,7 +11583,7 @@
   },
   {
     "name": "Prairie rattlesnake",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -11604,7 +11604,7 @@
   },
   {
     "name": "Northern bird snake",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -12993,7 +12993,7 @@
   },
   {
     "name": "Timber rattlesnake",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
