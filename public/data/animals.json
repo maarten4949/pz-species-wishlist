@@ -73,7 +73,7 @@
   },
   {
     "name": "Spectacled Bear",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -81,7 +81,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 136,
+    "votes": 137,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -187,7 +187,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 90,
+    "votes": 91,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -229,7 +229,7 @@
   },
   {
     "name": "South american sea lion",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -735,7 +735,7 @@
   },
   {
     "name": "Banteng",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -777,7 +777,7 @@
   },
   {
     "name": "Gaur",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -868,7 +868,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 67,
+    "votes": 68,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -938,10 +938,11 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Rocky Mountain Wapiti"]
   },
   {
     "name": "Rocky mountain goat",
@@ -1360,11 +1361,11 @@
   },
   {
     "name": "South american tapir",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Brazilian tapir"]
+    "alternativeNames":["Brazilian tapir", "Lowland Tapir"]
   },
   {
     "name": "Mountain tapir",
@@ -2227,7 +2228,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 106,
+    "votes": 107,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5093,7 +5094,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5157,7 +5158,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7124,7 +7125,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8587,7 +8588,7 @@
   },
   {
     "name": "red-bellied pacu",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -10828,10 +10829,11 @@
   },
   {
     "name": "Afro-Australian fur seal",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Cape Fur Seal"]
   },
   {
     "name": "New Zealand fur seal",
