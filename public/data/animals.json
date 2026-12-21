@@ -59,14 +59,14 @@
   },
   {
     "name": "Moose",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Jaguar",
-    "votes": 130,
+    "votes": 131,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -81,7 +81,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 135,
+    "votes": 136,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -1445,7 +1445,7 @@
   },
   {
     "name": "Emperor penguin",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2115,7 +2115,7 @@
   },
   {
     "name": "Great white shark",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2206,7 +2206,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 125,
+    "votes": 126,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2909,7 +2909,7 @@
   },
   {
     "name": "Orca",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -6465,7 +6465,7 @@
   },
   {
     "name": "Mute swan",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -6500,7 +6500,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6665,7 +6665,7 @@
   },
   {
     "name": "Koala",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6679,7 +6679,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6693,7 +6693,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8405,7 +8405,7 @@
   },
   {
     "name": "Harp Seal",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
