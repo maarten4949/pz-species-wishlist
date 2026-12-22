@@ -243,7 +243,7 @@
   },
   {
     "name": "American black bear",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1433,7 +1433,7 @@
   },
   {
     "name": "Greater bilby",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1518,7 +1518,7 @@
   },
   {
     "name": "Numbat",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1546,7 +1546,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2722,14 +2722,15 @@
   },
   {
     "name": "Dragon moray eel",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Leopard moray eel"]
   },
   {
     "name": "Emperor angelfish",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3362,7 +3363,7 @@
   },
   {
     "name": "Green tree python",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3916,7 +3917,7 @@
   },
   {
     "name": "Spotted garden eel",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3944,7 +3945,7 @@
   },
   {
     "name": "Weedy sea dragon",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4001,7 +4002,7 @@
   },
   {
     "name": "Southern Corroboree Frog",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4120,7 +4121,7 @@
   },
   {
     "name": "Green and golden bell frog",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4500,7 +4501,7 @@
   },
   {
     "name": "Tuatara",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4655,6 +4656,14 @@
   },
   {
     "name": "Sword-Billed Hummingbird",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Birds",
+    "isReturning": false,
+    "alternativeNames":["swordbill"]
+  },
+  {
+    "name": "Anna's hummingbird",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Birds",
@@ -5029,7 +5038,7 @@
   },
   {
     "name": "Black swan",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5106,6 +5115,20 @@
     "isReturning": false
   },
   {
+    "name": "Pink-eared duck",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Freckled Duck",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Wood duck",
     "votes": 17,
     "habitatType": "Aviary",
@@ -5163,7 +5186,7 @@
   },
   {
     "name": "Common loon",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5474,7 +5497,7 @@
   },
   {
     "name": "Palm cockatoo",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5488,7 +5511,7 @@
   },
   {
     "name": "Rainbow lorikeet",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5597,6 +5620,13 @@
   },
   {
     "name": "Green-thighed Parrot",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Australian king parrot",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -5829,7 +5859,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5906,7 +5936,21 @@
   },
   {
     "name": "Raggiana bird-of paradise",
-    "votes": 20,
+    "votes": 21,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Wilson's bird-of-paradise",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "King of Saxony bird-of-paradise",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5949,6 +5993,13 @@
   },
   {
     "name": "Satin bowerbird",
+    "votes": 2,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Regent bowerbird",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -6194,6 +6245,13 @@
     "isReturning": false
   },
   {
+    "name": "Whistling kite",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Masked Lapwing",
     "votes": 2,
     "habitatType": "Aviary",
@@ -6286,7 +6344,7 @@
   },
   {
     "name": "Galah cockatoo",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6634,7 +6692,7 @@
   },
   {
     "name": "Attenborough's Long-beaked echidna",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -6905,7 +6963,7 @@
   },
   {
     "name": "Koala",
-    "votes": 110,
+    "votes": 111,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6919,7 +6977,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6954,14 +7012,14 @@
   },
   {
     "name": "Southern cassowary",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
   },
   {
     "name": "Northern cassowary",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8108,7 +8166,7 @@
   },
   {
     "name": "Australian pelican",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8376,7 +8434,7 @@
   },
   {
     "name": "Dingo",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8567,7 +8625,7 @@
   },
   {
     "name": "Baikal teal",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8848,6 +8906,13 @@
     "isReturning": false
   },
   {
+    "name": "Whiptail wallaby",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Swamp Wallaby",
     "votes": 3,
     "habitatType": "Terrestrial",
@@ -8863,7 +8928,7 @@
   },
   {
     "name": "Yellow-footed rock wallaby",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9303,6 +9368,13 @@
     "isReturning": false
   },
   {
+    "name": "Eastern whipbird",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Baltimore oriole",
     "votes": 6,
     "habitatType": "Aviary",
@@ -9318,6 +9390,13 @@
   },
   {
     "name": "Matschie's tree-kangaroo",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Lumholtz's tree-kangaroo",
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -9908,8 +9987,16 @@
     "isReturning": false
   },
   {
+    "name": "White-tailed tropicbird",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false,
+    "alternativeNames":["yellow-billed tropicbird"]
+  },
+  {
     "name": "Magpie Goose",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10862,6 +10949,13 @@
     "isReturning": false
   },
   {
+    "name": "Kowari",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "White-bellied spider monkey",
     "votes": 4,
     "habitatType": "Terrestrial",
@@ -11073,7 +11167,7 @@
   },
   {
     "name": "Gang-gang Cockatoo",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11086,8 +11180,15 @@
     "isReturning": false
   },
   {
+    "name": "Yellow-Tailed Black Cockatoo",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Red-tailed Black Cockatoo",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11157,6 +11258,13 @@
   },
   {
     "name": "Black curassow",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Pied currawong",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -11610,7 +11718,7 @@
   },
   {
     "name": "Australian magpie",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11750,6 +11858,13 @@
   },
   {
     "name": "Splendid fairywren",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Superb fairywren",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -13351,6 +13466,13 @@
   },
   {
     "name": "Wood stork",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Black-necked stork",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
