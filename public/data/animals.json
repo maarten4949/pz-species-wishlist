@@ -1871,7 +1871,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4776,7 +4776,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5716,6 +5716,13 @@
     "isReturning": false
   },
   {
+    "name": "Green-and-rufous kingfisher",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "European robin",
     "votes": 1,
     "habitatType": "Aviary",
@@ -6082,6 +6089,13 @@
   },
   {
     "name": "Masked trogon",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Javan trogon",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -6961,7 +6975,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7631,7 +7645,7 @@
   },
   {
     "name": "African Pygmy Falcon",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10147,7 +10161,7 @@
   },
   {
     "name": "Resplendent quetzal",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10386,7 +10400,7 @@
   },
   {
     "name": "Madagascar fish eagle",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11573,6 +11587,14 @@
     "isReturning": false
   },
   {
+    "name": "Spotted Nightjar",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false,
+    "alternativeNames":["spotted eared-nightjar"]
+  },
+  {
     "name": "Northern lapwing",
     "votes": 3,
     "habitatType": "Aviary",
@@ -11707,6 +11729,13 @@
   },
   {
     "name": "Goldfinch",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Double-barred finch",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -12636,6 +12665,13 @@
   },
   {
     "name": "Narina Trogon",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Fiery topaz",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
