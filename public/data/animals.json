@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 143,
+    "votes": 144,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -66,7 +66,7 @@
   },
   {
     "name": "Moose",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -88,7 +88,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 154,
+    "votes": 155,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -419,7 +419,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 67,
+    "votes": 68,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1074,7 +1074,7 @@
   },
   {
     "name": "Patagonian mara",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1705,7 +1705,7 @@
   },
   {
     "name": "Cuban Crocodile",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -2238,7 +2238,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 135,
+    "votes": 136,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2399,7 +2399,7 @@
   },
   {
     "name": "Electric eel",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2760,7 +2760,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 57,
+    "votes": 58,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3224,7 +3224,7 @@
   },
   {
     "name": "Ribbon eel",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4425,7 +4425,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -4899,7 +4899,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5400,7 +5400,7 @@
   },
   {
     "name": "Blue and gold macaw",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6751,7 +6751,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -6786,7 +6786,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -6843,7 +6843,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6994,7 +6994,7 @@
   },
   {
     "name": "Koala",
-    "votes": 112,
+    "votes": 113,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7594,7 +7594,7 @@
   },
   {
     "name": "Tiger shark",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8495,7 +8495,7 @@
   },
   {
     "name": "Bengal Tiger",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9339,7 +9339,7 @@
   },
   {
     "name": "Bull shark",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
