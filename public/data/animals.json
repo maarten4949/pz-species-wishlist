@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 127,
+    "votes": 128,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -236,7 +236,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -356,7 +356,7 @@
   },
   {
     "name": "Banded mongoose",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -455,7 +455,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 115,
+    "votes": 116,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -578,7 +578,7 @@
   },
   {
     "name": "Common Squirrel monkey",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -685,7 +685,7 @@
   },
   {
     "name": "Red-shanked douc",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -734,7 +734,7 @@
   },
   {
     "name": "African pygmy goat",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -770,7 +770,7 @@
   },
   {
     "name": "Gerenuk",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1023,7 +1023,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1234,7 +1234,7 @@
   },
   {
     "name": "De Brazzas monkey",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1375,7 +1375,7 @@
   },
   {
     "name": "South american tapir",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4840,7 +4840,7 @@
   },
   {
     "name": "African fish eagle",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4875,7 +4875,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5193,7 +5193,7 @@
   },
   {
     "name": "African jacana",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5299,7 +5299,7 @@
   },
   {
     "name": "Eastern rosella",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5525,7 +5525,7 @@
   },
   {
     "name": "Bali myna",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5540,7 +5540,7 @@
   },
   {
     "name": "Hamerkop",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5842,7 +5842,7 @@
   },
   {
     "name": "Southern ground hornbill",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6648,7 +6648,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7174,7 +7174,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 111,
+    "votes": 112,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7539,7 +7539,7 @@
   },
   {
     "name": "Visayan warty pig",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -7763,7 +7763,7 @@
   },
   {
     "name": "Hamadryas baboon",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9168,6 +9168,13 @@
     "isReturning": false
   },
   {
+    "name": "Blue duiker",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Coscoroba swan",
     "votes": 1,
     "habitatType": "Aviary",
@@ -9302,7 +9309,7 @@
   },
   {
     "name": "Kirk's dik-dik",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -12674,7 +12681,7 @@
   },
   {
     "name": "Waterbuck",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
