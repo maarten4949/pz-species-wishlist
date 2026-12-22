@@ -180,14 +180,14 @@
   },
   {
     "name": "Serval",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Walrus",
-    "votes": 106,
+    "votes": 107,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -455,7 +455,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 126,
+    "votes": 127,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -635,7 +635,7 @@
   },
   {
     "name": "Geoffroy's spider monkey",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -679,7 +679,7 @@
   },
   {
     "name": "Emperor tamarin",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -813,7 +813,7 @@
   },
   {
     "name": "Greater kudu",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -890,7 +890,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1562,7 +1562,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1726,7 +1726,7 @@
   },
   {
     "name": "Nile crocodile",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -2056,7 +2056,7 @@
   },
   {
     "name": "Atlantic nurse shark",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2098,7 +2098,7 @@
   },
   {
     "name": "Blue spotted ribbontail ray",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2133,7 +2133,7 @@
   },
   {
     "name": "Epaulette shark",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2259,7 +2259,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 119,
+    "votes": 120,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2399,7 +2399,7 @@
   },
   {
     "name": "Electric eel",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2527,7 +2527,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2739,7 +2739,7 @@
   },
   {
     "name": "Emperor angelfish",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2760,7 +2760,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3891,7 +3891,7 @@
   },
   {
     "name": "Lined seahorse",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3982,7 +3982,7 @@
   },
   {
     "name": "Common Surinam toad",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false,
@@ -3990,10 +3990,11 @@
   },
   {
     "name": "Australian green tree frog",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["green tree frog", "White's tree frog", "dumpy tree frog"]
   },
   {
     "name": "Glass frog",
@@ -4018,21 +4019,21 @@
   },
   {
     "name": "African bullfrog",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
   },
   {
     "name": "Cane toad",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
   },
   {
     "name": "Chinese giant salamander",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4053,7 +4054,7 @@
   },
   {
     "name": "Emperor newt",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4088,7 +4089,7 @@
   },
   {
     "name": "Tiger salamander",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4123,7 +4124,7 @@
   },
   {
     "name": "Oriental fire bellied toad",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4144,7 +4145,7 @@
   },
   {
     "name": "Pacman frog",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4179,7 +4180,7 @@
   },
   {
     "name": "Alligator snapping turtle",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4369,7 +4370,7 @@
   },
   {
     "name": "Green anaconda",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4404,7 +4405,7 @@
   },
   {
     "name": "Red-eared slider",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4425,7 +4426,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -4475,7 +4476,7 @@
   },
   {
     "name": "Panther chameleon",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4510,7 +4511,7 @@
   },
   {
     "name": "Tuatara",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4524,7 +4525,7 @@
   },
   {
     "name": "Tokay gecko",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4695,7 +4696,7 @@
   },
   {
     "name": "Linnaeus' two-toed sloth",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4899,7 +4900,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4941,7 +4942,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5083,7 +5084,7 @@
   },
   {
     "name": "Mandarin duck",
-    "votes": 57,
+    "votes": 58,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5245,7 +5246,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5287,7 +5288,7 @@
   },
   {
     "name": "Grey-crowned crane",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5358,7 +5359,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 106,
+    "votes": 107,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5584,7 +5585,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 124,
+    "votes": 125,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5819,7 +5820,7 @@
   },
   {
     "name": "Golden pheasant",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5875,7 +5876,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7383,7 +7384,7 @@
   },
   {
     "name": "Spectacled flying fox",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7650,7 +7651,7 @@
   },
   {
     "name": "Black caiman",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -8072,7 +8073,7 @@
   },
   {
     "name": "Rio Cauca Caecilian",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -8170,7 +8171,7 @@
   },
   {
     "name": "Elegant crested tinamou",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10274,7 +10275,7 @@
   },
   {
     "name": "Leopard Tortoise",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -13256,7 +13257,7 @@
   },
   {
     "name": "Hagfish",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
