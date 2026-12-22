@@ -80,7 +80,7 @@
   },
   {
     "name": "Spectacled Bear",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -88,7 +88,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 159,
+    "votes": 160,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -905,7 +905,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 85,
+    "votes": 86,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1399,7 +1399,7 @@
   },
   {
     "name": "South american tapir",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4756,7 +4756,7 @@
   },
   {
     "name": "Hoffmann’s two-toed sloth",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5397,7 +5397,7 @@
   },
   {
     "name": "Great white pelican",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5411,7 +5411,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 112,
+    "votes": 113,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5453,7 +5453,7 @@
   },
   {
     "name": "Blue and gold macaw",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5517,7 +5517,7 @@
   },
   {
     "name": "Kea",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5781,7 +5781,7 @@
   },
   {
     "name": "Common raven",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6343,7 +6343,7 @@
   },
   {
     "name": "Mallard",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6754,7 +6754,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6860,7 +6860,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6931,7 +6931,7 @@
   },
   {
     "name": "Ocelot",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6981,7 +6981,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 112,
+    "votes": 113,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6996,7 +6996,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7054,7 +7054,7 @@
   },
   {
     "name": "Koala",
-    "votes": 116,
+    "votes": 117,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7308,7 +7308,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 125,
+    "votes": 126,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7428,7 +7428,7 @@
   },
   {
     "name": "Emu",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7563,7 +7563,7 @@
   },
   {
     "name": "Brown rat",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -7639,8 +7639,15 @@
     "isReturning": false
   },
   {
+    "name": "Acadian Redfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
     "name": "Atlantic salmon",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8103,7 +8110,7 @@
   },
   {
     "name": "Northern bald ibis",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9092,6 +9099,13 @@
     "isReturning": false
   },
   {
+    "name": "Giant Pacu",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
     "name": "Stoplight Parrotfish",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -10062,6 +10076,13 @@
   },
   {
     "name": "Parakeet auklet",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Rose-ringed Parakeet",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
