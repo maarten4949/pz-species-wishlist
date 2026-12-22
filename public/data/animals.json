@@ -187,7 +187,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -505,7 +505,7 @@
   },
   {
     "name": "Aye-Aye",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -549,7 +549,7 @@
   },
   {
     "name": "Mantled guereza",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -686,7 +686,7 @@
   },
   {
     "name": "Red-shanked douc",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2222,7 +2222,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 129,
+    "votes": 130,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2890,7 +2890,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2925,7 +2925,7 @@
   },
   {
     "name": "Orca",
-    "votes": 120,
+    "votes": 121,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3473,7 +3473,7 @@
   },
   {
     "name": "Coconut crab",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4393,7 +4393,7 @@
   },
   {
     "name": "Madagascar giant day gecko",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4575,7 +4575,7 @@
   },
   {
     "name": "Pig-nosed turtle",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4681,7 +4681,7 @@
   },
   {
     "name": "Rodriguez flying fox",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4877,7 +4877,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5223,7 +5223,7 @@
   },
   {
     "name": "Great white pelican",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5455,7 +5455,7 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5543,7 +5543,7 @@
   },
   {
     "name": "Bali myna",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5677,7 +5677,7 @@
   },
   {
     "name": "Golden pheasant",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5860,7 +5860,7 @@
   },
   {
     "name": "Southern ground hornbill",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6778,7 +6778,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 67,
+    "votes": 68,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7160,7 +7160,7 @@
   },
   {
     "name": "Fossa",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7630,7 +7630,7 @@
   },
   {
     "name": "Coquerel's Sifaka",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11175,6 +11175,13 @@
   {
     "name": "Blue poison dart frog",
     "votes": 3,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "African dwarf frog",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
