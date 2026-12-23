@@ -187,14 +187,14 @@
   },
   {
     "name": "Walrus",
-    "votes": 116,
+    "votes": 117,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Harbour seal",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1142,7 +1142,7 @@
   },
   {
     "name": "Ringed seal",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2181,7 +2181,7 @@
   },
   {
     "name": "Great white shark",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2554,7 +2554,7 @@
   },
   {
     "name": "Rainbow trout",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3722,7 +3722,7 @@
   },
   {
     "name": "Peacock mantis shrimp",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4416,7 +4416,7 @@
   },
   {
     "name": "Frilled-neck lizard",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5682,7 +5682,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 137,
+    "votes": 138,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5826,7 +5826,7 @@
   },
   {
     "name": "Common raven",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6122,7 +6122,7 @@
   },
   {
     "name": "Greater roadrunner",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6753,7 +6753,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 164,
+    "votes": 165,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6958,7 +6958,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6986,7 +6986,7 @@
   },
   {
     "name": "Ocelot",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7151,7 +7151,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8959,7 +8959,7 @@
   },
   {
     "name": "Baikal Seal",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9638,7 +9638,7 @@
   },
   {
     "name": "Caracal",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11255,7 +11255,7 @@
   },
   {
     "name": "Northern Cardinal",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
