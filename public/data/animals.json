@@ -102,7 +102,7 @@
   },
   {
     "name": "Red Wolf",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -187,7 +187,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 115,
+    "votes": 116,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -243,7 +243,7 @@
   },
   {
     "name": "American black bear",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -419,7 +419,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -455,14 +455,14 @@
   },
   {
     "name": "Sea otter",
-    "votes": 138,
+    "votes": 139,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "North American river otter",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -553,7 +553,7 @@
   },
   {
     "name": "Mantled guereza",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -691,7 +691,7 @@
   },
   {
     "name": "Emperor tamarin",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -916,7 +916,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -986,7 +986,7 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2090,7 +2090,7 @@
   },
   {
     "name": "Atlantic nurse shark",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2301,14 +2301,14 @@
   },
   {
     "name": "Arapaima",
-    "votes": 130,
+    "votes": 131,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Alligator gar",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2518,7 +2518,7 @@
   },
   {
     "name": "Lake sturgeon",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2554,7 +2554,7 @@
   },
   {
     "name": "Rainbow trout",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2568,7 +2568,7 @@
   },
   {
     "name": "Redtail catfish",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2576,7 +2576,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2605,7 +2605,7 @@
   },
   {
     "name": "Silver arowana",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2633,7 +2633,7 @@
   },
   {
     "name": "Australian lungfish",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2745,7 +2745,7 @@
   },
   {
     "name": "Great Barracuda",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2865,7 +2865,7 @@
   },
   {
     "name": "Queen parrotfish",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3070,7 +3070,7 @@
   },
   {
     "name": "Green sea turtle",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3084,7 +3084,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3603,7 +3603,7 @@
   },
   {
     "name": "Giant isopod",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3714,8 +3714,15 @@
     "isReturning": false
   },
   {
+    "name": "Atlantic sea nettle",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
     "name": "Peacock mantis shrimp",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3989,7 +3996,7 @@
   },
   {
     "name": "Spotted garden eel",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4870,7 +4877,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4884,7 +4891,7 @@
   },
   {
     "name": "California condor",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4905,6 +4912,13 @@
   },
   {
     "name": "Short-eared Owl",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Eastern Screech Owl",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -4975,7 +4989,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5031,7 +5045,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 90,
+    "votes": 91,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5251,7 +5265,7 @@
   },
   {
     "name": "American white pelican",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5322,7 +5336,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 110,
+    "votes": 111,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5386,7 +5400,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5435,7 +5449,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5668,7 +5682,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 136,
+    "votes": 137,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5812,7 +5826,7 @@
   },
   {
     "name": "Common raven",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7179,7 +7193,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7681,7 +7695,7 @@
   },
   {
     "name": "Chinook salmon",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8051,6 +8065,13 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+{
+    "name": "Queen conch",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Common Stonefish",
     "votes": 1,
@@ -8074,7 +8095,7 @@
   },
   {
     "name": "Queen Angelfish",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8476,7 +8497,7 @@
   },
   {
     "name": "Tiger pistol shrimp",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -9015,7 +9036,7 @@
   },
   {
     "name": "Splitfin Flashlight Fish",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9295,7 +9316,7 @@
   },
   {
     "name": "Great horned owl",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9372,7 +9393,7 @@
   },
   {
     "name": "Starfish",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -10482,7 +10503,7 @@
   },
   {
     "name": "Barred Owl",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12710,7 +12731,7 @@
     "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["java mouse deer"]
   },
   {
@@ -13089,7 +13110,7 @@
   },
   {
     "name": "Nudibranch",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -13355,7 +13376,7 @@
   },
   {
     "name": "Cinereous vulture",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
