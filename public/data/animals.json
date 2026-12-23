@@ -965,7 +965,7 @@
   },
   {
     "name": "Reeves's muntjac",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1072,7 +1072,7 @@
   },
   {
     "name": "Red-rumped agouti",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1149,7 +1149,7 @@
   },
   {
     "name": "Ribbon Seal",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1914,7 +1914,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5124,7 +5124,7 @@
   },
   {
     "name": "African pygmy goose",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5160,7 +5160,7 @@
   },
   {
     "name": "Mandarin duck",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5174,7 +5174,7 @@
   },
   {
     "name": "Red-breasted Goose",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5513,7 +5513,7 @@
   },
   {
     "name": "Great green macaw",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5590,7 +5590,7 @@
   },
   {
     "name": "Palm cockatoo",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5967,7 +5967,7 @@
   },
   {
     "name": "Luzon bleeding heart",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6016,7 +6016,7 @@
   },
   {
     "name": "Pink-headed fruit-dove",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6037,7 +6037,7 @@
   },
   {
     "name": "Raggiana bird-of paradise",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6072,7 +6072,7 @@
   },
   {
     "name": "Red crested turaco",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6136,7 +6136,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6717,7 +6717,7 @@
   },
   {
     "name": "Fischer's turaco",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7856,7 +7856,7 @@
   },
   {
     "name": "Violet turaco",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7877,7 +7877,7 @@
   },
   {
     "name": "Blackbuck",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7926,7 +7926,7 @@
   },
   {
     "name": "Dama gazelle",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8541,7 +8541,7 @@
   },
   {
     "name": "Eastern spotted skunk",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8859,7 +8859,7 @@
   },
   {
     "name": "Mountain bongo",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -9113,7 +9113,7 @@
   },
   {
     "name": "Yellow-footed rock wallaby",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11691,14 +11691,21 @@
   },
   {
     "name": "Beautiful fruit dove",
-    "votes": 3,
+    "votes": 4,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "rose-crowned fruit dove",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Jambu fruit dove",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12686,10 +12693,11 @@
   },
   {
     "name": "Chevrotain",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
+    "alternativeNames": ["java mouse deer"]
   },
   {
     "name": "greater Malay chevrotain",
@@ -13684,7 +13692,7 @@
   },
   {
     "name": "Goitered gazelle",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
