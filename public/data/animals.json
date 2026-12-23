@@ -1977,7 +1977,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2090,7 +2090,7 @@
   },
   {
     "name": "Atlantic nurse shark",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2251,7 +2251,7 @@
   },
   {
     "name": "Sandbar shark",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2265,7 +2265,7 @@
   },
   {
     "name": "Southern stingray",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2279,7 +2279,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 145,
+    "votes": 146,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2640,7 +2640,7 @@
   },
   {
     "name": "Flathead grey mullet",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -6739,7 +6739,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 158,
+    "votes": 159,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7709,7 +7709,7 @@
   },
   {
     "name": "Tiger shark",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9407,7 +9407,7 @@
   },
   {
     "name": "Long-spine porcupinefish",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9449,7 +9449,7 @@
   },
   {
     "name": "Spectacled Caiman",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
