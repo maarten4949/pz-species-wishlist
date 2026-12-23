@@ -66,7 +66,7 @@
   },
   {
     "name": "Moose",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -80,7 +80,7 @@
   },
   {
     "name": "Spectacled Bear",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -243,7 +243,7 @@
   },
   {
     "name": "American black bear",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -994,7 +994,7 @@
   },
   {
     "name": "Rocky mountain goat",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2441,7 +2441,7 @@
   },
   {
     "name": "Electric eel",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2816,7 +2816,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 61,
+    "votes": 62,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4870,7 +4870,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7296,7 +7296,7 @@
   },
   {
     "name": "Shetland pony",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -7845,7 +7845,7 @@
   },
   {
     "name": "Striped skunk",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9347,7 +9347,7 @@
   },
   {
     "name": "American mustang",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9725,7 +9725,7 @@
   },
   {
     "name": "Sockeye salmon",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
