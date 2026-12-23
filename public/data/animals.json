@@ -2518,7 +2518,7 @@
   },
   {
     "name": "Lake sturgeon",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2647,7 +2647,7 @@
   },
   {
     "name": "Beluga sturgeon",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2717,7 +2717,7 @@
   },
   {
     "name": "White sturgeon",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2837,7 +2837,7 @@
   },
   {
     "name": "Lookdown",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4975,7 +4975,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5527,7 +5527,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5668,7 +5668,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 135,
+    "votes": 136,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5960,7 +5960,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6739,7 +6739,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 162,
+    "votes": 163,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6845,7 +6845,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
