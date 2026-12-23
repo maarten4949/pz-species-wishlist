@@ -201,7 +201,7 @@
   },
   {
     "name": "Leopard seal",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -455,7 +455,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 141,
+    "votes": 142,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1605,7 +1605,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1993,7 +1993,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -3002,7 +3002,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 128,
+    "votes": 129,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3739,7 +3739,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 115,
+    "votes": 116,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4546,7 +4546,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -4972,7 +4972,7 @@
   },
   {
     "name": "Burrowing owl",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5035,7 +5035,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 104,
+    "votes": 105,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5514,7 +5514,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 126,
+    "votes": 127,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6981,7 +6981,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7095,7 +7095,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 77,
+    "votes": 78,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7139,7 +7139,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 67,
+    "votes": 68,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7217,7 +7217,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 94,
+    "votes": 95,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7266,7 +7266,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8729,10 +8729,11 @@
   },
   {
     "name": "Little penguin",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
-    "isReturning": true
+    "isReturning": true,
+    "alternativeNames": ["Blue Penguin", "Fairy penguin", "Little blue penguin"]
   },
   {
     "name": "Dingo",
@@ -9449,7 +9450,7 @@
   },
   {
     "name": "Great horned owl",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9792,7 +9793,7 @@
   },
   {
     "name": "Sand cat",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10685,7 +10686,7 @@
   },
   {
     "name": "Barred Owl",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
