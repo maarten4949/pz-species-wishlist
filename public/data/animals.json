@@ -73,7 +73,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 151,
+    "votes": 152,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -123,7 +123,7 @@
   },
   {
     "name": "Asian golden cat",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -222,7 +222,7 @@
   },
   {
     "name": "Steller sea lion",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -320,7 +320,7 @@
   },
   {
     "name": "African civet",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -455,7 +455,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 133,
+    "votes": 134,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -804,7 +804,7 @@
   },
   {
     "name": "Gerenuk",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1567,7 +1567,7 @@
   },
   {
     "name": "Virginia opossum",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1682,7 +1682,7 @@
   },
   {
     "name": "Western tufted deer",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2301,7 +2301,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 126,
+    "votes": 127,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2942,7 +2942,7 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4996,7 +4996,7 @@
   },
   {
     "name": "African fish eagle",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5045,10 +5045,11 @@
   },
   {
     "name": "Common kestrel",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Eurasian kestrel", "European kestrel", "Old world kestrel"]
   },
   {
     "name": "Crested caracara",
@@ -5067,7 +5068,7 @@
   },
   {
     "name": "Osprey",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5371,7 +5372,7 @@
   },
   {
     "name": "Grey heron",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5385,7 +5386,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5469,7 +5470,7 @@
   },
   {
     "name": "Budgerigar",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5491,7 +5492,7 @@
   },
   {
     "name": "Cockatiel",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5667,7 +5668,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 131,
+    "votes": 132,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5832,7 +5833,7 @@
   },
   {
     "name": "European kingfisher",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6674,7 +6675,7 @@
   },
   {
     "name": "Eurasian spoonbill",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6794,7 +6795,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6929,7 +6930,7 @@
   },
   {
     "name": "European badger",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6943,7 +6944,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7021,7 +7022,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7129,7 +7130,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7475,7 +7476,7 @@
   },
   {
     "name": "Indian giant squirrel",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -8010,7 +8011,7 @@
   },
   {
     "name": "European fallow deer",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8334,7 +8335,7 @@
   },
   {
     "name": "Coyote",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8589,7 +8590,7 @@
   },
   {
     "name": "Dingo",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9609,7 +9610,7 @@
   },
   {
     "name": "Caracal",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -12366,7 +12367,7 @@
   },
   {
     "name": "Antarctic Fur Seal",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12670,10 +12671,11 @@
   },
   {
     "name": "Sunda flying lemur",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["Malayan colugo"]
   },
   {
     "name": "Fisher",
