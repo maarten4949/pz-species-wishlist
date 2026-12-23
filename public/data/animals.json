@@ -2216,7 +2216,7 @@
   },
   {
     "name": "Largetooth sawfish",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2279,7 +2279,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 143,
+    "votes": 144,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2301,14 +2301,14 @@
   },
   {
     "name": "Arapaima",
-    "votes": 127,
+    "votes": 128,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Alligator gar",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2568,7 +2568,7 @@
   },
   {
     "name": "Redtail catfish",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2647,7 +2647,7 @@
   },
   {
     "name": "Beluga sturgeon",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4494,7 +4494,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -4856,7 +4856,7 @@
   },
   {
     "name": "Andean condor",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4954,7 +4954,7 @@
   },
   {
     "name": "Wedge-tailed eagle",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -4968,14 +4968,14 @@
   },
   {
     "name": "Powerful owl",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Snowy Owl",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5010,14 +5010,14 @@
   },
   {
     "name": "Black-breasted Buzzard",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Bald eagle",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5031,14 +5031,14 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Philippine eagle",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8356,7 +8356,7 @@
   },
   {
     "name": "Mekong Giant Catfish",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -10419,7 +10419,7 @@
   },
   {
     "name": "Giant freshwater stingray",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -10903,7 +10903,7 @@
   },
   {
     "name": "goonch catfish",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -11472,7 +11472,7 @@
   },
   {
     "name": "Red-tailed Black Cockatoo",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -14253,7 +14253,7 @@
   },
   {
     "name": "Tiger shovelnose catfish",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
