@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 154,
+    "votes": 155,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -455,7 +455,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 136,
+    "votes": 137,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2971,7 +2971,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3701,7 +3701,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4884,7 +4884,7 @@
   },
   {
     "name": "California condor",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5527,7 +5527,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5668,7 +5668,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 133,
+    "votes": 134,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5960,7 +5960,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6739,7 +6739,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 160,
+    "votes": 161,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6767,7 +6767,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -6795,7 +6795,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -6944,7 +6944,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 111,
+    "votes": 112,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7095,7 +7095,7 @@
   },
   {
     "name": "Koala",
-    "votes": 119,
+    "votes": 120,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
