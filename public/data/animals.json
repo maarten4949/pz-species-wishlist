@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 162,
+    "votes": 163,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -583,7 +583,7 @@
   },
   {
     "name": "Common Squirrel monkey",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2295,7 +2295,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 154,
+    "votes": 155,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2592,7 +2592,7 @@
   },
   {
     "name": "Redtail catfish",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -5585,7 +5585,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5662,7 +5662,7 @@
   },
   {
     "name": "Rainbow lorikeet",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5726,7 +5726,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 142,
+    "votes": 143,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6130,7 +6130,7 @@
   },
   {
     "name": "Red crested turaco",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7117,7 +7117,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7428,7 +7428,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 133,
+    "votes": 134,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7642,7 +7642,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 138,
+    "votes": 139,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8086,7 +8086,7 @@
   },
   {
     "name": "Red ruffed lemur",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9280,7 +9280,7 @@
   },
   {
     "name": "red-bellied pacu",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9968,7 +9968,7 @@
   },
   {
     "name": "Kirk's dik-dik",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11253,7 +11253,7 @@
   },
   {
     "name": "Bluestreak Cleaner Wrasse",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
