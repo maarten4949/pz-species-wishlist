@@ -1268,7 +1268,7 @@
   },
   {
     "name": "De Brazzas monkey",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -14780,13 +14780,6 @@
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
-  },
-  {
-    "name": "De Brazza's monkey",
-    "votes": 1,
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
     "isReturning": false
   },
   {
