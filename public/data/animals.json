@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 164,
+    "votes": 165,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -73,7 +73,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 158,
+    "votes": 159,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -1108,7 +1108,7 @@
   },
   {
     "name": "Patagonian mara",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1150,7 +1150,7 @@
   },
   {
     "name": "Ringed seal",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1597,7 +1597,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1804,7 +1804,7 @@
   },
   {
     "name": "Chinese alligator",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -2274,7 +2274,7 @@
   },
   {
     "name": "Spotted wobbegong",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2317,14 +2317,14 @@
   },
   {
     "name": "Arapaima",
-    "votes": 134,
+    "votes": 135,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Alligator gar",
-    "votes": 55,
+    "votes": 56,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2600,7 +2600,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -4589,7 +4589,7 @@
   },
   {
     "name": "Panther chameleon",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4638,7 +4638,7 @@
   },
   {
     "name": "Tokay gecko",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4729,7 +4729,7 @@
   },
   {
     "name": "Jackson's chameleon",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5451,7 +5451,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5500,7 +5500,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 124,
+    "votes": 125,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5726,7 +5726,7 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6861,7 +6861,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7081,7 +7081,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7103,7 +7103,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7182,7 +7182,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7224,7 +7224,7 @@
   },
   {
     "name": "Wolverine",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11317,7 +11317,7 @@
   },
   {
     "name": "Cuvier's dwarf caiman",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
