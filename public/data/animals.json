@@ -180,7 +180,7 @@
   },
   {
     "name": "Serval",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -4599,7 +4599,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 56,
+    "votes": 57,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5004,7 +5004,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5625,7 +5625,7 @@
   },
   {
     "name": "Blue and gold macaw",
-    "votes": 61,
+    "votes": 62,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5675,7 +5675,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7002,7 +7002,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7023,7 +7023,7 @@
   },
   {
     "name": "Mute swan",
-    "votes": 50,
+    "votes": 51,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7172,14 +7172,14 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Cougar",
-    "votes": 125,
+    "votes": 126,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7273,7 +7273,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
