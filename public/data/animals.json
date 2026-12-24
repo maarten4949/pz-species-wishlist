@@ -66,7 +66,7 @@
   },
   {
     "name": "Moose",
-    "votes": 133,
+    "votes": 134,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -102,7 +102,7 @@
   },
   {
     "name": "Red Wolf",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -237,7 +237,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 120,
+    "votes": 121,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -1798,7 +1798,7 @@
   },
   {
     "name": "American crocodile",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -2233,10 +2233,11 @@
   },
   {
     "name": "Largetooth sawfish",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["Freshwater Sawfish"]
   },
   {
     "name": "Leopard shark",
@@ -2318,14 +2319,14 @@
   },
   {
     "name": "Arapaima",
-    "votes": 139,
+    "votes": 140,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Alligator gar",
-    "votes": 57,
+    "votes": 58,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2367,7 +2368,7 @@
   },
   {
     "name": "Bluegill",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2536,7 +2537,7 @@
   },
   {
     "name": "Largemouth bass",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2572,14 +2573,14 @@
   },
   {
     "name": "Muskellunge",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Rainbow trout",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2601,7 +2602,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 101,
+    "votes": 102,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2630,7 +2631,7 @@
   },
   {
     "name": "Silver arowana",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2742,7 +2743,7 @@
   },
   {
     "name": "White sturgeon",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3116,7 +3117,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3125,6 +3126,13 @@
     "name": "Common spider crab",
     "votes": 1,
     "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Tasmanian giant crab",
+    "votes": 1,
+    "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
@@ -3151,7 +3159,7 @@
   },
   {
     "name": "Red king crab",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3366,6 +3374,20 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
+{
+    "name": "Eastern collared lizard",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+{
+    "name": "Mixtecan arboreal alligator lizard",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
   {
     "name": "Geoffroy's side-necked turtle",
     "votes": 0,
@@ -3460,10 +3482,12 @@
   },
   {
     "name": "New Caledonian giant gecko",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["Leachianus gecko"]
+
   },
   {
     "name": "Green tree python",
@@ -3607,7 +3631,7 @@
   },
   {
     "name": "Coconut crab",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3927,6 +3951,13 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+{
+    "name": "Swimming sea cucumber",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Triton's trumpet snail",
     "votes": 0,
@@ -3936,7 +3967,7 @@
   },
   {
     "name": "Variable bushy feather star",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3952,6 +3983,13 @@
     "name": "Atlantic mudskipper",
     "votes": 8,
     "habitatType": "Exhibit",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "Oyster toadfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
@@ -4230,7 +4268,7 @@
   },
   {
     "name": "Eastern hellbender",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -5352,7 +5390,7 @@
   },
   {
     "name": "Brown pelican",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5387,7 +5425,7 @@
   },
   {
     "name": "Common loon",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5551,7 +5589,7 @@
   },
   {
     "name": "Inca tern",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6999,7 +7037,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -7171,7 +7209,7 @@
   },
   {
     "name": "African Crested Porcupine",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7490,7 +7528,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 138,
+    "votes": 139,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7662,7 +7700,7 @@
   },
   {
     "name": "American badger",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8021,7 +8059,7 @@
   },
   {
     "name": "Striped skunk",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8529,7 +8567,7 @@
   },
   {
     "name": "Mekong Giant Catfish",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -8722,6 +8760,13 @@
   {
     "name": "European mink",
     "votes": 5,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+{
+    "name": "American mink",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9583,6 +9628,13 @@
   },
 {
     "name": "Morning sun sea star",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Crown of Thorns starfish",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
@@ -10462,7 +10514,7 @@
   },
   {
     "name": "Black-Crowned Night Heron",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10742,7 +10794,7 @@
   },
   {
     "name": "Whooping Crane",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10917,7 +10969,7 @@
   },
   {
     "name": "Gopher tortoise",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -11614,7 +11666,7 @@
   },
   {
     "name": "Atlantic Halibut",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -11670,7 +11722,7 @@
   },
   {
     "name": "Naked Basket Star",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -11712,6 +11764,13 @@
   },
   {
     "name": "Shingleback skink",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+{
+    "name": "Solomon Island Monkey Tailed Skink",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
@@ -12037,6 +12096,13 @@
   {
     "name": "Northern Shrike",
     "votes": 2,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+{
+    "name": "Hooded butcherbird",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12821,6 +12887,13 @@
   {
     "name": "Western rattlesnake",
     "votes": 4,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+{
+    "name": "Eastern Diamondback Rattlesnake",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -13736,7 +13809,7 @@
   },
   {
     "name": "Vermilion Rockfish",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -13778,6 +13851,13 @@
   },
   {
     "name": "Black Rockfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "arctic grayling",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -14291,7 +14371,7 @@
   },
   {
     "name": "Cottonmouth",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -15165,4 +15245,18 @@
     "isReturning": false,
     "alternativeNames": ["Lesser sulphur-crested cockatoork", "Yellow Crested Cockatoo"]
   }
+{
+    "name": "Atlantic Stingray",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "Eastern Mud Snake",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
 ]
