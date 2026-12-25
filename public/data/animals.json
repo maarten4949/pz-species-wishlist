@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 197,
+    "votes": 198,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -73,14 +73,14 @@
   },
   {
     "name": "Moose",
-    "votes": 149,
+    "votes": 150,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Jaguar",
-    "votes": 190,
+    "votes": 191,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -95,7 +95,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 200,
+    "votes": 201,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -194,7 +194,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 142,
+    "votes": 143,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -472,7 +472,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 166,
+    "votes": 167,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -604,7 +604,7 @@
   },
   {
     "name": "Common Squirrel monkey",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2395,7 +2395,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 163,
+    "votes": 164,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2648,7 +2648,7 @@
   },
   {
     "name": "Northern pike",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2677,7 +2677,7 @@
   },
   {
     "name": "Redtail catfish",
-    "votes": 56,
+    "votes": 57,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2721,7 +2721,7 @@
   },
   {
     "name": "Wels catfish",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2763,7 +2763,7 @@
   },
   {
     "name": "Beluga sturgeon",
-    "votes": 57,
+    "votes": 58,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3086,7 +3086,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 122,
+    "votes": 123,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3129,7 +3129,7 @@
   },
   {
     "name": "Orca",
-    "votes": 144,
+    "votes": 145,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3931,7 +3931,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 139,
+    "votes": 140,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5376,7 +5376,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6157,7 +6157,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 173,
+    "votes": 174,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6670,7 +6670,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7310,14 +7310,14 @@
   },
   {
     "name": "California sea lion",
-    "votes": 189,
+    "votes": 190,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Green iguana",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -7345,7 +7345,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7380,7 +7380,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 94,
+    "votes": 95,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7472,7 +7472,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -7523,7 +7523,7 @@
   },
   {
     "name": "European badger",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7537,7 +7537,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 145,
+    "votes": 146,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7608,7 +7608,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7623,7 +7623,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 142,
+    "votes": 143,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7638,7 +7638,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 85,
+    "votes": 86,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7653,21 +7653,21 @@
   },
   {
     "name": "African Crested Porcupine",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "King penguin",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
   },
   {
     "name": "Alpine Ibex",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7703,7 +7703,7 @@
   },
   {
     "name": "Koala",
-    "votes": 145,
+    "votes": 146,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7717,7 +7717,7 @@
   },
   {
     "name": "Mandrill",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7745,7 +7745,7 @@
   },
   {
     "name": "Raccoon",
-    "votes": 90,
+    "votes": 91,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7753,7 +7753,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 111,
+    "votes": 112,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7795,14 +7795,14 @@
   },
   {
     "name": "Pygmy hippopotamus",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Grey seal",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7993,7 +7993,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 163,
+    "votes": 164,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8166,7 +8166,7 @@
   },
   {
     "name": "Fossa",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8222,7 +8222,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 164,
+    "votes": 165,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8574,7 +8574,7 @@
   },
   {
     "name": "Indian rhinoceros",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8666,7 +8666,7 @@
   },
   {
     "name": "Clouded leopard",
-    "votes": 90,
+    "votes": 91,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8920,7 +8920,7 @@
   },
   {
     "name": "Hamadryas baboon",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9324,7 +9324,7 @@
   },
   {
     "name": "Black-tailed prairie dog",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
