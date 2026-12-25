@@ -66,7 +66,7 @@
   },
   {
     "name": "Moose",
-    "votes": 136,
+    "votes": 137,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -187,14 +187,14 @@
   },
   {
     "name": "Walrus",
-    "votes": 128,
+    "votes": 129,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Harbour seal",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -223,7 +223,7 @@
   },
   {
     "name": "Steller sea lion",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -457,7 +457,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 152,
+    "votes": 153,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -935,7 +935,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1949,7 +1949,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2020,7 +2020,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 67,
+    "votes": 68,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2889,7 +2889,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3867,7 +3867,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 124,
+    "votes": 125,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5158,7 +5158,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 61,
+    "votes": 62,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5256,7 +5256,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5437,7 +5437,7 @@
   },
   {
     "name": "Canadian goose",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7111,7 +7111,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 175,
+    "votes": 176,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7393,7 +7393,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7408,7 +7408,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 131,
+    "votes": 132,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7423,7 +7423,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7531,7 +7531,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7580,7 +7580,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
