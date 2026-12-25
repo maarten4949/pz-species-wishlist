@@ -95,7 +95,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 206,
+    "votes": 207,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -794,7 +794,7 @@
   },
   {
     "name": "African pygmy goat",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2391,7 +2391,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 185,
+    "votes": 186,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3111,7 +3111,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 124,
+    "votes": 125,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3119,7 +3119,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 151,
+    "votes": 152,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3154,7 +3154,7 @@
   },
   {
     "name": "Orca",
-    "votes": 147,
+    "votes": 148,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -6031,7 +6031,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6196,7 +6196,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 179,
+    "votes": 180,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7349,7 +7349,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 195,
+    "votes": 196,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7834,7 +7834,7 @@
   },
   {
     "name": "Pygmy hippopotamus",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
