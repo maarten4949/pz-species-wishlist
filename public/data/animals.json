@@ -424,7 +424,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["American pine marten"]
+    "alternativeNames": ["American pine marten"]
   },
   {
     "name": "Ring tailed coati",
@@ -1498,7 +1498,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Kangaroo Island grey kangaroo"]
+    "alternativeNames": ["Kangaroo Island grey kangaroo"]
   },
   {
     "name": "Greater bilby",
@@ -1541,7 +1541,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["Fiji banded iguana"]
+    "alternativeNames": ["Fiji banded iguana"]
   },
   {
     "name": "Emperor penguin",
@@ -1989,7 +1989,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false,
-        "alternativeNames": ["Kaka"]
+    "alternativeNames": ["Kaka"]
   },
   {
     "name": "Kagu",
@@ -4822,7 +4822,11 @@
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["green basilisk", "double crested basilisk", " Jesus Christ lizard"]
+    "alternativeNames": [
+      "green basilisk",
+      "double crested basilisk",
+      " Jesus Christ lizard"
+    ]
   },
   {
     "name": "Tiger keelback",
@@ -4908,14 +4912,14 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Hagen's pit viper",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Russel's Viper",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -5087,7 +5091,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
- {
+  {
     "name": "Little brown bat",
     "votes": 1,
     "habitatType": "Aviary",
@@ -6070,7 +6074,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["tricolored lory", "western black-capped lory"]
+    "alternativeNames": ["tricolored lory", "western black-capped lory"]
   },
   {
     "name": "Black-necked stilt",
@@ -6131,7 +6135,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["yellow-naped parrot"]
+    "alternativeNames": ["yellow-naped parrot"]
   },
   {
     "name": "Blue-winged Amazon",
@@ -6839,7 +6843,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
- {
+  {
     "name": "Whooper swan",
     "votes": 2,
     "habitatType": "Aviary",
@@ -7506,7 +7510,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Chinese desert cat", "Chinese steppe cat"]
+    "alternativeNames": ["Chinese desert cat", "Chinese steppe cat"]
   },
   {
     "name": "Olive baboon",
@@ -8665,7 +8669,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
- {
+  {
     "name": "Greater bulldog bat",
     "votes": 1,
     "habitatType": "Aviary",
@@ -8728,7 +8732,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Peppermint Angelfish",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -10091,7 +10095,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["horned boxfish"]
+    "alternativeNames": ["horned boxfish"]
   },
   {
     "name": "Greater rhea",
@@ -10950,7 +10954,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["Pied Cormorant","pied shag", "great pied cormorant"]
+    "alternativeNames": ["Pied Cormorant", "pied shag", "great pied cormorant"]
   },
   {
     "name": "Double-crested cormorant",
@@ -11068,8 +11072,7 @@
   },
   {
     "name": "Laysan Albatross",
-    "votes": 67
-,
+    "votes": 67,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11606,7 +11609,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["green-cheeked conure"]
+    "alternativeNames": ["green-cheeked conure"]
   },
   {
     "name": "Red-crowned kakariki",
@@ -11849,7 +11852,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
- {
+  {
     "name": "Blue Mackerel",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -12201,7 +12204,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["long-billed cockatoo", "slender-billed corella"]
+    "alternativeNames": ["long-billed cockatoo", "slender-billed corella"]
   },
   {
     "name": "Sarus Crane",
@@ -13287,7 +13290,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
- {
+  {
     "name": "Sperm Whale",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -14828,7 +14831,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Woodward's wallaroo"]
+    "alternativeNames": ["Woodward's wallaroo"]
   },
   {
     "name": "Onager",
@@ -15469,7 +15472,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
- {
+  {
     "name": "Common earthworm",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -16082,7 +16085,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["yellow giant octopus"]
+    "alternativeNames": ["yellow giant octopus"]
   },
   {
     "name": "Texas Longhorn",
