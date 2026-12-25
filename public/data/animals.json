@@ -66,7 +66,7 @@
   },
   {
     "name": "Moose",
-    "votes": 140,
+    "votes": 141,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -385,7 +385,7 @@
   },
   {
     "name": "Eurasian otter",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -406,7 +406,7 @@
   },
   {
     "name": "European pine marten",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -935,7 +935,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -963,7 +963,7 @@
   },
   {
     "name": "Western Roe deer",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2598,7 +2598,7 @@
   },
   {
     "name": "Northern pike",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -3065,7 +3065,7 @@
   },
   {
     "name": "Harbour porpoise",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5685,7 +5685,7 @@
   },
   {
     "name": "Grey-crowned crane",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6528,7 +6528,7 @@
   },
   {
     "name": "Western capercaillie",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6753,7 +6753,7 @@
   },
  {
     "name": "Whooper swan",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7180,6 +7180,13 @@
     "isReturning": true
   },
   {
+    "name": "Steppe Lemming",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Mission golden-eyed tree frog",
     "votes": 4,
     "habitatType": "Exhibit",
@@ -7315,7 +7322,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7344,7 +7351,7 @@
   },
   {
     "name": "European badger",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7451,7 +7458,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7559,7 +7566,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 104,
+    "votes": 105,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7580,7 +7587,7 @@
   },
   {
     "name": "Wolverine",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8170,7 +8177,7 @@
   },
   {
     "name": "Atlantic salmon",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -13063,7 +13070,7 @@
   },
   {
     "name": "Willow Grouse",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
