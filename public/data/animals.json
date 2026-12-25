@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 203,
+    "votes": 204,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -1668,7 +1668,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2010,7 +2010,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2032,7 +2032,7 @@
   },
   {
     "name": "Gentoo penguin",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2420,7 +2420,7 @@
   },
   {
     "name": "Alligator gar",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3154,7 +3154,7 @@
   },
   {
     "name": "Orca",
-    "votes": 146,
+    "votes": 147,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4552,7 +4552,7 @@
   },
   {
     "name": "Alligator snapping turtle",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5915,7 +5915,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 149,
+    "votes": 150,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7647,7 +7647,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 56,
+    "votes": 57,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7770,7 +7770,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7820,7 +7820,7 @@
   },
   {
     "name": "Southern cassowary",
-    "votes": 119,
+    "votes": 120,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8047,7 +8047,7 @@
   },
   {
     "name": "North Island brown kiwi",
-    "votes": 55,
+    "votes": 56,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
