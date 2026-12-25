@@ -1083,7 +1083,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 67,
+    "votes": 68,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1091,7 +1091,7 @@
   },
   {
     "name": "North American porcupine",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1638,14 +1638,14 @@
   },
   {
     "name": "Rock hyrax",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Short beaked echidna",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2035,6 +2035,13 @@
   },
   {
     "name": "Coral catshark",
+    "votes": 2,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Chain catshark",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -2303,7 +2310,7 @@
   },
   {
     "name": "Ocellate river stingray",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2331,14 +2338,14 @@
   },
   {
     "name": "Spotted wobbegong",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Southern stingray",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2374,7 +2381,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 158,
+    "votes": 159,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2395,7 +2402,7 @@
   },
   {
     "name": "American paddlefish",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2409,7 +2416,7 @@
   },
   {
     "name": "Banded archerfish",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2522,7 +2529,7 @@
   },
   {
     "name": "Electric eel",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2606,7 +2613,7 @@
   },
   {
     "name": "Lake sturgeon",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2635,7 +2642,7 @@
   },
   {
     "name": "Muskellunge",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2656,7 +2663,7 @@
   },
   {
     "name": "Redtail catfish",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2664,7 +2671,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2918,7 +2925,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3172,7 +3179,7 @@
   },
   {
     "name": "Green sea turtle",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3186,7 +3193,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 57,
+    "votes": 58,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3243,7 +3250,7 @@
   },
   {
     "name": "Chambered nautilus",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3840,7 +3847,7 @@
   },
   {
     "name": "Atlantic horseshoe crab",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3896,7 +3903,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 134,
+    "votes": 135,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4136,7 +4143,7 @@
   },
   {
     "name": "Common seahorse",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4185,7 +4192,7 @@
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4255,7 +4262,7 @@
   },
   {
     "name": "lumpfish",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4331,7 +4338,7 @@
   },
   {
     "name": "Chinese giant salamander",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4394,7 +4401,7 @@
   },
   {
     "name": "Eastern hellbender",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4972,14 +4979,14 @@
   },
   {
     "name": "Asian Giant Softshell Turtle",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
   },
   {
     "name": "Pig-nosed turtle",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5195,7 +5202,7 @@
   },
   {
     "name": "California condor",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5307,7 +5314,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 117,
+    "votes": 118,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5349,7 +5356,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 129,
+    "votes": 130,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5488,7 +5495,7 @@
   },
   {
     "name": "Canadian goose",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5553,7 +5560,7 @@
   },
   {
     "name": "King Eider",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5736,7 +5743,7 @@
   },
   {
     "name": "Grey-crowned crane",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5851,7 +5858,7 @@
   },
   {
     "name": "Budgerigar",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6081,7 +6088,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 166,
+    "votes": 167,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6397,7 +6404,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 125,
+    "votes": 126,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6840,7 +6847,7 @@
   },
   {
     "name": "Mallard",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8820,7 +8827,7 @@
   },
   {
     "name": "American flamingo",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true,
@@ -11369,7 +11376,7 @@
   },
   {
     "name": "The Little Barrier giant wētā",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -14647,7 +14654,7 @@
   },
   {
     "name": "Vermilion Rockfish",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -14703,7 +14710,7 @@
   },
   {
     "name": "Wolf eel",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
