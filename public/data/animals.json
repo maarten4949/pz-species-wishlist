@@ -30,7 +30,7 @@
   },
   {
     "name": "Alpaca",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -52,7 +52,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 187,
+    "votes": 188,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -73,7 +73,7 @@
   },
   {
     "name": "Moose",
-    "votes": 143,
+    "votes": 144,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -194,14 +194,14 @@
   },
   {
     "name": "Walrus",
-    "votes": 136,
+    "votes": 137,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Harbour seal",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -464,7 +464,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 158,
+    "votes": 159,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -942,7 +942,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1020,7 +1020,7 @@
   },
   {
     "name": "Rocky mountain goat",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1978,7 +1978,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2352,7 +2352,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 176,
+    "votes": 177,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3073,14 +3073,14 @@
   },
   {
     "name": "Beluga",
-    "votes": 141,
+    "votes": 142,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Commerson's dolphin",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5209,7 +5209,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5307,7 +5307,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5786,7 +5786,7 @@
   },
   {
     "name": "European white stork",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5807,7 +5807,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 135,
+    "votes": 136,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7696,7 +7696,7 @@
   },
   {
     "name": "Pygmy hippopotamus",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7767,7 +7767,7 @@
   },
   {
     "name": "Somali wild ass",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7901,7 +7901,7 @@
   },
   {
     "name": "North Island brown kiwi",
-    "votes": 50,
+    "votes": 51,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -9259,7 +9259,7 @@
   },
   {
     "name": "Little penguin",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true,
@@ -9353,7 +9353,7 @@
   },
   {
     "name": "Highland Cattle",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9974,7 +9974,7 @@
   },
   {
     "name": "Narwhal",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10507,7 +10507,7 @@
   },
   {
     "name": "Pallas's cat",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -14219,7 +14219,7 @@
   },
   {
     "name": "western honey bee",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
