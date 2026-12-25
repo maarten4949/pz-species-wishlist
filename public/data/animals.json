@@ -321,7 +321,7 @@
   },
   {
     "name": "Aardwolf",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -950,7 +950,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 104,
+    "votes": 105,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1028,7 +1028,7 @@
   },
   {
     "name": "Rocky mountain goat",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1631,7 +1631,7 @@
   },
   {
     "name": "Virginia opossum",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3080,7 +3080,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 117,
+    "votes": 118,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3588,7 +3588,7 @@
   },
   {
     "name": "Thorny devil",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3820,7 +3820,7 @@
   },
   {
     "name": "Rubber Ducky Isopod",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3904,7 +3904,7 @@
   },
   {
     "name": "Orchid mantis",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3995,7 +3995,7 @@
   },
   {
     "name": "Caribbean land hermit crab",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4458,7 +4458,7 @@
   },
   {
     "name": "Pacman frog",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4493,7 +4493,7 @@
   },
   {
     "name": "Alligator snapping turtle",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -6100,7 +6100,7 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7113,7 +7113,7 @@
   },
   {
     "name": "Pileated woodpecker",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7437,7 +7437,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7466,7 +7466,7 @@
   },
   {
     "name": "European badger",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7632,7 +7632,7 @@
   },
   {
     "name": "Brown-throated sloth",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7696,7 +7696,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 107,
+    "votes": 108,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7809,7 +7809,7 @@
   },
   {
     "name": "Somali wild ass",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8073,7 +8073,7 @@
   },
   {
     "name": "Emu",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8941,7 +8941,7 @@
   },
   {
     "name": "Blue-footed Booby",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9145,7 +9145,7 @@
   },
   {
     "name": "Purple sea urchin",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -9374,7 +9374,7 @@
   },
   {
     "name": "Tamworth Pig",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9763,7 +9763,7 @@
   },
   {
     "name": "Domestic Horse",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10016,7 +10016,7 @@
   },
   {
     "name": "Narwhal",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10143,7 +10143,7 @@
   },
   {
     "name": "Starfish",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -10368,7 +10368,7 @@
   },
   {
     "name": "Eastern gray squirrel",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12095,7 +12095,7 @@
   },
   {
     "name": "Luna moth",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -12448,7 +12448,7 @@
   },
   {
     "name": "Sea bunny",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -12954,7 +12954,7 @@
   },
   {
     "name": "Blue poison dart frog",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -13202,7 +13202,7 @@
   },
   {
     "name": "Domestic cat",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
