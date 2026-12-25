@@ -66,7 +66,7 @@
   },
   {
     "name": "Moose",
-    "votes": 139,
+    "votes": 140,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -80,7 +80,7 @@
   },
   {
     "name": "Spectacled Bear",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -187,7 +187,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 130,
+    "votes": 131,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -202,7 +202,7 @@
   },
   {
     "name": "Leopard seal",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -844,7 +844,7 @@
   },
   {
     "name": "Gaur",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1027,7 +1027,7 @@
   },
   {
     "name": "Sumatran rhinoceros",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1366,7 +1366,7 @@
   },
   {
     "name": "Chital deer",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1423,7 +1423,7 @@
   },
   {
     "name": "Javan rhinoceros",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1616,7 +1616,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1717,7 +1717,7 @@
   },
   {
     "name": "Western tufted deer",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1921,7 +1921,7 @@
   },
   {
     "name": "Helmeted guineafowl",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -1949,14 +1949,14 @@
   },
   {
     "name": "Kakapo",
-    "votes": 55,
+    "votes": 56,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "New Zealand kākā",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -2323,7 +2323,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 169,
+    "votes": 170,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2345,14 +2345,14 @@
   },
   {
     "name": "Arapaima",
-    "votes": 149,
+    "votes": 150,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Alligator gar",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2889,7 +2889,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3015,7 +3015,7 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3058,7 +3058,7 @@
   },
   {
     "name": "Dugong",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3867,7 +3867,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 128,
+    "votes": 129,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4788,7 +4788,7 @@
   },
   {
     "name": "Tuatara",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5143,7 +5143,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5158,7 +5158,7 @@
   },
   {
     "name": "California condor",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5444,7 +5444,7 @@
   },
   {
     "name": "Black swan",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5643,7 +5643,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5685,7 +5685,7 @@
   },
   {
     "name": "Grey-crowned crane",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5886,7 +5886,7 @@
   },
   {
     "name": "Kea",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6331,7 +6331,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 116,
+    "votes": 117,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6514,7 +6514,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6528,7 +6528,7 @@
   },
   {
     "name": "Western capercaillie",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7012,7 +7012,7 @@
   },
   {
     "name": "Green peafowl",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7167,7 +7167,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7358,7 +7358,7 @@
   },
   {
     "name": "Common wombat",
-    "votes": 61,
+    "votes": 62,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7502,7 +7502,7 @@
   },
   {
     "name": "Koala",
-    "votes": 134,
+    "votes": 135,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7530,7 +7530,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7580,7 +7580,7 @@
   },
   {
     "name": "Southern cassowary",
-    "votes": 102,
+    "votes": 103,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7792,14 +7792,14 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 150,
+    "votes": 151,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "North Island brown kiwi",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7922,7 +7922,7 @@
   },
   {
     "name": "Emu",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8021,7 +8021,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8043,7 +8043,7 @@
   },
   {
     "name": "Nine-banded armadillo",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8345,7 +8345,7 @@
   },
   {
     "name": "Indian rhinoceros",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8832,7 +8832,7 @@
   },
   {
     "name": "Australian pelican",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9288,7 +9288,7 @@
   },
   {
     "name": "Great blue turaco",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9654,7 +9654,7 @@
   },
   {
     "name": "Swamp Wallaby",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10575,7 +10575,7 @@
   },
   {
     "name": "Common Eider",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12022,7 +12022,7 @@
   },
   {
     "name": "Mexican Wolf",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12951,7 +12951,7 @@
   },
   {
     "name": "Blue duck",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -14010,7 +14010,7 @@
   },
   {
     "name": "Marsh crocodile",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -14902,7 +14902,7 @@
   },
   {
     "name": "South Island takahe",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
