@@ -73,7 +73,7 @@
   },
   {
     "name": "Moose",
-    "votes": 148,
+    "votes": 149,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -95,7 +95,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 199,
+    "votes": 200,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -194,7 +194,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 141,
+    "votes": 142,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -244,7 +244,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 138,
+    "votes": 139,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -428,7 +428,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -472,7 +472,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 165,
+    "votes": 166,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -956,7 +956,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 106,
+    "votes": 107,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2070,7 +2070,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2395,7 +2395,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 162,
+    "votes": 163,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3086,7 +3086,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3094,7 +3094,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 148,
+    "votes": 149,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3931,7 +3931,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 138,
+    "votes": 139,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5883,7 +5883,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 143,
+    "votes": 144,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7660,7 +7660,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7745,7 +7745,7 @@
   },
   {
     "name": "Raccoon",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
