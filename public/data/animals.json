@@ -22,7 +22,7 @@
   },
   {
     "name": "Giant otter",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -59,7 +59,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 207,
+    "votes": 208,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -201,14 +201,14 @@
   },
   {
     "name": "Walrus",
-    "votes": 146,
+    "votes": 147,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Harbour seal",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -435,7 +435,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1120,7 +1120,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1163,7 +1163,7 @@
   },
   {
     "name": "Patagonian mara",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1683,7 +1683,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2039,7 +2039,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -3261,7 +3261,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4750,7 +4750,7 @@
   },
   {
     "name": "Frilled-neck lizard",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -7392,7 +7392,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 198,
+    "votes": 199,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7427,7 +7427,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7462,7 +7462,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7626,7 +7626,7 @@
   },
   {
     "name": "Common wombat",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7813,7 +7813,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8155,7 +8155,7 @@
   },
   {
     "name": "Quokka",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8378,7 +8378,7 @@
   },
   {
     "name": "Nine-banded armadillo",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9034,7 +9034,7 @@
   },
   {
     "name": "Hamadryas baboon",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9438,7 +9438,7 @@
   },
   {
     "name": "Black-tailed prairie dog",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
