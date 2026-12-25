@@ -428,11 +428,11 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames": ["South American Coati", "Ring-tailed Coati"]
+    "alternativeNames": ["South American Coati", "Ring-tailed Coati", "Southern coati"]
   },
   {
     "name": "Ringtail",
@@ -461,6 +461,14 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
+  },
+  {
+    "name": "Southern Sea otter",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames":["California sea otter"]
   },
   {
     "name": "Sea otter",
@@ -653,7 +661,7 @@
   },
   {
     "name": "Geoffroy's spider monkey",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -942,7 +950,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5326,7 +5334,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5826,7 +5834,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 139,
+    "votes": 140,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5942,7 +5950,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7281,7 +7289,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7551,7 +7559,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 85,
+    "votes": 86,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7928,7 +7936,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 157,
+    "votes": 158,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8157,14 +8165,14 @@
   },
   {
     "name": "Okapi",
-    "votes": 160,
+    "votes": 161,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Plains bison",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -9351,7 +9359,7 @@
   },
   {
     "name": "Siberian Tiger",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -9430,7 +9438,7 @@
   },
   {
     "name": "Pronghorn antelope",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10114,7 +10122,7 @@
   },
   {
     "name": "Greater rhea",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
