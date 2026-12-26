@@ -194,7 +194,7 @@
   },
   {
     "name": "Serval",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -251,7 +251,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 158,
+    "votes": 159,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -479,7 +479,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 182,
+    "votes": 183,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2058,7 +2058,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 72,
+    "votes": 73,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2432,7 +2432,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 202,
+    "votes": 203,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5405,7 +5405,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 79,
+    "votes": 80,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5559,7 +5559,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 151,
+    "votes": 152,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5573,7 +5573,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 127,
+    "votes": 128,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5918,7 +5918,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 143,
+    "votes": 144,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6038,7 +6038,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 169,
+    "votes": 170,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6473,7 +6473,7 @@
   },
   {
     "name": "Common raven",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6658,7 +6658,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 139,
+    "votes": 140,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7836,7 +7836,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7966,7 +7966,7 @@
   },
   {
     "name": "Raccoon",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -10955,7 +10955,7 @@
   },
   {
     "name": "Pallas's cat",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
