@@ -22,7 +22,7 @@
   },
   {
     "name": "Giant otter",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -420,7 +420,7 @@
   },
   {
     "name": "European pine marten",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -577,7 +577,7 @@
   },
   {
     "name": "Black Howler",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1232,6 +1232,13 @@
   {
     "name": "Ringed seal",
     "votes": 13,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Saimaa ringed seal",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2454,7 +2461,7 @@
   },
   {
     "name": "Greenland shark",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2469,7 +2476,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 183,
+    "votes": 184,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2610,7 +2617,7 @@
   },
   {
     "name": "Fathead Minnow",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3037,7 +3044,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 95,
+    "votes": 96,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4816,11 +4823,11 @@
   },
   {
     "name": "common European adder",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames": ["common European viper"]
+    "alternativeNames": ["common European viper", "common adder"]
   },
   {
     "name": "Emerald tree boa",
@@ -5562,7 +5569,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 139,
+    "votes": 140,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5632,7 +5639,7 @@
   },
   {
     "name": "Philippine eagle",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6041,7 +6048,7 @@
   },
   {
     "name": "Grey heron",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6104,7 +6111,7 @@
   },
   {
     "name": "Great white pelican",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6407,7 +6414,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 209,
+    "votes": 210,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6602,7 +6609,7 @@
   },
   {
     "name": "European kingfisher",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6991,7 +6998,7 @@
   },
   {
     "name": "Western capercaillie",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7237,7 +7244,7 @@
   },
   {
     "name": "Mallard",
-    "votes": 45,
+    "votes": 46,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7477,6 +7484,13 @@
   {
     "name": "Pileated woodpecker",
     "votes": 9,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Great spotted woodpecker",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7801,7 +7815,7 @@
   },
   {
     "name": "Mute swan",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7873,7 +7887,7 @@
   },
   {
     "name": "European badger",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7887,7 +7901,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 175,
+    "votes": 176,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7958,7 +7972,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7988,7 +8002,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8111,7 +8125,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 129,
+    "votes": 130,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8160,7 +8174,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -9127,7 +9141,7 @@
   },
   {
     "name": "European fallow deer",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11192,7 +11206,7 @@
   },
   {
     "name": "Scottish wildcat",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -14048,7 +14062,7 @@
   },
   {
     "name": "Willow Grouse",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
