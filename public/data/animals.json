@@ -59,7 +59,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 234,
+    "votes": 233,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -186,7 +186,7 @@
   },
   {
     "name": "Canadian lynx",
-    "votes": 24,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -251,7 +251,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 160,
+    "votes": 159,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -5450,7 +5450,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5618,7 +5618,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 128,
+    "votes": 127,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6392,7 +6392,7 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 53,
+    "votes": 52,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6400,7 +6400,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 206,
+    "votes": 205,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7807,7 +7807,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 118,
+    "votes": 117,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -7973,7 +7973,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 103,
+    "votes": 102,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8540,7 +8540,7 @@
   },
   {
     "name": "Fossa",
-    "votes": 64,
+    "votes": 63,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8603,7 +8603,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 107,
+    "votes": 106,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -9112,7 +9112,7 @@
   },
   {
     "name": "European fallow deer",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10965,7 +10965,7 @@
   },
   {
     "name": "Striped hyena",
-    "votes": 22,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
