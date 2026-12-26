@@ -80,7 +80,7 @@
   },
   {
     "name": "Moose",
-    "votes": 177,
+    "votes": 178,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -102,7 +102,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 237,
+    "votes": 238,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -479,7 +479,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 190,
+    "votes": 191,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -566,7 +566,7 @@
   },
   {
     "name": "Dusky Langur",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1559,10 +1559,11 @@
   },
   {
     "name": "Eastern grey kangaroo",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames":["great grey kangaroo"]
   },
   {
     "name": "Western grey kangaroo",
@@ -6036,7 +6037,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 156,
+    "votes": 157,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7853,7 +7854,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 144,
+    "votes": 145,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7895,7 +7896,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true
@@ -7917,7 +7918,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8033,7 +8034,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8041,7 +8042,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 107,
+    "votes": 108,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8136,7 +8137,7 @@
   },
   {
     "name": "Koala",
-    "votes": 175,
+    "votes": 176,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8150,7 +8151,7 @@
   },
   {
     "name": "Mandrill",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8164,7 +8165,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 116,
+    "votes": 117,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8186,7 +8187,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 132,
+    "votes": 133,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
