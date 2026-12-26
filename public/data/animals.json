@@ -3204,7 +3204,7 @@
   },
   {
     "name": "Orca",
-    "votes": 158,
+    "votes": 159,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3339,7 +3339,7 @@
   },
   {
     "name": "Chambered nautilus",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4935,7 +4935,7 @@
   },
   {
     "name": "Panther chameleon",
-    "votes": 53,
+    "votes": 54,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5352,7 +5352,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5381,7 +5381,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 73,
+    "votes": 74,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5653,7 +5653,7 @@
   },
   {
     "name": "Black swan",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6428,7 +6428,7 @@
   },
   {
     "name": "Common raven",
-    "votes": 62,
+    "votes": 63,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7611,7 +7611,7 @@
   },
   {
     "name": "Mute swan",
-    "votes": 61,
+    "votes": 62,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -7683,7 +7683,7 @@
   },
   {
     "name": "European badger",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7725,7 +7725,7 @@
   },
   {
     "name": "Ocelot",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7914,7 +7914,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 119,
+    "votes": 120,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7935,7 +7935,7 @@
   },
   {
     "name": "Wolverine",
-    "votes": 85,
+    "votes": 86,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9571,6 +9571,13 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
+ {
+    "name": "European hare",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
   {
     "name": "Little penguin",
     "votes": 57,
@@ -9667,7 +9674,7 @@
   },
   {
     "name": "Highland Cattle",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10916,7 +10923,7 @@
   },
   {
     "name": "Scottish wildcat",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -11942,7 +11949,7 @@
   },
   {
     "name": "Jamtland goat",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -14183,6 +14190,13 @@
   },
   {
     "name": "Jamaican boa",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+ {
+    "name": "Jamaican turquoise anole",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
