@@ -102,7 +102,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 240,
+    "votes": 241,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -123,7 +123,7 @@
   },
   {
     "name": "Asian leopard cat",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -265,7 +265,7 @@
   },
   {
     "name": "Kodiak brown bear",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -486,7 +486,7 @@
   },
   {
     "name": "North American river otter",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -735,7 +735,7 @@
   },
   {
     "name": "Pygmy Slow loris",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1733,7 +1733,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5361,7 +5361,7 @@
   },
   {
     "name": "Linnaeus' two-toed sloth",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -5369,7 +5369,7 @@
   },
   {
     "name": "Hoffmann’s two-toed sloth",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5390,7 +5390,7 @@
   },
   {
     "name": "Common vampire bat",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5446,7 +5446,7 @@
   },
   {
     "name": "Ghost bat",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5460,7 +5460,7 @@
   },
   {
     "name": "Painted bat",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -6316,7 +6316,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 127,
+    "votes": 128,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7411,7 +7411,7 @@
   },
   {
     "name": "Sun conure",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -8043,7 +8043,7 @@
   },
   {
     "name": "Margay",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8087,7 +8087,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 108,
+    "votes": 109,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8109,7 +8109,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 105,
+    "votes": 106,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8161,14 +8161,14 @@
   },
   {
     "name": "Brown-throated sloth",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Pygmy three-toed sloth",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8210,7 +8210,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 117,
+    "votes": 118,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8281,7 +8281,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -9277,7 +9277,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9305,7 +9305,7 @@
   },
   {
     "name": "Greater Japanese horseshoe bat",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9908,7 +9908,7 @@
   },
   {
     "name": "European mink",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10045,7 +10045,7 @@
   },
   {
     "name": "Himalayan Brown Bear",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10195,7 +10195,7 @@
   },
   {
     "name": "Hammerhead bat",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11322,7 +11322,7 @@
   },
   {
     "name": "Pallas's cat",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -13530,7 +13530,7 @@
   },
   {
     "name": "Bengal slow loris",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -16163,7 +16163,7 @@
   },
   {
     "name": "Galapagos sea lion",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -17146,7 +17146,7 @@
   },
   {
     "name": "Seba’s Short-Tailed Bat",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": false
