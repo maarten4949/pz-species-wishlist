@@ -59,7 +59,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 242,
+    "votes": 243,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -251,7 +251,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 161,
+    "votes": 162,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -328,7 +328,7 @@
   },
   {
     "name": "Aardwolf",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1047,7 +1047,7 @@
   },
   {
     "name": "Reeves's muntjac",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1653,7 +1653,7 @@
   },
   {
     "name": "Black and rufous sengi",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1703,7 +1703,7 @@
   },
   {
     "name": "Virginia opossum",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1725,7 +1725,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1733,7 +1733,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1856,7 +1856,7 @@
   },
   {
     "name": "Eurasian red squirrel",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2089,7 +2089,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 77,
+    "votes": 78,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -3760,7 +3760,7 @@
   },
   {
     "name": "Thorny devil",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3803,7 +3803,7 @@
   },
   {
     "name": "European hamster",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3817,10 +3817,18 @@
   },
   {
     "name": "American pika",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
+  },
+  {
+    "name": "Ili pika",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames":["magic rabbit"]
   },
   {
     "name": "Hottentot Golden Mole",
@@ -3845,7 +3853,7 @@
   },
   {
     "name": "American lobster",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3859,7 +3867,7 @@
   },
   {
     "name": "Atlas moth",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4111,7 +4119,7 @@
   },
   {
     "name": "Peacock mantis shrimp",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4414,7 +4422,7 @@
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5125,7 +5133,7 @@
   },
   {
     "name": "Tokay gecko",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5354,7 +5362,7 @@
   },
   {
     "name": "Naked mole rat",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -6344,7 +6352,7 @@
   },
   {
     "name": "Kea",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6691,7 +6699,7 @@
   },
   {
     "name": "European kingfisher",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7053,7 +7061,7 @@
   },
   {
     "name": "Greater roadrunner",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7552,7 +7560,7 @@
   },
   {
     "name": "Great potoo",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8094,7 +8102,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8481,7 +8489,7 @@
   },
   {
     "name": "Eastern quoll",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9284,7 +9292,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 37,
+    "votes": 38,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9468,7 +9476,7 @@
   },
   {
     "name": "Brazilian guinea pig",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10373,7 +10381,7 @@
   },
   {
     "name": "Lesser egyptian jerboa",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11105,7 +11113,7 @@
   },
   {
     "name": "Least Weasel",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11182,14 +11190,14 @@
   },
   {
     "name": "Caracal",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Sand cat",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11431,7 +11439,7 @@
   },
   {
     "name": "Kirk's dik-dik",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -13390,7 +13398,7 @@
   },
   {
     "name": "Sea bunny",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -16971,7 +16979,7 @@
   },
   {
     "name": "blue sea dragon",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
