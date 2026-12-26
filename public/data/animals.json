@@ -80,7 +80,7 @@
   },
   {
     "name": "Moose",
-    "votes": 160,
+    "votes": 161,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -251,7 +251,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 151,
+    "votes": 152,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -1494,7 +1494,7 @@
   },
   {
     "name": "South american tapir",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -6044,7 +6044,7 @@
   },
   {
     "name": "Blue and gold macaw",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6109,7 +6109,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 117,
+    "votes": 118,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6275,7 +6275,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 192,
+    "votes": 193,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6605,7 +6605,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 134,
+    "votes": 135,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7470,7 +7470,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 207,
+    "votes": 208,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7533,7 +7533,7 @@
   },
   {
     "name": "Proboscis monkey",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7654,7 +7654,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7704,7 +7704,7 @@
   },
   {
     "name": "Common wombat",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7776,7 +7776,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7813,7 +7813,7 @@
   },
   {
     "name": "African Crested Porcupine",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8170,7 +8170,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 181,
+    "votes": 182,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8407,7 +8407,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 183,
+    "votes": 184,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8866,7 +8866,7 @@
   },
   {
     "name": "Black-and-white ruffed lemur",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8887,7 +8887,7 @@
   },
   {
     "name": "Red ruffed lemur",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8923,7 +8923,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -14292,7 +14292,7 @@
   },
   {
     "name": "Common silky anteater",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -15558,7 +15558,7 @@
   },
   {
     "name": "Green aracari",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
