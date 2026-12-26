@@ -595,7 +595,7 @@
     "isReturning": false,
     "alternativeNames": [
       "Colombian red howler",
-      "Venezuelan red howler monkey",
+      "Venezuelan red howler monkey"
     ]
   },
   {
@@ -4621,7 +4621,7 @@
     "votes": 6,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["Argentine horned frog", "ornate horned frog",
     "Argentine wide-mouthed frog"]
   },
@@ -5038,7 +5038,7 @@
     "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["Electric blue day gecko"]
   },
   {
@@ -6663,7 +6663,7 @@
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["Bengali finch","Bengalese finch"]
   },
   {
@@ -10137,7 +10137,7 @@
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["heckel discus"]
   },
   {
@@ -11194,7 +11194,7 @@
     "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["Southern rockhopper penguin"]
   },
   {
@@ -12624,7 +12624,7 @@
     "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["sargo"]
   },
   {
@@ -12868,7 +12868,7 @@
     "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["Pūkeko"]
   },
   {
@@ -13984,7 +13984,7 @@
     "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames":["European Goldfinch"]
   },
   {
