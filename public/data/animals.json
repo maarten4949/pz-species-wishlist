@@ -208,7 +208,7 @@
   },
   {
     "name": "Harbour seal",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -435,7 +435,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 106,
+    "votes": 107,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -983,7 +983,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1132,7 +1132,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1252,7 +1252,7 @@
   },
   {
     "name": "African Forest Elephant",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1695,7 +1695,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1791,7 +1791,7 @@
   },
   {
     "name": "Soay sheep",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1826,7 +1826,7 @@
   },
   {
     "name": "Eurasian red squirrel",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1841,7 +1841,7 @@
   },
   {
     "name": "European polecat",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2172,7 +2172,7 @@
   },
   {
     "name": "Atlantic cod",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2186,7 +2186,7 @@
   },
   {
     "name": "Ornate wrasse",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2837,7 +2837,7 @@
   },
   {
     "name": "Beluga sturgeon",
-    "votes": 59,
+    "votes": 60,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3873,7 +3873,7 @@
   },
   {
     "name": "European lobster",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4027,7 +4027,7 @@
   },
   {
     "name": "Peacock mantis shrimp",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4764,7 +4764,7 @@
   },
   {
     "name": "Emerald tree boa",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4800,7 +4800,7 @@
   },
   {
     "name": "Green anaconda",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5381,7 +5381,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5423,6 +5423,13 @@
   },
   {
     "name": "Northern white-faced owl",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+{
+    "name": "Bohemian waxwing",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -5493,7 +5500,7 @@
   },
   {
     "name": "Spectacled owl",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5515,6 +5522,13 @@
   {
     "name": "Black-breasted Buzzard",
     "votes": 2,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+{
+    "name": "Common buzzard",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5561,7 +5575,7 @@
   },
   {
     "name": "Crested caracara",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5590,6 +5604,13 @@
   },
   {
     "name": "Prairie Falcon",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+{
+    "name": "Philippine falconet",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -5993,7 +6014,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 166,
+    "votes": 167,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6015,7 +6036,7 @@
   },
   {
     "name": "Razorbill",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6037,7 +6058,7 @@
   },
   {
     "name": "Budgerigar",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6130,7 +6151,7 @@
   },
   {
     "name": "Kea",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6463,7 +6484,7 @@
   },
   {
     "name": "European kingfisher",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6521,10 +6542,18 @@
   },
   {
     "name": "Eurasian bullfinch",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
+  },
+{
+    "name": "Society finch",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+    "alternativeNames": ["Bengali finch","Bengalese finch"]
   },
   {
     "name": "Greater bird of paradise",
@@ -6591,7 +6620,7 @@
   },
   {
     "name": "Java sparrow",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6640,6 +6669,13 @@
   },
   {
     "name": "Wood Pigeon",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+{
+    "name": "Trocaz Pigeon",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -6809,7 +6845,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 91,
+    "votes": 92,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6830,7 +6866,7 @@
   },
   {
     "name": "Zebra finch",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6844,7 +6880,7 @@
   },
   {
     "name": "Gouldian finch",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7245,7 +7281,7 @@
   },
   {
     "name": "Red-legged seriema",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8652,6 +8688,13 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
+{
+    "name": "Tenerife Lizard",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
   {
     "name": "Black caiman",
     "votes": 11,
@@ -9029,7 +9072,7 @@
   },
   {
     "name": "Giant cuttlefish",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -9198,7 +9241,7 @@
   },
   {
     "name": "Kererū",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -9924,7 +9967,7 @@
   },
   {
     "name": "Blue discus",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -10585,7 +10628,7 @@
   },
   {
     "name": "Northern gannet",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10930,7 +10973,7 @@
   },
   {
     "name": "Scottish wildcat",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -11999,7 +12042,7 @@
   },
   {
     "name": "Red-crowned kakariki",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -12275,7 +12318,7 @@
   },
   {
     "name": "European Seabass",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -12353,6 +12396,13 @@
   },
   {
     "name": "Red Porgy",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "Salema Porgy",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -12636,6 +12686,13 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
+{
+    "name": "Golden Dove",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
   {
     "name": "Diamond dove",
     "votes": 2,
@@ -12771,7 +12828,7 @@
   },
   {
     "name": "European Conger",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -13666,10 +13723,11 @@
   },
   {
     "name": "Goldfinch",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
+    "alternativeNames":["European Goldfinch"]
   },
   {
     "name": "Double-barred finch",
@@ -14797,7 +14855,7 @@
   },
   {
     "name": "Eurasian blue tit",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -15114,7 +15172,14 @@
   },
   {
     "name": "Superb fruit dove",
-    "votes": 2,
+    "votes": 3,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+{
+    "name": "Hawfinch",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
