@@ -258,7 +258,7 @@
   },
   {
     "name": "American black bear",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -906,7 +906,7 @@
   },
   {
     "name": "Greater kudu",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3014,7 +3014,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 84,
+    "votes": 85,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4006,7 +4006,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 151,
+    "votes": 152,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4630,7 +4630,7 @@
   },
   {
     "name": "Green mamba",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4779,7 +4779,7 @@
   },
   {
     "name": "Gaboon viper",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4793,7 +4793,7 @@
   },
   {
     "name": "Eastern coral snake",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4863,7 +4863,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5521,7 +5521,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 144,
+    "votes": 145,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7769,7 +7769,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 156,
+    "votes": 157,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7799,10 +7799,11 @@
   },
   {
     "name": "African Crested Porcupine",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": true,
+    "alternativeNames": ["African Porcupine"]
   },
   {
     "name": "King penguin",
@@ -7956,7 +7957,7 @@
   },
   {
     "name": "Red river hog",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8392,14 +8393,14 @@
   },
   {
     "name": "Okapi",
-    "votes": 181,
+    "votes": 182,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Plains bison",
-    "votes": 98,
+    "votes": 99,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8837,7 +8838,7 @@
   },
   {
     "name": "Sloth bear",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9858,7 +9859,7 @@
   },
   {
     "name": "Mountain bongo",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
