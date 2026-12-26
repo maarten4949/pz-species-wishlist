@@ -102,7 +102,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 239,
+    "votes": 240,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -123,7 +123,7 @@
   },
   {
     "name": "Asian leopard cat",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -216,7 +216,7 @@
   },
   {
     "name": "Leopard seal",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -356,7 +356,7 @@
   },
   {
     "name": "Black footed ferret",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1352,7 +1352,7 @@
   },
   {
     "name": "Groundhog",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1718,7 +1718,7 @@
   },
   {
     "name": "Rock hyrax",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1733,7 +1733,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1856,7 +1856,7 @@
   },
   {
     "name": "Eurasian red squirrel",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2089,7 +2089,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2746,7 +2746,7 @@
   },
   {
     "name": "Neon tetra",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2844,6 +2844,28 @@
     "votes": 25,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Welsh whitefish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false,
+    "alternativeNames":["gwyniad"]
+  },
+  {
+    "name": "Welsh Mountain Pony",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Welsh Mountain sheep",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
     "isReturning": false
   },
   {
@@ -3597,7 +3619,7 @@
   },
   {
     "name": "Ribbon eel",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4061,14 +4083,14 @@
   },
   {
     "name": "Orchid mantis",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 165,
+    "votes": 166,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4202,7 +4224,7 @@
   },
   {
     "name": "Regal jumping spider",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4300,7 +4322,7 @@
   },
   {
     "name": "Atlantic mudskipper",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4336,7 +4358,7 @@
   },
   {
     "name": "Common seahorse",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4736,7 +4758,7 @@
   },
   {
     "name": "Black mamba",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5013,7 +5035,7 @@
   },
   {
     "name": "Leopard gecko",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5332,7 +5354,7 @@
   },
   {
     "name": "Naked mole rat",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5803,7 +5825,7 @@
   },
   {
     "name": "Black swan",
-    "votes": 39,
+    "votes": 40,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6214,7 +6236,7 @@
   },
   {
     "name": "African grey parrot",
-    "votes": 66,
+    "votes": 67,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6459,7 +6481,7 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7220,7 +7242,7 @@
   },
   {
     "name": "Tawny owl",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7256,7 +7278,7 @@
   },
   {
     "name": "Red kite",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7734,7 +7756,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 221,
+    "votes": 222,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7941,7 +7963,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 104,
+    "votes": 105,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8210,7 +8232,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 134,
+    "votes": 135,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8259,7 +8281,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 117,
+    "votes": 118,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8395,7 +8417,7 @@
   },
   {
     "name": "Japanese dwarf flying squirrel",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9255,12 +9277,12 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
   },
-  {
+   {
     "name": "Dusky Fruit Bat",
     "votes": 1,
     "habitatType": "Aviary",
@@ -9834,6 +9856,14 @@
     "isReturning": false
   },
   {
+    "name": "Dwarf pygmy goby",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Fish",
+    "isReturning": false,
+    "alternativeNames":["Philippine goby"]
+  },
+  {
     "name": "Sulawesi flying fox",
     "votes": 1,
     "habitatType": "Aviary",
@@ -10343,7 +10373,7 @@
   },
   {
     "name": "Baikal Seal",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10448,7 +10478,7 @@
   },
   {
     "name": "Domestic Horse",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10857,7 +10887,7 @@
   },
   {
     "name": "Starfish",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -11152,7 +11182,7 @@
   },
   {
     "name": "Sand cat",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -12448,7 +12478,7 @@
   },
   {
     "name": "Green-cheeked parakeet",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -14165,7 +14195,7 @@
   },
   {
     "name": "Domestic dog",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -15889,7 +15919,7 @@
   },
   {
     "name": "Firefly squid",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -16650,6 +16680,20 @@
   },
   {
     "name": "African giant millipede",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Trapdoor spider",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Hawaiian happy-face spider",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
