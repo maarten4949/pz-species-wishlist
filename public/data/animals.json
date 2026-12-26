@@ -2361,6 +2361,13 @@
     "isReturning": false
   },
   {
+    "name": "American Anglerfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
     "name": "Horn shark",
     "votes": 7,
     "habitatType": "Aquarium",
@@ -2965,7 +2972,7 @@
   },
   {
     "name": "Clown featherback",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -3121,7 +3128,7 @@
   },
   {
     "name": "Yellow boxfish",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3313,7 +3320,7 @@
   },
   {
     "name": "Tasmanian giant crab",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3362,7 +3369,7 @@
   },
   {
     "name": "Bowmouth guitarfish",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4183,6 +4190,13 @@
     "isReturning": false
   },
   {
+    "name": "Lesser Adjutant",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Bush Dog",
     "votes": 21,
     "habitatType": "Terrestrial",
@@ -4345,8 +4359,15 @@
     "isReturning": false
   },
   {
+    "name": "Harlequin Ghost Pipefish",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
     "name": "Red lipped batfish",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4429,6 +4450,20 @@
   },
   {
     "name": "Glass frog",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Reticulated Glass Frog",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Ghost Glass Frog",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
@@ -4541,7 +4576,7 @@
   },
   {
     "name": "Tomato frog",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -5106,6 +5141,13 @@
     "isReturning": false
   },
   {
+    "name": "Narrow-headed Softshell Turtle",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+  {
     "name": "Florida softshell turtle",
     "votes": 3,
     "habitatType": "Exhibit",
@@ -5230,7 +5272,7 @@
   },
   {
     "name": "Naked mole rat",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -5680,7 +5722,7 @@
   },
   {
     "name": "Anhinga",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5842,6 +5884,20 @@
     "isReturning": false
   },
   {
+    "name": "Peruvian Pelican",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Spot-billed Pelican",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "American white pelican",
     "votes": 5,
     "habitatType": "Aviary",
@@ -5850,7 +5906,7 @@
   },
   {
     "name": "Pink-backed pelican",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5885,7 +5941,7 @@
   },
   {
     "name": "Dalmatian pelican",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5992,7 +6048,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 130,
+    "votes": 131,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6005,8 +6061,22 @@
     "isReturning": false
   },
   {
+    "name": "Wattled Jacana",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Royal spoonbill",
     "votes": 2,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Yellow-billed Spoonbill",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6241,6 +6311,13 @@
     "animalCategory": "Birds",
     "isReturning": false,
     "alternativeNames": ["umbrella cockatoo"]
+  },
+  {
+    "name": "Long-wattled Umbrellabird",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
   },
   {
     "name": "Rainbow lorikeet",
@@ -6598,7 +6675,7 @@
   },
   {
     "name": "Twelve-wired bird-of-paradise",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7357,7 +7434,7 @@
   },
   {
     "name": "Great potoo",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7546,6 +7623,13 @@
     "isReturning": false
   },
   {
+    "name": "European Monkfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
     "name": "California sea lion",
     "votes": 214,
     "habitatType": "Terrestrial",
@@ -7597,6 +7681,20 @@
   {
     "name": "Mission golden-eyed tree frog",
     "votes": 4,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Yucatan Casque-headed Tree Frog",
+    "votes": 4,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Turtle Frog",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -8062,6 +8160,13 @@
   },
   {
     "name": "Flying gurnard",
+    "votes": 2,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Atlantic Stargazer",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -9203,6 +9308,13 @@
     "isReturning": false
   },
   {
+    "name": "Southern Bald Ibis",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Saiga Antelope",
     "votes": 19,
     "habitatType": "Terrestrial",
@@ -9866,7 +9978,7 @@
   },
   {
     "name": "Giant armadillo",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10059,6 +10171,13 @@
   {
     "name": "Baikal Seal",
     "votes": 9,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Hooded Seal",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10512,6 +10631,27 @@
     "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["horned boxfish"]
+  },
+  {
+    "name": "Sarcastic Fringehead",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Elephant Nose Fish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Horn Nosed Boxfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
   },
   {
     "name": "Greater rhea",
@@ -11264,7 +11404,7 @@
   },
   {
     "name": "Black Ghost Knifefish",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -11549,6 +11689,13 @@
     "isReturning": false
   },
   {
+    "name": "Yellow-Crowned Night Heron",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Laysan Albatross",
     "votes": 68,
     "habitatType": "Aviary",
@@ -11573,6 +11720,13 @@
   {
     "name": "Wrinkled hornbill",
     "votes": 2,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Helmeted Hornbill",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12559,6 +12713,13 @@
     "isReturning": false
   },
   {
+    "name": "Whistling Heron",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Yellow-headed day gecko",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -12854,6 +13015,13 @@
   },
   {
     "name": "Atlantic Blue Crab",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Robber Crab",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
@@ -13485,6 +13653,14 @@
     "isReturning": false
   },
   {
+    "name": "Abah River Flying Frog",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false,
+    "alternativeNames": ["Wallace's Flying Frog"]
+  },
+  {
     "name": "Dentate Marsupial Frog",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -13777,6 +13953,13 @@
   },
   {
     "name": "Bushveld rain frog",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Desert Rain Frog",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
@@ -15697,6 +15880,13 @@
     "isReturning": false
   },
   {
+    "name": "African Woolly-necked Stork",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Oriental stork",
     "votes": 2,
     "habitatType": "Aviary",
@@ -15740,11 +15930,19 @@
   },
   {
     "name": "Long-nosed horned frog",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false,
     "alternativeNames": ["Malayan horned frog", "Malayan leaf frog"]
+  },
+  {
+    "name": "Waxy Monkey Leaf Frog",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false,
+    "alternativeNames": ["Waxy Monkey Tree Frog"]
   },
   {
     "name": "American red squirrel",
@@ -16579,6 +16777,13 @@
     "isReturning": false
   },
   {
+    "name": "Darwin's Frog",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
     "name": "Spring peeper",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -16729,6 +16934,13 @@
   },
   {
     "name": "Bare-throated tiger heron",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Rufescent Tiger Heron",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
