@@ -59,7 +59,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 230,
+    "votes": 231,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -80,7 +80,7 @@
   },
   {
     "name": "Moose",
-    "votes": 168,
+    "votes": 169,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -102,7 +102,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 231,
+    "votes": 232,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -201,7 +201,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 165,
+    "votes": 166,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -479,7 +479,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 184,
+    "votes": 185,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -892,7 +892,7 @@
   },
   {
     "name": "Gaur",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1900,7 +1900,7 @@
     "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
-    "isReturning": false
+    "isReturning": false,
     "alternativeNames": ["Tomistoma", "Sunda gharial"]
   },
   {
@@ -2455,7 +2455,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 177,
+    "votes": 178,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3178,7 +3178,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 169,
+    "votes": 170,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -6591,7 +6591,7 @@
   },
   {
     "name": "Greater bird of paradise",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7767,7 +7767,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 169,
+    "votes": 170,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7906,7 +7906,7 @@
   },
   {
     "name": "Iberian Ibex",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -7934,7 +7934,7 @@
   },
   {
     "name": "Koala",
-    "votes": 163,
+    "votes": 164,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8240,7 +8240,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 188,
+    "votes": 189,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8421,7 +8421,7 @@
   },
   {
     "name": "Fossa",
-    "votes": 63,
+    "votes": 64,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8477,7 +8477,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 191,
+    "votes": 192,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -13505,6 +13505,13 @@
     "animalCategory": "Amphibians",
     "isReturning": false,
     "alternativeNames": ["Johnstone's whistling frog", "Montserrat whistling frog"]
+  },
+{
+    "name": "Common coquí",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
   },
   {
     "name": "California newt",
