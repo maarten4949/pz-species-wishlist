@@ -59,7 +59,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 222,
+    "votes": 223,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -201,7 +201,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 161,
+    "votes": 162,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1494,7 +1494,7 @@
   },
   {
     "name": "South american tapir",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2432,7 +2432,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 199,
+    "votes": 200,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3161,7 +3161,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 135,
+    "votes": 136,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3169,7 +3169,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 166,
+    "votes": 167,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -6275,7 +6275,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 196,
+    "votes": 197,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -8170,7 +8170,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 184,
+    "votes": 185,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8407,7 +8407,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 188,
+    "votes": 189,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9638,7 +9638,7 @@
   },
   {
     "name": "Siberian Tiger",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
