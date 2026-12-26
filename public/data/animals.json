@@ -500,6 +500,14 @@
     "alternativeNames": ["South American river otter"]
   },
   {
+    "name": "Rakali",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames":["rabe", "Australian otter"]
+  },
+  {
     "name": "White-nosed coati",
     "votes": 23,
     "habitatType": "Terrestrial",
@@ -1551,7 +1559,7 @@
   },
   {
     "name": "Eastern grey kangaroo",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1566,7 +1574,7 @@
   },
   {
     "name": "Greater bilby",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1680,7 +1688,7 @@
   },
   {
     "name": "Numbat",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1709,7 +1717,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1717,7 +1725,7 @@
   },
   {
     "name": "Sugar glider",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2144,7 +2152,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 96,
+    "votes": 97,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2243,7 +2251,7 @@
   },
   {
     "name": "Leatherback sea turtle",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -2334,7 +2342,7 @@
   },
   {
     "name": "Epaulette shark",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3305,7 +3313,7 @@
   },
   {
     "name": "Loggerhead sea turtle",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3481,7 +3489,7 @@
   },
   {
     "name": "Greater blue-ringed octopus",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3706,7 +3714,7 @@
   },
   {
     "name": "Thorny devil",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4036,7 +4044,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 164,
+    "votes": 165,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4353,7 +4361,7 @@
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 67,
+    "votes": 68,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4838,7 +4846,7 @@
   },
   {
     "name": "Frilled-neck lizard",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5085,7 +5093,7 @@
   },
   {
     "name": "Red-Bellied Black Snake",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5757,7 +5765,7 @@
   },
   {
     "name": "Black swan",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5872,6 +5880,13 @@
   {
     "name": "Wood duck",
     "votes": 24,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Australian wood duck",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6335,7 +6350,7 @@
   },
   {
     "name": "Rainbow lorikeet",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6430,7 +6445,7 @@
   },
   {
     "name": "Sulphur crested cockatoo",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6637,6 +6652,13 @@
     "isReturning": false
   },
   {
+    "name": "Azure kingfisher",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "European robin",
     "votes": 2,
     "habitatType": "Aviary",
@@ -6752,14 +6774,14 @@
   },
   {
     "name": "Superb lyrebird",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 147,
+    "votes": 148,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6970,7 +6992,7 @@
   },
   {
     "name": "Tawny frogmouth",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6984,7 +7006,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 97,
+    "votes": 98,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7195,7 +7217,7 @@
   },
   {
     "name": "Brahminy kite",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7286,7 +7308,7 @@
   },
   {
     "name": "Australian White Ibis",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7314,7 +7336,7 @@
   },
   {
     "name": "Galah cockatoo",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7702,7 +7724,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 93,
+    "votes": 94,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7751,7 +7773,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 111,
+    "votes": 112,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7908,17 +7930,18 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 179,
+    "votes": 180,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Common wombat",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": true,
+    "alternativeNames":["bare-nosed wombat"]
   },
   {
     "name": "Southern hairy-nosed wombat",
@@ -8082,7 +8105,7 @@
   },
   {
     "name": "Koala",
-    "votes": 172,
+    "votes": 173,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8110,7 +8133,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 114,
+    "votes": 115,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8160,7 +8183,7 @@
   },
   {
     "name": "Southern cassowary",
-    "votes": 141,
+    "votes": 142,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8275,14 +8298,14 @@
   },
   {
     "name": "Common brushtail possum",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "Common ringtail possum",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8459,7 +8482,7 @@
   },
   {
     "name": "Quokka",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8532,7 +8555,7 @@
   },
   {
     "name": "Emu",
-    "votes": 119,
+    "votes": 120,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8921,7 +8944,7 @@
   },
   {
     "name": "Lace monitor",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -9727,11 +9750,11 @@
   },
   {
     "name": "Tiger quoll",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames": ["Spotted Quoll"]
+    "alternativeNames": ["Spotted Quoll", "spotted-tailed quoll"]
   },
   {
     "name": "Dormouse",
@@ -9826,7 +9849,7 @@
   },
   {
     "name": "Little penguin",
-    "votes": 64,
+    "votes": 65,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true,
@@ -9834,7 +9857,7 @@
   },
   {
     "name": "Dingo",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10417,7 +10440,7 @@
   },
   {
     "name": "Yellow-footed rock wallaby",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10770,7 +10793,7 @@
   },
   {
     "name": "Australian sea lion",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -13220,7 +13243,7 @@
   },
   {
     "name": "Shingleback skink",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -13438,6 +13461,13 @@
     "alternativeNames": ["Cape Fur Seal"]
   },
   {
+    "name": "Australian fur seal",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "New Zealand fur seal",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -13509,6 +13539,13 @@
   },
   {
     "name": "rose-crowned fruit dove",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Wompoo fruit dove",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -16928,7 +16965,7 @@
   },
   {
     "name": "Greater glider",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -16939,6 +16976,14 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
+  },
+  {
+    "name": "narrow-toed feathertail glider",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames":["pygmy gliding possum", "pygmy phalanger", "flying mouse"]
   },
   {
     "name": "Siamese fireback",
