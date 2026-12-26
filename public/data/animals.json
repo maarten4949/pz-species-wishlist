@@ -80,7 +80,7 @@
   },
   {
     "name": "Moose",
-    "votes": 175,
+    "votes": 176,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -879,7 +879,7 @@
   },
   {
     "name": "Gerenuk",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1488,7 +1488,7 @@
   },
   {
     "name": "Grevy's zebra",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2505,7 +2505,7 @@
   },
   {
     "name": "American paddlefish",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2601,6 +2601,14 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
+  },
+  {
+    "name": "Mexican tetra",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false,
+    "alternativeNames":["blind cave fish", "blind cave characin", " blind cave tetra"]
   },
   {
     "name": "Green discus",
@@ -2756,6 +2764,14 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
+  },
+  {
+    "name": "glass catfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false,
+    "alternativeNames":["Kryptopterus bicirrhis"]
   },
   {
     "name": "Ripsaw catfish",
@@ -3306,7 +3322,7 @@
   },
   {
     "name": "Green sea turtle",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4205,6 +4221,13 @@
     "isReturning": false
   },
   {
+    "name": "Eastern tiger swallowtail",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
     "name": "Barn Swallow",
     "votes": 2,
     "habitatType": "Aviary",
@@ -4361,7 +4384,7 @@
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4670,7 +4693,14 @@
   },
   {
     "name": "Olm",
-    "votes": 9,
+    "votes": 10,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Black olm",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4684,7 +4714,7 @@
   },
   {
     "name": "Amazon Matamata",
-    "votes": 14,
+    "votes": 15,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5301,7 +5331,7 @@
   },
   {
     "name": "Linnaeus' two-toed sloth",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -5893,7 +5923,7 @@
   },
   {
     "name": "Pied Avocet",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6119,7 +6149,7 @@
   },
   {
     "name": "European white stork",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6184,7 +6214,7 @@
   },
   {
     "name": "Budgerigar",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6617,14 +6647,14 @@
   },
   {
     "name": "European bee eater",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "European kingfisher",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -8663,7 +8693,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 200,
+    "votes": 201,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8776,6 +8806,13 @@
   },
   {
     "name": "Irukandji jellyfish",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Golden jellyfish",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
@@ -9171,6 +9208,14 @@
     "isReturning": true
   },
   {
+    "name": "Greek tortoise",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Reptiles",
+    "isReturning": false,
+    "alternativeNames":["Moorish tortoise", "spur-thighed tortoise"]
+  },
+  {
     "name": "Socorro dove",
     "votes": 2,
     "habitatType": "Aviary",
@@ -9256,6 +9301,14 @@
     "isReturning": false
   },
   {
+    "name": "Florida horse conch",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false,
+    "alternativeNames":["giant horse conch"]
+  },
+  {
     "name": "Common Stonefish",
     "votes": 3,
     "habitatType": "Exhibit",
@@ -9327,6 +9380,13 @@
   },
   {
     "name": "European rabbit",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Angora rabbit",
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -10519,7 +10579,7 @@
   },
   {
     "name": "Maui dolphin",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10906,7 +10966,7 @@
   },
   {
     "name": "Northern gannet",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11220,6 +11280,14 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
+  },
+  {
+    "name": "giant hatchetfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false,
+    "alternativeNames":["Thoracocharax securis"]
   },
   {
     "name": "Ochre sea star",
@@ -11786,6 +11854,14 @@
   },
   {
     "name": "Northern royal albatross",
+    "votes": 2,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false,
+    "alternativeNames": ["Toroa"]
+  },
+  {
+    "name": "Amsterdam albatross",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -12129,6 +12205,13 @@
     "isReturning": false
   },
   {
+    "name": "Vietbocap canhi",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
     "name": "Antilles Pink Toe Tarantula",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -12313,7 +12396,7 @@
   },
   {
     "name": "Ring-necked parakeet",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12340,6 +12423,14 @@
     "animalCategory": "Birds",
     "isReturning": false,
     "alternativeNames": ["Red-crowned parakeet"]
+  },
+  {
+    "name": "Alexandrine parakeet",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false,
+    "alternativeNames": ["Alexandrine parrot"]
   },
   {
     "name": "Silver pheasant",
@@ -13815,6 +13906,13 @@
     "isReturning": false
   },
   {
+    "name": "Wallcreeper",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Daurian pika",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -14291,7 +14389,7 @@
   },
   {
     "name": "South Island Hector's dolphin",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -14740,6 +14838,13 @@
   },
   {
     "name": "Kitti’s hog-nosed bat",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Jamaican greater funnel-eared bat",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
@@ -15589,7 +15694,7 @@
   },
   {
     "name": "Yelloweye Rockfish",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -15719,6 +15824,22 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
+  },
+  {
+    "name": "Cape bushbuck",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames":["imbabala", "southern bushbuck"]
+  },
+  {
+    "name": "Mountain nyala",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames":["balbok"]
   },
   {
     "name": "Firefly squid",
@@ -15941,6 +16062,30 @@
     "alternativeNames":["virile crayfish", "eastern crayfish"]
   },
   {
+    "name": "Neolissochilus pnar",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Invertebrates",
+    "isReturning": false,
+    "alternativeNames":["northern blindfish"]
+  },
+  {
+    "name": "Northern cavefish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Invertebrates",
+    "isReturning": false,
+    "alternativeNames":["northern blindfish"]
+  },
+  {
+    "name": "Waterfall climbing cave fish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Invertebrates",
+    "isReturning": false,
+    "alternativeNames":["cave angel fish"]
+  },
+  {
     "name": "Galapagos sea lion",
     "votes": 2,
     "habitatType": "Terrestrial",
@@ -16077,7 +16222,7 @@
   },
   {
     "name": "Devils Hole pupfish",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -16112,6 +16257,13 @@
   },
   {
     "name": "Winter white dwarf hamster",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Campbell's dwarf hamster",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
@@ -16380,6 +16532,13 @@
     "isReturning": false
   },
   {
+    "name": "Misaki horse",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Tinfoil barb",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -16458,7 +16617,30 @@
     "isReturning": false
   },
   {
+    "name": "Kauaʻi cave wolf spider",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false,
+    "alternativeNames":["blind spider"]
+  },
+  {
     "name": "Common earthworm",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "New Zealand glowworm",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false,
+    "alternativeNames":["glowworm"]
+  },
+  {
+    "name": "white cave velvet worm",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
@@ -16535,6 +16717,13 @@
     "isReturning": false
   },
   {
+    "name": "Spotted turtle",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+  {
     "name": "Elephant trunk snake",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -16543,6 +16732,13 @@
   },
   {
     "name": "Arboreal salamander",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
+    "name": "Texas blind salamander",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
@@ -16720,7 +16916,7 @@
   },
   {
     "name": "Seychelles giant tortoise",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -16790,7 +16986,7 @@
   },
   {
     "name": "Dibatag",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
