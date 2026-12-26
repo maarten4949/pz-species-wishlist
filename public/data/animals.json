@@ -80,7 +80,7 @@
   },
   {
     "name": "Moose",
-    "votes": 155,
+    "votes": 156,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -116,7 +116,7 @@
   },
   {
     "name": "Red Wolf",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -258,7 +258,7 @@
   },
   {
     "name": "American black bear",
-    "votes": 90,
+    "votes": 91,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -413,7 +413,7 @@
   },
   {
     "name": "Masked palm civet",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -486,7 +486,7 @@
   },
   {
     "name": "North American river otter",
-    "votes": 42,
+    "votes": 43,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -577,7 +577,7 @@
   },
   {
     "name": "Black Howler",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -588,8 +588,19 @@
     ]
   },
   {
+    "name": "Columbian red howler",
+    "votes": 15,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames": [
+      "Colombian red howler",
+      "Venezuelan red howler monkey",
+    ]
+  },
+  {
     "name": "Mantled guereza",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -753,10 +764,11 @@
   },
   {
     "name": "Red-shanked douc",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["Red-shanked douc langur"]
   },
   {
     "name": "Hanuman langur",
@@ -894,7 +906,7 @@
   },
   {
     "name": "Greater kudu",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -971,7 +983,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1041,7 +1053,7 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1057,7 +1069,7 @@
   },
   {
     "name": "Rocky mountain goat",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1120,7 +1132,7 @@
   },
   {
     "name": "Southern tamandua",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1128,7 +1140,7 @@
   },
   {
     "name": "North American porcupine",
-    "votes": 27,
+    "votes": 28,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1177,7 +1189,7 @@
   },
   {
     "name": "Alpine marmot",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1291,13 +1303,6 @@
   {
     "name": "Bolivian squirrel monkey",
     "votes": 3,
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Columbian red howler",
-    "votes": 15,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1934,7 +1939,7 @@
   },
   {
     "name": "Red-footed tortoise",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -2068,7 +2073,7 @@
   },
   {
     "name": "Kagu",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2681,7 +2686,7 @@
   },
   {
     "name": "Largemouth bass",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2709,7 +2714,7 @@
   },
   {
     "name": "Northern pike",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2746,7 +2751,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 122,
+    "votes": 123,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2909,7 +2914,7 @@
   },
   {
     "name": "White sturgeon",
-    "votes": 29,
+    "votes": 30,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2958,10 +2963,11 @@
   },
   {
     "name": "Clown featherback",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["Clown knifefish"]
   },
   {
     "name": "Coral grouper",
@@ -3762,7 +3768,7 @@
   },
   {
     "name": "American lobster",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5138,7 +5144,7 @@
   },
   {
     "name": "Pig-nosed turtle",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5368,7 +5374,7 @@
   },
   {
     "name": "California condor",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5417,7 +5423,7 @@
   },
   {
     "name": "Burrowing owl",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5501,7 +5507,7 @@
   },
   {
     "name": "African fish eagle",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5522,7 +5528,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 138,
+    "votes": 140,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5661,7 +5667,7 @@
   },
   {
     "name": "Canadian goose",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -5768,7 +5774,7 @@
   },
   {
     "name": "Wood duck",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5938,7 +5944,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 124,
+    "votes": 125,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5987,7 +5993,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 156,
+    "votes": 157,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6103,7 +6109,7 @@
   },
   {
     "name": "Hyacinth macaw",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6124,7 +6130,7 @@
   },
   {
     "name": "Kea",
-    "votes": 46,
+    "votes": 47,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6675,7 +6681,7 @@
   },
   {
     "name": "Prairie chicken",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6985,7 +6991,7 @@
   },
   {
     "name": "Steller's sea eagle",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7519,14 +7525,14 @@
   },
   {
     "name": "Proboscis monkey",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 100,
+    "votes": 101,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -7676,7 +7682,7 @@
   },
   {
     "name": "Greater Hog Badger",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -7711,7 +7717,7 @@
   },
   {
     "name": "Ocelot",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7927,7 +7933,7 @@
   },
   {
     "name": "Southern cassowary",
-    "votes": 127,
+    "votes": 128,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8378,7 +8384,7 @@
   },
   {
     "name": "Chacoan peccary",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9303,7 +9309,7 @@
   },
   {
     "name": "Mekong Giant Catfish",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -9523,7 +9529,7 @@
   },
   {
     "name": "Bobcat",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9551,7 +9557,7 @@
   },
   {
     "name": "Little penguin",
-    "votes": 55,
+    "votes": 56,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true,
@@ -10309,7 +10315,7 @@
   },
   {
     "name": "Great horned owl",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10323,7 +10329,7 @@
   },
   {
     "name": "American barn owl",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11694,7 +11700,7 @@
   },
   {
     "name": "Whooping Crane",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -14711,6 +14717,13 @@
   },
   {
     "name": "Honey gourami",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Dwarf gourami",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
