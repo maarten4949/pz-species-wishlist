@@ -59,7 +59,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 249,
+    "votes": 250,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -80,7 +80,7 @@
   },
   {
     "name": "Moose",
-    "votes": 185,
+    "votes": 186,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -102,7 +102,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 248,
+    "votes": 249,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -201,7 +201,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 177,
+    "votes": 178,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1632,7 +1632,7 @@
   },
   {
     "name": "Emperor penguin",
-    "votes": 50,
+    "votes": 51,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2096,7 +2096,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 80,
+    "votes": 81,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2848,7 +2848,7 @@
   },
   {
     "name": "Wels catfish",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3105,7 +3105,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 104,
+    "votes": 105,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3373,7 +3373,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 74,
+    "votes": 75,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3407,6 +3407,13 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+ {
+    "name": "Bearded fireworm",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Giant Atlantic sea spider",
     "votes": 1,
@@ -3421,6 +3428,13 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+ {
+    "name": "Caribbean reef squid",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Red king crab",
     "votes": 6,
@@ -3430,7 +3444,7 @@
   },
   {
     "name": "Chambered nautilus",
-    "votes": 44,
+    "votes": 45,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3796,7 +3810,7 @@
   },
   {
     "name": "Green tree python",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -3958,7 +3972,7 @@
   },
   {
     "name": "Curly hair tarantula",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4049,14 +4063,21 @@
   },
   {
     "name": "Atlantic horseshoe crab",
-    "votes": 28,
+    "votes": 29,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
   {
     "name": "Hairy-headed leafcutter ant",
-    "votes": 17,
+    "votes": 18,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Pacific dampwood termite",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4098,14 +4119,14 @@
   },
   {
     "name": "Orchid mantis",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 175,
+    "votes": 176,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4126,7 +4147,7 @@
   },
   {
     "name": "Peacock mantis shrimp",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4203,7 +4224,7 @@
   },
   {
     "name": "European stag beetle",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4429,7 +4450,7 @@
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 73,
+    "votes": 74,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4906,7 +4927,7 @@
   },
   {
     "name": "common European adder",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -4921,7 +4942,7 @@
   },
   {
     "name": "Frilled-neck lizard",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5085,7 +5106,7 @@
   },
   {
     "name": "Panther chameleon",
-    "votes": 60,
+    "votes": 61,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -6272,7 +6293,7 @@
   },
   {
     "name": "African grey parrot",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6287,7 +6308,7 @@
   },
   {
     "name": "Blue and gold macaw",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7440,7 +7461,7 @@
   },
   {
     "name": "Galah cockatoo",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7792,7 +7813,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 228,
+    "votes": 229,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7878,7 +7899,7 @@
   },
   {
     "name": "Proboscis monkey",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -7900,7 +7921,7 @@
   },
   {
     "name": "Bonobo",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8029,7 +8050,7 @@
   },
   {
     "name": "European badger",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8145,7 +8166,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 109,
+    "votes": 110,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8160,7 +8181,7 @@
   },
   {
     "name": "African Crested Porcupine",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8197,7 +8218,7 @@
   },
   {
     "name": "Brown-throated sloth",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8296,7 +8317,7 @@
   },
   {
     "name": "Southern cassowary",
-    "votes": 147,
+    "votes": 148,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8538,14 +8559,14 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 203,
+    "votes": 204,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "North Island brown kiwi",
-    "votes": 68,
+    "votes": 69,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8573,7 +8594,7 @@
   },
   {
     "name": "Japanese macaque",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8705,7 +8726,7 @@
   },
   {
     "name": "Spectacled flying fox",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8847,6 +8868,13 @@
   {
     "name": "Brown rat",
     "votes": 3,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+ {
+    "name": "Black rat",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -9434,7 +9462,7 @@
   },
   {
     "name": "Giant cuttlefish",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -9836,7 +9864,7 @@
   },
   {
     "name": "Purple sea urchin",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -10923,7 +10951,7 @@
   },
   {
     "name": "Starfish",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -11395,7 +11423,7 @@
   },
   {
     "name": "Sunflower sea star",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -11567,6 +11595,13 @@
   },
   {
     "name": "European flounder",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "Peacock flounder",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -13118,6 +13153,13 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+{
+    "name": "Domestic silk moth",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Hummingbird Hawkmoth",
     "votes": 1,
@@ -13127,7 +13169,7 @@
   },
   {
     "name": "Rosy Maple Moth",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -13962,7 +14004,7 @@
   },
   {
     "name": "Blue poison dart frog",
-    "votes": 10,
+    "votes": 11,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -16183,6 +16225,13 @@
   },
   {
     "name": "Signal Crayfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Dwarf Crayfish",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
