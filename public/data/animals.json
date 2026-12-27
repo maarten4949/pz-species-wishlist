@@ -102,7 +102,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 261,
+    "votes": 262,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -1646,7 +1646,7 @@
   },
   {
     "name": "Emperor penguin",
-    "votes": 54,
+    "votes": 55,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2541,7 +2541,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 229,
+    "votes": 230,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3177,7 +3177,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 115,
+    "votes": 116,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3324,7 +3324,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 150,
+    "votes": 151,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -3367,7 +3367,7 @@
   },
   {
     "name": "Orca",
-    "votes": 179,
+    "votes": 180,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4543,7 +4543,7 @@
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5864,7 +5864,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 168,
+    "votes": 169,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8155,7 +8155,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 159,
+    "votes": 160,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8263,7 +8263,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 203,
+    "votes": 204,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
