@@ -2589,11 +2589,11 @@
   },
   {
     "name": "Xingu river ray",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames": ["Spotted River Stingray"]
+    "alternativeNames": ["Spotted River Stingray", "black diamond stingray"]
   },
   {
     "name": "Arapaima",
@@ -12819,13 +12819,6 @@
   {
     "name": "Giant freshwater stingray",
     "votes": 7,
-    "habitatType": "Aquarium",
-    "animalCategory": "Fish",
-    "isReturning": false
-  },
-  {
-    "name": "Black diamond stingray",
-    "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
