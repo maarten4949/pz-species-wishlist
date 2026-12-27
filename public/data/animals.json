@@ -727,7 +727,7 @@
   },
   {
     "name": "Gelada",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2534,7 +2534,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 225,
+    "votes": 226,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2854,7 +2854,7 @@
   },
   {
     "name": "Redtail catfish",
-    "votes": 69,
+    "votes": 70,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -3438,7 +3438,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 81,
+    "votes": 82,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -3509,7 +3509,7 @@
   },
   {
     "name": "Chambered nautilus",
-    "votes": 48,
+    "votes": 49,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4142,14 +4142,14 @@
   },
   {
     "name": "Atlantic horseshoe crab",
-    "votes": 32,
+    "votes": 33,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
   {
     "name": "Hairy-headed leafcutter ant",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4198,7 +4198,7 @@
   },
   {
     "name": "Orchid mantis",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4346,7 +4346,7 @@
   },
   {
     "name": "peacock jumping spider",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4571,7 +4571,7 @@
   },
   {
     "name": "Spotted garden eel",
-    "votes": 30,
+    "votes": 31,
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
@@ -4859,7 +4859,7 @@
   },
   {
     "name": "Alligator snapping turtle",
-    "votes": 86,
+    "votes": 87,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5731,7 +5731,7 @@
   },
   {
     "name": "Burrowing owl",
-    "votes": 70,
+    "votes": 71,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5808,7 +5808,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 155,
+    "votes": 156,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5871,7 +5871,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 142,
+    "votes": 143,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5961,7 +5961,7 @@
   },
   {
     "name": "American kestrel",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6025,6 +6025,13 @@
   },
   {
     "name": "Taiga Bean Goose",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Sebastopol goose",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -6429,7 +6436,7 @@
   },
   {
     "name": "Budgerigar",
-    "votes": 31,
+    "votes": 32,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6862,7 +6869,7 @@
   },
   {
     "name": "European bee eater",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6956,14 +6963,35 @@
   },
   {
     "name": "Twelve-wired bird-of-paradise",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Lesser bird of paradise",
-    "votes": 3,
+    "votes": 4,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Red bird-of-paradise",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Black sicklebill",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Bronze parotia",
+    "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7153,7 +7181,7 @@
   },
   {
     "name": "Wilson's bird-of-paradise",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7210,13 +7238,20 @@
   },
   {
     "name": "Satin bowerbird",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Regent bowerbird",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Vogelkop bowerbird",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -7695,7 +7730,7 @@
   },
   {
     "name": "Yellow-billed Oxpecker",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8113,7 +8148,7 @@
   },
   {
     "name": "Vogelkop Lophorina",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8316,7 +8351,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 113,
+    "votes": 114,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8751,7 +8786,7 @@
   },
   {
     "name": "Japanese macaque",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8967,14 +9002,14 @@
   },
   {
     "name": "Okapi",
-    "votes": 216,
+    "votes": 217,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Plains bison",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -9319,7 +9354,7 @@
   },
   {
     "name": "African Pygmy Falcon",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9633,7 +9668,7 @@
   },
   {
     "name": "Giant cuttlefish",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -9824,7 +9859,7 @@
   },
   {
     "name": "Blue-footed Booby",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11064,7 +11099,7 @@
   },
   {
     "name": "American barn owl",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11466,7 +11501,7 @@
   },
   {
     "name": "Sand cat",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -14245,7 +14280,7 @@
   },
   {
     "name": "Blue poison dart frog",
-    "votes": 11,
+    "votes": 12,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -14389,7 +14424,7 @@
   },
 {
     "name": "Snow fairy",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -14430,6 +14465,13 @@
     "animalCategory": "Birds",
     "isReturning": false,
     "alternativeNames": ["spotted eared-nightjar"]
+  },
+  {
+    "name": "Eastern whip-poor-will",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
   },
   {
     "name": "Northern lapwing",
@@ -15375,6 +15417,13 @@
     "isReturning": false
   },
   {
+    "name": "Karner blue butterfly",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
     "name": "White Witch Moth",
     "votes": 2,
     "habitatType": "Exhibit",
@@ -15677,7 +15726,7 @@
   },
   {
     "name": "western honey bee",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -17498,7 +17547,7 @@
   },
   {
     "name": "Magnificent frigatebird",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -17732,6 +17781,13 @@
   },
   {
     "name": "Common Sandpiper",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Spoon-billed sandpiper",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
