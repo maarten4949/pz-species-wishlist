@@ -2125,7 +2125,7 @@
   },
   {
     "name": "Humboldt penguin",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -3252,7 +3252,7 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 145,
+    "votes": 146,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -4126,7 +4126,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 176,
+    "votes": 177,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5926,7 +5926,7 @@
   },
   {
     "name": "Mandarin duck",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6257,7 +6257,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 186,
+    "votes": 187,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -6467,7 +6467,7 @@
   },
   {
     "name": "Rainbow lorikeet",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6546,7 +6546,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 225,
+    "votes": 226,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7813,7 +7813,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 229,
+    "votes": 230,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8239,7 +8239,7 @@
   },
   {
     "name": "Koala",
-    "votes": 184,
+    "votes": 185,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8253,7 +8253,7 @@
   },
   {
     "name": "Mandrill",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8653,6 +8653,13 @@
   {
     "name": "Gursky's spectral tarsier",
     "votes": 3,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+{
+    "name": "Philippine tarsier",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10795,7 +10802,7 @@
   },
   {
     "name": "Narwhal",
-    "votes": 24,
+    "votes": 25,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11246,7 +11253,7 @@
   },
   {
     "name": "Sand cat",
-    "votes": 36,
+    "votes": 37,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11337,7 +11344,7 @@
   },
   {
     "name": "Praying Mantis",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -11386,7 +11393,7 @@
   },
   {
     "name": "Pallas's cat",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -13906,7 +13913,7 @@
   },
   {
     "name": "Giant Huntsman Spider",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
