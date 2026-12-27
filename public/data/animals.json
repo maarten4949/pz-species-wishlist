@@ -2096,10 +2096,11 @@
   },
   {
     "name": "Blue tree monitor",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["Blue Spotted Tree Monitor"]
   },
 {
     "name": "Greater Racket-tailed Drongo",
@@ -2485,7 +2486,7 @@
   },
   {
     "name": "Ocellate river stingray",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2646,6 +2647,14 @@
     "isReturning": false,
     "alternativeNames": ["suckermouth catfish"]
   },
+{
+    "name": "Otocinclus catfish",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false,
+    "alternativeNames": ["Dwarf sucker"]
+  },
   {
     "name": "Channel catfish",
     "votes": 1,
@@ -2676,7 +2685,7 @@
   },
   {
     "name": "Congo tetra",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2719,7 +2728,7 @@
   },
   {
     "name": "Electric eel",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2747,7 +2756,7 @@
   },
   {
     "name": "Fire eel",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2817,7 +2826,7 @@
   },
   {
     "name": "Neon tetra",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2861,7 +2870,7 @@
   },
   {
     "name": "Redtail catfish",
-    "votes": 71,
+    "votes": 72,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2869,7 +2878,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 147,
+    "votes": 148,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2891,6 +2900,13 @@
   },
   {
     "name": "Oscar cichlid",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "Bolivian Ram Cichlid",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -3177,7 +3193,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 116,
+    "votes": 117,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3332,7 +3348,7 @@
   },
   {
     "name": "Beluga",
-    "votes": 185,
+    "votes": 186,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -3740,7 +3756,7 @@
   },
   {
     "name": "European pond turtle",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4042,6 +4058,20 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+{
+    "name": "Bamboo Shrimp",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Dusky Nerite",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Common hermit crab",
     "votes": 0,
@@ -4107,7 +4137,7 @@
   },
   {
     "name": "Giant isopod",
-    "votes": 41,
+    "votes": 42,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4115,6 +4145,13 @@
   {
     "name": "Rubber Ducky Isopod",
     "votes": 6,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Zebra Isopod",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4212,7 +4249,7 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 193,
+    "votes": 194,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4340,6 +4377,13 @@
   {
     "name": "North pacific. sea star",
     "votes": 0,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Blue Bat Star",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -4701,9 +4745,17 @@
     "animalCategory": "Amphibians",
     "isReturning": false
   },
+{
+    "name": "Asian Painted Bullfrog",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false,
+    "alternativeNames": ["Banded bullfrog"]
+  },
   {
     "name": "Cane toad",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4838,7 +4890,7 @@
   },
   {
     "name": "Lake Titicaca frog",
-    "votes": 0,
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -5020,7 +5072,7 @@
   },
   {
     "name": "Common snapping turtle",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -5132,6 +5184,13 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
+{
+    "name": "Rhinoceros Ratsnake",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
   {
     "name": "King cobra",
     "votes": 91,
@@ -5227,7 +5286,7 @@
   },
   {
     "name": "Plumed basilisk",
-    "votes": 15,
+    "votes": 16,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5303,7 +5362,7 @@
   },
   {
     "name": "Veiled chameleon",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5339,6 +5398,13 @@
   },
   {
     "name": "Russel's Viper",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+{
+    "name": "Indian Python",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
@@ -5815,7 +5881,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 159,
+    "votes": 160,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6138,7 +6204,7 @@
   },
   {
     "name": "Wood duck",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6180,7 +6246,7 @@
   },
   {
     "name": "Spot-billed Pelican",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6201,7 +6267,7 @@
   },
   {
     "name": "Cattle egret",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6279,7 +6345,7 @@
   },
   {
     "name": "Sunbittern",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6784,7 +6850,7 @@
   },
   {
     "name": "Bali myna",
-    "votes": 47,
+    "votes": 48,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7287,7 +7353,7 @@
   },
   {
     "name": "Southern ground hornbill",
-    "votes": 38,
+    "votes": 39,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7308,7 +7374,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 106,
+    "votes": 107,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7631,14 +7697,14 @@
   },
   {
     "name": "Blue throated macaw",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
   {
     "name": "Galah cockatoo",
-    "votes": 20,
+    "votes": 21,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10126,7 +10192,7 @@
   },
   {
     "name": "Purple sea urchin",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -10663,7 +10729,7 @@
   },
   {
     "name": "Southern screamer",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -10675,6 +10741,20 @@
     "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["pumpkinseed", "sun perch"]
+  },
+{
+    "name": "Rainbow Shiner",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+{
+    "name": "Three Spined Stickleback",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
   },
   {
     "name": "Blue discus",
@@ -10812,7 +10892,7 @@
   },
   {
     "name": "Splitfin Flashlight Fish",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -11284,7 +11364,7 @@
   },
   {
     "name": "Capuchinbird",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11629,6 +11709,13 @@
   {
     "name": "Giant prickly stick insect",
     "votes": 2,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "Black Beauty Stick Insect",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -12389,6 +12476,14 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
+  },
+{
+    "name": "Ferruginous Duck",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false,
+    "alternativeNames": ["ferruginous pochard", "common white-eye", "white-eyed pochard"]
   },
   {
     "name": "Scaley Sided Merganser",
@@ -13282,7 +13377,7 @@
   },
   {
     "name": "French Angelfish",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -14338,10 +14433,11 @@
   },
   {
     "name": "African dwarf frog",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["african clawed frog"]
   },
   {
     "name": "Hairy frog",
@@ -14532,7 +14628,7 @@
   },
   {
     "name": "Australian magpie",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -17094,6 +17190,13 @@
     "isReturning": false,
     "alternativeNames": ["Sumatra barb"]
   },
+{
+    "name": "Cherry Barb",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
   {
     "name": "Giant forest hog",
     "votes": 2,
@@ -17210,6 +17313,13 @@
   },
   {
     "name": "Jerusalem cricket",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+{
+    "name": "European Mole Cricket",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
