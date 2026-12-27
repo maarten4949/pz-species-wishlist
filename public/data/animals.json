@@ -16569,13 +16569,6 @@
     "isReturning": false
   },
   {
-    "name": "arctic grayling",
-    "votes": 1,
-    "habitatType": "Aquarium",
-    "animalCategory": "Fish",
-    "isReturning": false
-  },
-  {
     "name": "Wolf eel",
     "votes": 5,
     "habitatType": "Aquarium",
@@ -16734,7 +16727,7 @@
   },
   {
     "name": "Arctic grayling",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
