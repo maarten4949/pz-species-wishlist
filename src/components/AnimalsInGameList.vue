@@ -221,6 +221,8 @@ const filteredAnimals = computed(() => {
     animation: fade 0.4s ease-in-out forwards;
     opacity: 0;
     animation-delay: 300ms;
+    font-size: var(--type-07);
+    line-height: var(--spacing-08);
 }
 @keyframes fade {
     from {

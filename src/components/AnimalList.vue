@@ -72,9 +72,9 @@ import {
     sortAnimals,
 } from "../lib/utils.js";
 // variable definition
-const totalPeople = 344;
-const prevTotalPeople = 315;
-const prevPrevTotalPeople = 275;
+const totalPeople = 689;
+const prevTotalPeople = 344;
+const prevPrevTotalPeople = 315;
 let animals = ref([]);
 let prevanimals = ref([]);
 let prevPrevAnimals = ref([]);
@@ -230,6 +230,8 @@ const filteredAnimals = computed(() => {
     animation: fade 0.4s ease-in-out forwards;
     opacity: 0;
     animation-delay: 300ms;
+    font-size: var(--type-07);
+    line-height: var(--spacing-08);
 }
 @keyframes fade {
     from {
