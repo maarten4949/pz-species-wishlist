@@ -72,7 +72,7 @@ import {
     sortAnimals,
 } from "../lib/utils.js";
 // variable definition
-const totalPeople = 348;
+const totalPeople = 687;
 const prevTotalPeople = 344;
 const prevPrevTotalPeople = 315;
 let animals = ref([]);
