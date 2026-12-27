@@ -8879,10 +8879,12 @@
   },
   {
     "name": "Bharal",
-    "votes": 2,
+    "votes": 10,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": false
+    "isReturning": false,
+    "alternativeNames": ["blue sheep"]
+
   },
   {
     "name": "Eastern quoll",
@@ -9026,14 +9028,6 @@
     "animalCategory": "Mammals",
     "isReturning": false,
     "alternativeNames": ["aoudad"]
-  },
-  {
-    "name": "bharal",
-    "votes": 8,
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false,
-    "alternativeNames": ["blue sheep"]
   },
   {
     "name": "Ivory-billed aracari",
