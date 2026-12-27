@@ -8383,7 +8383,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
-    "isReturning": true
+    "isReturning": false
   },
   {
     "name": "American alligator",
@@ -9693,7 +9693,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": false
   },
   {
     "name": "Visayan warty pig",
@@ -10667,7 +10667,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": false
   },
   {
     "name": "Domestic cattle",
@@ -10717,7 +10717,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true,
+    "isReturning": false,
     "alternativeNames": [
       "Panamanian white-headed capuchin",
       "Central American white-faced capuchin"
