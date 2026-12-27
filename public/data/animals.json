@@ -453,7 +453,11 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames": ["South American Coati", "Ring-tailed Coati", "Southern coati"]
+    "alternativeNames": [
+      "South American Coati",
+      "Ring-tailed Coati",
+      "Southern coati"
+    ]
   },
   {
     "name": "Ringtail",
@@ -489,7 +493,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["California sea otter"]
+    "alternativeNames": ["California sea otter"]
   },
   {
     "name": "Sea otter",
@@ -513,7 +517,7 @@
     "isReturning": false,
     "alternativeNames": ["South American river otter"]
   },
-{
+  {
     "name": "Spotted-necked otter",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -526,7 +530,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["rabe", "Australian otter"]
+    "alternativeNames": ["rabe", "Australian otter"]
   },
   {
     "name": "White-nosed coati",
@@ -541,7 +545,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["western dwarf coati"]
+    "alternativeNames": ["western dwarf coati"]
   },
   {
     "name": "Yellow mongoose",
@@ -622,10 +626,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames": [
-      "Colombian red howler",
-      "Venezuelan red howler monkey"
-    ]
+    "alternativeNames": ["Colombian red howler", "Venezuelan red howler monkey"]
   },
   {
     "name": "Mantled guereza",
@@ -1335,7 +1336,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Mohol bushbaby"]
+    "alternativeNames": ["Mohol bushbaby"]
   },
   {
     "name": "Senegal bushbaby",
@@ -1343,7 +1344,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Northern lesser bushbaby", "Northern lesser galago"]
+    "alternativeNames": ["Northern lesser bushbaby", "Northern lesser galago"]
   },
   {
     "name": "Central American squirrel monkey",
@@ -1600,7 +1601,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["great grey kangaroo"]
+    "alternativeNames": ["great grey kangaroo"]
   },
   {
     "name": "Western grey kangaroo",
@@ -1710,7 +1711,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
-{
+  {
     "name": "Russian desman",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -1745,7 +1746,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
-{
+  {
     "name": "Mountain pygmy possum",
     "votes": 2,
     "habitatType": "Exhibit",
@@ -1833,7 +1834,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Alpine Chamois"]
+    "alternativeNames": ["Alpine Chamois"]
   },
   {
     "name": "Balkan Chamois",
@@ -2096,7 +2097,7 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Black tree monitor",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -2111,7 +2112,7 @@
     "isReturning": false,
     "alternativeNames": ["Blue Spotted Tree Monitor"]
   },
-{
+  {
     "name": "Greater Racket-tailed Drongo",
     "votes": 1,
     "habitatType": "Aviary",
@@ -2486,7 +2487,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Dwarf Lantern Shark",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -2656,7 +2657,7 @@
     "isReturning": false,
     "alternativeNames": ["suckermouth catfish"]
   },
-{
+  {
     "name": "Otocinclus catfish",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -2705,7 +2706,11 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["blind cave fish", "blind cave characin", " blind cave tetra"]
+    "alternativeNames": [
+      "blind cave fish",
+      "blind cave characin",
+      " blind cave tetra"
+    ]
   },
   {
     "name": "Green discus",
@@ -2868,7 +2873,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Kryptopterus bicirrhis"]
+    "alternativeNames": ["Kryptopterus bicirrhis"]
   },
   {
     "name": "Ripsaw catfish",
@@ -2914,7 +2919,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Bolivian Ram Cichlid",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -2941,7 +2946,12 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Australian bonytongue", "pearl arowana", "northern saratoga", "Scleropages jardinii"]
+    "alternativeNames": [
+      "Australian bonytongue",
+      "pearl arowana",
+      "northern saratoga",
+      "Scleropages jardinii"
+    ]
   },
   {
     "name": "Wels catfish",
@@ -2956,7 +2966,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["gwyniad"]
+    "alternativeNames": ["gwyniad"]
   },
   {
     "name": "Welsh Mountain Pony",
@@ -2999,7 +3009,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Queensland lungfish", "Burnett salmon", "barramunda"]
+    "alternativeNames": ["Queensland lungfish", "Burnett salmon", "barramunda"]
   },
   {
     "name": "Flathead grey mullet",
@@ -3121,7 +3131,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Desjardin's sailfin tang",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -3519,7 +3529,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
- {
+  {
     "name": "Bearded fireworm",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -3540,7 +3550,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
- {
+  {
     "name": "Caribbean reef squid",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -3975,7 +3985,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["magic rabbit"]
+    "alternativeNames": ["magic rabbit"]
   },
   {
     "name": "Hottentot Golden Mole",
@@ -4082,14 +4092,14 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Bamboo Shrimp",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Dusky Nerite",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -4173,7 +4183,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Zebra Isopod",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -4222,7 +4232,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Pacific dampwood termite",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -4405,7 +4415,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Blue Bat Star",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -4475,7 +4485,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "California sea cucumber",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -4489,7 +4499,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
- {
+  {
     "name": "Black sea cucumber",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -4769,7 +4779,7 @@
     "animalCategory": "Amphibians",
     "isReturning": false
   },
-{
+  {
     "name": "Asian Painted Bullfrog",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -4902,8 +4912,11 @@
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false,
-    "alternativeNames": ["Argentine horned frog", "ornate horned frog",
-    "Argentine wide-mouthed frog"]
+    "alternativeNames": [
+      "Argentine horned frog",
+      "ornate horned frog",
+      "Argentine wide-mouthed frog"
+    ]
   },
   {
     "name": "Strawberry poison dart frog",
@@ -5010,7 +5023,7 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Woma Python",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -5208,7 +5221,7 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Rhinoceros Ratsnake",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -5390,7 +5403,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["Yemen chameleon", "cone-head chameleon"]
+    "alternativeNames": ["Yemen chameleon", "cone-head chameleon"]
   },
   {
     "name": "Vietnamese B. breasted leaf turtle",
@@ -5433,9 +5446,9 @@
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["ocellate mountain viper"]
+    "alternativeNames": ["ocellate mountain viper"]
   },
-{
+  {
     "name": "Indian Python",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -5484,7 +5497,7 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Belalanda Chameleon",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -5549,7 +5562,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Sapphire-vented puffleg",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -5657,7 +5670,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
-{
+  {
     "name": "Big brown bat",
     "votes": 1,
     "habitatType": "Aviary",
@@ -5848,7 +5861,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Bohemian waxwing",
     "votes": 1,
     "habitatType": "Aviary",
@@ -5953,7 +5966,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Common buzzard",
     "votes": 1,
     "habitatType": "Aviary",
@@ -6036,7 +6049,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Philippine falconet",
     "votes": 1,
     "habitatType": "Aviary",
@@ -6106,7 +6119,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Orinoco goose",
     "votes": 1,
     "habitatType": "Aviary",
@@ -6220,7 +6233,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Plumed Whistling Duck",
     "votes": 1,
     "habitatType": "Aviary",
@@ -6930,7 +6943,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "African Hoopoe",
     "votes": 1,
     "habitatType": "Aviary",
@@ -7058,13 +7071,13 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Society finch",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames": ["Bengali finch","Bengalese finch"]
+    "alternativeNames": ["Bengali finch", "Bengalese finch"]
   },
   {
     "name": "Greater bird of paradise",
@@ -7129,7 +7142,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Edward’s pheasant",
     "votes": 1,
     "habitatType": "Aviary",
@@ -7192,7 +7205,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["bleeding-heart dove", "punay"]
+    "alternativeNames": ["bleeding-heart dove", "punay"]
   },
   {
     "name": "Magnificent riflebird",
@@ -7215,7 +7228,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Trocaz Pigeon",
     "votes": 1,
     "habitatType": "Aviary",
@@ -7235,7 +7248,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["Mauritius pink pigeon"]
+    "alternativeNames": ["Mauritius pink pigeon"]
   },
   {
     "name": "Rock dove",
@@ -7385,14 +7398,14 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Regent Honeyeater",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Helmeted Honeyeater",
     "votes": 1,
     "habitatType": "Aviary",
@@ -7546,7 +7559,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Collared trogon",
     "votes": 1,
     "habitatType": "Aviary",
@@ -7825,7 +7838,11 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames": ["orange-fronted conure", "half-moon conure", "Petz's conure"]
+    "alternativeNames": [
+      "orange-fronted conure",
+      "half-moon conure",
+      "Petz's conure"
+    ]
   },
   {
     "name": "Blue-fronted amazon",
@@ -8018,7 +8035,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Silver Beaked Tanager",
     "votes": 1,
     "habitatType": "Aviary",
@@ -8151,7 +8168,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": true,
-    "alternativeNames":["sulcata tortoise"]
+    "alternativeNames": ["sulcata tortoise"]
   },
   {
     "name": "Burmese star tortoise",
@@ -8215,7 +8232,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false,
-    "alternativeNames":["mountain chicken"]
+    "alternativeNames": ["mountain chicken"]
   },
   {
     "name": "Common toad",
@@ -8357,7 +8374,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Atlantic hogfish"]
+    "alternativeNames": ["Atlantic hogfish"]
   },
   {
     "name": "Arctic Fox",
@@ -8387,7 +8404,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["chiru"]
+    "alternativeNames": ["chiru"]
   },
   {
     "name": "European badger",
@@ -8416,7 +8433,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
-    "alternativeNames":["bare-nosed wombat"]
+    "alternativeNames": ["bare-nosed wombat"]
   },
   {
     "name": "Southern hairy-nosed wombat",
@@ -8649,7 +8666,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
- {
+  {
     "name": "African pygmy squirrel",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -8726,7 +8743,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Prochilodus magdalenae"]
+    "alternativeNames": ["Prochilodus magdalenae"]
   },
   {
     "name": "Bluestriped grunt",
@@ -8734,7 +8751,13 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["boar grunt", "golden grunt", "humpback grunt", "redmouth grunt", "yellow grunt"]
+    "alternativeNames": [
+      "boar grunt",
+      "golden grunt",
+      "humpback grunt",
+      "redmouth grunt",
+      "yellow grunt"
+    ]
   },
   {
     "name": "Tub gurnard",
@@ -8884,7 +8907,6 @@
     "animalCategory": "Mammals",
     "isReturning": false,
     "alternativeNames": ["blue sheep"]
-
   },
   {
     "name": "Eastern quoll",
@@ -8921,7 +8943,7 @@
     "animalCategory": "Mammals",
     "isReturning": true
   },
-    {
+  {
     "name": "North Island brown kiwi",
     "votes": 73,
     "habitatType": "Terrestrial",
@@ -9014,7 +9036,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
-{
+  {
     "name": "Philippine tarsier",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -9235,7 +9257,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
- {
+  {
     "name": "Black rat",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -9418,7 +9440,7 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Tenerife Lizard",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -9614,7 +9636,11 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames": ["slender-horned gazelle", "African sand gazelle", "Loder's gazelle"]
+    "alternativeNames": [
+      "slender-horned gazelle",
+      "African sand gazelle",
+      "Loder's gazelle"
+    ]
   },
   {
     "name": "Soemmerring's gazelle",
@@ -9631,7 +9657,7 @@
     "animalCategory": "Mammals",
     "isReturning": true
   },
-{
+  {
     "name": "Tajik markhor",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -9708,7 +9734,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["Moorish tortoise", "spur-thighed tortoise"]
+    "alternativeNames": ["Moorish tortoise", "spur-thighed tortoise"]
   },
   {
     "name": "Socorro dove",
@@ -9731,7 +9757,7 @@
     "animalCategory": "Mammals",
     "isReturning": true
   },
-   {
+  {
     "name": "Dusky Fruit Bat",
     "votes": 1,
     "habitatType": "Aviary",
@@ -9779,7 +9805,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Danio"]
+    "alternativeNames": ["Danio"]
   },
   {
     "name": "Giant Clam",
@@ -9801,7 +9827,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["giant horse conch"]
+    "alternativeNames": ["giant horse conch"]
   },
   {
     "name": "Common Stonefish",
@@ -10113,7 +10139,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
- {
+  {
     "name": "Greater sage-grouse",
     "votes": 1,
     "habitatType": "Aviary",
@@ -10254,7 +10280,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": true
   },
-{
+  {
     "name": "Deathstalker Scorpion",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -10268,7 +10294,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": true
   },
- {
+  {
     "name": "Cascada Birdeater Tarantula",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -10352,7 +10378,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Philippine goby"]
+    "alternativeNames": ["Philippine goby"]
   },
   {
     "name": "Sulawesi flying fox",
@@ -10418,7 +10444,7 @@
     "animalCategory": "Mammals",
     "isReturning": true
   },
- {
+  {
     "name": "White-tailed prairie dog",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -10460,7 +10486,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
- {
+  {
     "name": "European hare",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -10584,7 +10610,7 @@
     "animalCategory": "Mammals",
     "isReturning": true
   },
-{
+  {
     "name": "Miniature Highland Cattle",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -10640,7 +10666,10 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
-    "alternativeNames": ["Panamanian white-headed capuchin", "Central American white-faced capuchin"]
+    "alternativeNames": [
+      "Panamanian white-headed capuchin",
+      "Central American white-faced capuchin"
+    ]
   },
   {
     "name": "Pronghorn antelope",
@@ -10720,7 +10749,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
- {
+  {
     "name": "Black-tailed godwit",
     "votes": 1,
     "habitatType": "Aviary",
@@ -10841,14 +10870,14 @@
     "isReturning": false,
     "alternativeNames": ["pumpkinseed", "sun perch"]
   },
-{
+  {
     "name": "Rainbow Shiner",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Three Spined Stickleback",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -10862,7 +10891,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Red discus",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -11403,7 +11432,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["lesser rhea"]
+    "alternativeNames": ["lesser rhea"]
   },
   {
     "name": "South american sea nettle",
@@ -11826,7 +11855,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Black Beauty Stick Insect",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -11896,7 +11925,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Thoracocharax securis"]
+    "alternativeNames": ["Thoracocharax securis"]
   },
   {
     "name": "Ochre sea star",
@@ -12025,7 +12054,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["argonaut"]
+    "alternativeNames": ["argonaut"]
   },
   {
     "name": "Macaroni Penguin",
@@ -12082,7 +12111,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["fluke", "Atlantic flounder"]
+    "alternativeNames": ["fluke", "Atlantic flounder"]
   },
   {
     "name": "European flounder",
@@ -12091,7 +12120,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Peacock flounder",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -12426,7 +12455,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
-{
+  {
     "name": "Giant Otter Shrew",
     "votes": 2,
     "habitatType": "Terrestrial",
@@ -12597,13 +12626,17 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Ferruginous Duck",
     "votes": 1,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames": ["ferruginous pochard", "common white-eye", "white-eyed pochard"]
+    "alternativeNames": [
+      "ferruginous pochard",
+      "common white-eye",
+      "white-eyed pochard"
+    ]
   },
   {
     "name": "Scaley Sided Merganser",
@@ -13003,7 +13036,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["Mojave desert tortoise"]
+    "alternativeNames": ["Mojave desert tortoise"]
   },
   {
     "name": "Bighorn sheep",
@@ -13156,7 +13189,7 @@
     "animalCategory": "Mammals",
     "isReturning": false
   },
- {
+  {
     "name": "African wolf",
     "votes": 1,
     "habitatType": "Terrestrial",
@@ -13401,7 +13434,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["jewfish", "itajara"]
+    "alternativeNames": ["jewfish", "itajara"]
   },
   {
     "name": "Meagre",
@@ -13437,7 +13470,17 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["blind salmon", "blink tassel-fish", "burnett salmon", "gold threadfin", "king salmon", "kingfish", "Sheridan threadfin", "striped tassel fish", "threadfin salmon"]
+    "alternativeNames": [
+      "blind salmon",
+      "blink tassel-fish",
+      "burnett salmon",
+      "gold threadfin",
+      "king salmon",
+      "kingfish",
+      "Sheridan threadfin",
+      "striped tassel fish",
+      "threadfin salmon"
+    ]
   },
   {
     "name": "Common Bluestripe Snapper",
@@ -13467,7 +13510,7 @@
     "animalCategory": "Fish",
     "isReturning": false
   },
-{
+  {
     "name": "Salema Porgy",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -13688,7 +13731,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Domestic silk moth",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -13777,7 +13820,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Golden Dove",
     "votes": 1,
     "habitatType": "Aviary",
@@ -13798,7 +13841,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Yellow cardinal",
     "votes": 1,
     "habitatType": "Aviary",
@@ -13909,7 +13952,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["shore crab", "green shore crab"]
+    "alternativeNames": ["shore crab", "green shore crab"]
   },
   {
     "name": "Rainbow Tetra",
@@ -13931,7 +13974,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames":["Indian glassy perch", "Indian X-ray fish"]
+    "alternativeNames": ["Indian glassy perch", "Indian X-ray fish"]
   },
   {
     "name": "Regal Angelfish",
@@ -14058,7 +14101,11 @@
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["shingleback lizard", "bobtail lizard", "two-headed skink"]
+    "alternativeNames": [
+      "shingleback lizard",
+      "bobtail lizard",
+      "two-headed skink"
+    ]
   },
   {
     "name": "Solomon Island Monkey Tailed Skink",
@@ -14603,9 +14650,12 @@
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false,
-    "alternativeNames": ["Johnstone's whistling frog", "Montserrat whistling frog"]
+    "alternativeNames": [
+      "Johnstone's whistling frog",
+      "Montserrat whistling frog"
+    ]
   },
-{
+  {
     "name": "Common coquí",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -14697,7 +14747,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Snow fairy",
     "votes": 2,
     "habitatType": "Aviary",
@@ -14888,7 +14938,7 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
-{
+  {
     "name": "Nosy Hara Leaf Chameleon",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -14929,7 +14979,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["European Goldfinch"]
+    "alternativeNames": ["European Goldfinch"]
   },
   {
     "name": "American goldfinch",
@@ -14951,7 +15001,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["red munia", "strawberry finch"]
+    "alternativeNames": ["red munia", "strawberry finch"]
   },
   {
     "name": "Blue fairy wren",
@@ -15030,7 +15080,13 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Paramo wolf", "Andean wolf", "colpeo fox", "Culpeo zorro", "Andean zorro"]
+    "alternativeNames": [
+      "Paramo wolf",
+      "Andean wolf",
+      "colpeo fox",
+      "Culpeo zorro",
+      "Andean zorro"
+    ]
   },
   {
     "name": "Pampas Fox",
@@ -15469,7 +15525,7 @@
     "animalCategory": "Reptiles",
     "isReturning": false
   },
- {
+  {
     "name": "Jamaican turquoise anole",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -16089,7 +16145,7 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
-    "alternativeNames":["water ouzel"]
+    "alternativeNames": ["water ouzel"]
   },
   {
     "name": "Goldcrest",
@@ -16407,7 +16463,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Hawfinch",
     "votes": 1,
     "habitatType": "Aviary",
@@ -16595,7 +16651,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["imbabala", "southern bushbuck"]
+    "alternativeNames": ["imbabala", "southern bushbuck"]
   },
   {
     "name": "Mountain nyala",
@@ -16603,7 +16659,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["balbok"]
+    "alternativeNames": ["balbok"]
   },
   {
     "name": "Firefly squid",
@@ -16759,7 +16815,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["Siberian roe deer"]
+    "alternativeNames": ["Siberian roe deer"]
   },
   {
     "name": "Black-tailed deer",
@@ -16817,7 +16873,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Dwarf Crayfish",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -16830,7 +16886,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["virile crayfish", "eastern crayfish"]
+    "alternativeNames": ["virile crayfish", "eastern crayfish"]
   },
   {
     "name": "Neolissochilus pnar",
@@ -16838,7 +16894,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["northern blindfish"]
+    "alternativeNames": ["northern blindfish"]
   },
   {
     "name": "Northern cavefish",
@@ -16846,7 +16902,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["northern blindfish"]
+    "alternativeNames": ["northern blindfish"]
   },
   {
     "name": "Waterfall climbing cave fish",
@@ -16854,7 +16910,7 @@
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["cave angel fish"]
+    "alternativeNames": ["cave angel fish"]
   },
   {
     "name": "Galapagos sea lion",
@@ -16926,7 +16982,7 @@
     "animalCategory": "Birds",
     "isReturning": false
   },
-{
+  {
     "name": "Call duck",
     "votes": 2,
     "habitatType": "Aviary",
@@ -17060,7 +17116,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["dustbin-lid jellyfish", "frilly-mouthed jellyfish"]
+    "alternativeNames": ["dustbin-lid jellyfish", "frilly-mouthed jellyfish"]
   },
   {
     "name": "Yellow-bellied slider",
@@ -17110,7 +17166,7 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
-    "alternativeNames":["Bornea pygmy elephant", "Borneo elephant"]
+    "alternativeNames": ["Bornea pygmy elephant", "Borneo elephant"]
   },
   {
     "name": "Short-tail stingray",
@@ -17203,15 +17259,15 @@
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["golden sea snake", "olive-brown sea snake"]
+    "alternativeNames": ["golden sea snake", "olive-brown sea snake"]
   },
-{
+  {
     "name": "Peron's Sea Snake",
     "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
-    "alternativeNames":["horned sea snake"]
+    "alternativeNames": ["horned sea snake"]
   },
   {
     "name": "Dwarf seahorse",
@@ -17347,7 +17403,7 @@
     "isReturning": false,
     "alternativeNames": ["Sumatra barb"]
   },
-{
+  {
     "name": "Cherry Barb",
     "votes": 1,
     "habitatType": "Aquarium",
@@ -17417,7 +17473,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "Bumblebee Millipedee",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -17451,7 +17507,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["blind spider"]
+    "alternativeNames": ["blind spider"]
   },
   {
     "name": "Common earthworm",
@@ -17466,7 +17522,7 @@
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false,
-    "alternativeNames":["glowworm"]
+    "alternativeNames": ["glowworm"]
   },
   {
     "name": "white cave velvet worm",
@@ -17482,7 +17538,7 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
-{
+  {
     "name": "European Mole Cricket",
     "votes": 1,
     "habitatType": "Exhibit",
@@ -18037,7 +18093,11 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
-    "alternativeNames":["pygmy gliding possum", "pygmy phalanger", "flying mouse"]
+    "alternativeNames": [
+      "pygmy gliding possum",
+      "pygmy phalanger",
+      "flying mouse"
+    ]
   },
   {
     "name": "Siamese fireback",
