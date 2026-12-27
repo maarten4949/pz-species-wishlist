@@ -2589,11 +2589,11 @@
   },
   {
     "name": "Xingu river ray",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames": ["Spotted River Stingray"]
+    "alternativeNames": ["Spotted River Stingray", "black diamond stingray"]
   },
   {
     "name": "Arapaima",
@@ -12824,13 +12824,6 @@
     "isReturning": false
   },
   {
-    "name": "Black diamond stingray",
-    "votes": 1,
-    "habitatType": "Aquarium",
-    "animalCategory": "Fish",
-    "isReturning": false
-  },
-  {
     "name": "Bat ray",
     "votes": 2,
     "habitatType": "Aquarium",
@@ -16966,15 +16959,14 @@
     "name": "Neolissochilus pnar",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
-    "isReturning": false,
-    "alternativeNames": ["northern blindfish"]
+    "animalCategory": "Fish",
+    "isReturning": false
   },
   {
     "name": "Northern cavefish",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
+    "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["northern blindfish"]
   },
@@ -16982,7 +16974,7 @@
     "name": "Waterfall climbing cave fish",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
+    "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["cave angel fish"]
   },
