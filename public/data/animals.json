@@ -66,7 +66,7 @@
   },
   {
     "name": "Jaguarundi",
-    "votes": 16,
+    "votes": 17,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -201,7 +201,7 @@
   },
   {
     "name": "Serval",
-    "votes": 122,
+    "votes": 123,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -223,7 +223,7 @@
   },
   {
     "name": "Leopard seal",
-    "votes": 49,
+    "votes": 50,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -363,7 +363,7 @@
   },
   {
     "name": "Black footed ferret",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -434,7 +434,7 @@
   },
   {
     "name": "European pine marten",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -475,6 +475,13 @@
   },
   {
     "name": "Japanese Marten",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Nilgiri marten",
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -1526,7 +1533,7 @@
   },
   {
     "name": "Grevy's zebra",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1605,7 +1612,7 @@
   },
   {
     "name": "Western grey kangaroo",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -1734,7 +1741,7 @@
   },
   {
     "name": "Numbat",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1756,6 +1763,22 @@
   {
     "name": "Water opossum",
     "votes": 5,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames": ["yapok"]
+  },
+  {
+    "name": "Striped possum",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false,
+    "alternativeNames": ["yapok"]
+  },
+  {
+    "name": "Green ringtail possum",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2149,7 +2172,7 @@
   },
   {
     "name": "Kakapo",
-    "votes": 87,
+    "votes": 88,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": false
@@ -2552,7 +2575,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 236,
+    "votes": 237,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2574,7 +2597,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 209,
+    "votes": 210,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -2847,7 +2870,7 @@
   },
   {
     "name": "Northern pike",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -3048,7 +3071,7 @@
   },
   {
     "name": "Barramundi",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3417,7 +3440,7 @@
   },
   {
     "name": "Orca",
-    "votes": 186,
+    "votes": 187,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -5814,7 +5837,7 @@
   },
   {
     "name": "Western barn owl",
-    "votes": 99,
+    "votes": 100,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5863,7 +5886,7 @@
   },
   {
     "name": "Bohemian waxwing",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -5877,7 +5900,7 @@
   },
   {
     "name": "Eurasian eagle owl",
-    "votes": 18,
+    "votes": 19,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6517,7 +6540,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 208,
+    "votes": 209,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7180,7 +7203,7 @@
   },
   {
     "name": "Superb lyrebird",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -7213,6 +7236,14 @@
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
+  },
+  {
+    "name": "Victoria's riflebird",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false,
+    "alternativeNames": ["lesser riflebird"]
   },
   {
     "name": "Nicobar pigeon",
@@ -7639,7 +7670,7 @@
   },
   {
     "name": "Steller's sea eagle",
-    "votes": 35,
+    "votes": 36,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8393,7 +8424,7 @@
   },
   {
     "name": "Kit Fox",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -8654,7 +8685,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 157,
+    "votes": 158,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9181,7 +9212,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 229,
+    "votes": 230,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9745,7 +9776,7 @@
   },
   {
     "name": "European fallow deer",
-    "votes": 33,
+    "votes": 34,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9916,6 +9947,13 @@
   {
     "name": "Black-tailed jackrabbit",
     "votes": 3,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Antelope jackrabbit",
+    "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10261,7 +10299,7 @@
   },
   {
     "name": "Dall sheep",
-    "votes": 13,
+    "votes": 14,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10389,7 +10427,7 @@
   },
   {
     "name": "Tiger quoll",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -10425,7 +10463,7 @@
   },
   {
     "name": "European mink",
-    "votes": 8,
+    "votes": 9,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -10488,6 +10526,20 @@
   },
   {
     "name": "European hare",
+    "votes": 2,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Abyssinian hare",
+    "votes": 1,
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Woolly hare",
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -10835,7 +10887,7 @@
   },
   {
     "name": "Mountain bongo",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -11132,7 +11184,7 @@
   },
   {
     "name": "Yellow-footed rock wallaby",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11738,7 +11790,7 @@
   },
   {
     "name": "Caracal",
-    "votes": 51,
+    "votes": 52,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -11957,7 +12009,7 @@
   },
   {
     "name": "Scottish wildcat",
-    "votes": 23,
+    "votes": 24,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -12528,7 +12580,7 @@
   },
   {
     "name": "Laysan Albatross",
-    "votes": 9,
+    "votes": 10,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -12822,7 +12874,7 @@
   },
   {
     "name": "Hartebeest",
-    "votes": 5,
+    "votes": 6,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -13268,6 +13320,13 @@
   },
   {
     "name": "School shark",
+    "votes": 1,
+    "habitatType": "Aquarium",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
+    "name": "Porbeagle shark",
     "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -14298,6 +14357,13 @@
     "isReturning": false
   },
   {
+    "name": "Pumpkin toadlet",
+    "votes": 1,
+    "habitatType": "Exhibit",
+    "animalCategory": "Amphibians",
+    "isReturning": false
+  },
+  {
     "name": "Southern Bolivian Night Monkey",
     "votes": 4,
     "habitatType": "Terrestrial",
@@ -14306,7 +14372,7 @@
   },
   {
     "name": "Northern Luzon giant cloud rat",
-    "votes": 7,
+    "votes": 8,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -14595,7 +14661,7 @@
   },
   {
     "name": "Sable",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -14850,7 +14916,7 @@
   },
   {
     "name": "Dusky dolphin",
-    "votes": 3,
+    "votes": 4,
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -14976,7 +15042,7 @@
   },
   {
     "name": "Stoat",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -15702,6 +15768,13 @@
   {
     "name": "Green Orchid Bee",
     "votes": 3,
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
+    "name": "Blue carpenter bee",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -18048,7 +18121,7 @@
   },
   {
     "name": "Javan ferret-badger",
-    "votes": 1,
+    "votes": 2,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
