@@ -59,7 +59,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 252,
+    "votes": 253,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -87,7 +87,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 230,
+    "votes": 231,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -102,7 +102,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 250,
+    "votes": 251,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -251,7 +251,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 166,
+    "votes": 167,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -479,14 +479,14 @@
   },
   {
     "name": "Sea otter",
-    "votes": 195,
+    "votes": 196,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
     "name": "North American river otter",
-    "votes": 52,
+    "votes": 53,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1005,7 +1005,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 131,
+    "votes": 132,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1573,7 +1573,7 @@
   },
   {
     "name": "Eastern grey kangaroo",
-    "votes": 22,
+    "votes": 23,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false,
@@ -2167,7 +2167,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2663,7 +2663,7 @@
   },
   {
     "name": "Electric eel",
-    "votes": 58,
+    "votes": 59,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -5695,6 +5695,13 @@
     "isReturning": false
   },
   {
+    "name": "Tasmanian wedge-tailed eagle",
+    "votes": 1,
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
     "name": "Little owl",
     "votes": 1,
     "habitatType": "Aviary",
@@ -5759,7 +5766,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 159,
+    "votes": 160,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6569,7 +6576,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 229,
+    "votes": 230,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -7844,7 +7851,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 232,
+    "votes": 233,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8182,7 +8189,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 177,
+    "votes": 178,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8298,7 +8305,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 126,
+    "votes": 127,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8320,7 +8327,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 142,
+    "votes": 143,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8734,7 +8741,7 @@
   },
   {
     "name": "Emu",
-    "votes": 127,
+    "votes": 128,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8834,7 +8841,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 209,
+    "votes": 210,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9200,7 +9207,7 @@
   },
   {
     "name": "Striped skunk",
-    "votes": 26,
+    "votes": 27,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9343,7 +9350,7 @@
   },
   {
     "name": "Coquerel's Sifaka",
-    "votes": 34,
+    "votes": 35,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -9379,7 +9386,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 40,
+    "votes": 41,
     "habitatType": "Aviary",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10095,7 +10102,7 @@
   },
   {
     "name": "Dingo",
-    "votes": 43,
+    "votes": 44,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10153,7 +10160,7 @@
   },
   {
     "name": "Siberian Tiger",
-    "votes": 83,
+    "votes": 84,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -11445,7 +11452,7 @@
   },
   {
     "name": "Sockeye salmon",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
