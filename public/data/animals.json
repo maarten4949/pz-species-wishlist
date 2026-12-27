@@ -16966,15 +16966,14 @@
     "name": "Neolissochilus pnar",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
-    "isReturning": false,
-    "alternativeNames": ["northern blindfish"]
+    "animalCategory": "Fish",
+    "isReturning": false
   },
   {
     "name": "Northern cavefish",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
+    "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["northern blindfish"]
   },
@@ -16982,7 +16981,7 @@
     "name": "Waterfall climbing cave fish",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
+    "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["cave angel fish"]
   },
