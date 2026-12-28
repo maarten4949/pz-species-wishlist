@@ -51,7 +51,7 @@
   },
   {
     "name": "Amur leopard",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -201,7 +201,7 @@
   },
   {
     "name": "Serval",
-    "votes": 123,
+    "votes": 124,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1227,7 +1227,7 @@
   },
   {
     "name": "Patagonian mara",
-    "votes": 76,
+    "votes": 77,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2597,7 +2597,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 211,
+    "votes": 212,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -3518,7 +3518,7 @@
   },
   {
     "name": "Japanese spider crab",
-    "votes": 88,
+    "votes": 89,
     "habitatType": "Aquarium",
     "animalCategory": "Invertebrates",
     "isReturning": false
@@ -5253,7 +5253,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false,
@@ -5801,7 +5801,7 @@
   },
   {
     "name": "Andean condor",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6413,7 +6413,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 172,
+    "votes": 173,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -6598,7 +6598,7 @@
   },
   {
     "name": "Blue and gold macaw",
-    "votes": 103,
+    "votes": 104,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false,
@@ -8166,7 +8166,7 @@
   },
   {
     "name": "Red-crowned crane",
-    "votes": 78,
+    "votes": 79,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true,
@@ -8373,7 +8373,7 @@
   },
   {
     "name": "Mute swan",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": true
@@ -8416,7 +8416,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 122,
+    "votes": 123,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8547,14 +8547,14 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 124,
+    "votes": 125,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
   },
   {
     "name": "Cougar",
-    "votes": 195,
+    "votes": 196,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8684,7 +8684,7 @@
   },
   {
     "name": "Raccoon",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -8692,7 +8692,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 158,
+    "votes": 159,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8983,7 +8983,7 @@
   },
   {
     "name": "North Island brown kiwi",
-    "votes": 73,
+    "votes": 74,
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -9163,7 +9163,7 @@
   },
   {
     "name": "Fossa",
-    "votes": 75,
+    "votes": 76,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10628,7 +10628,7 @@
   },
   {
     "name": "Siberian Tiger",
-    "votes": 92,
+    "votes": 93,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -11958,7 +11958,7 @@
   },
   {
     "name": "Pallas's cat",
-    "votes": 89,
+    "votes": 90,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
