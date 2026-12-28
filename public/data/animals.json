@@ -5297,7 +5297,14 @@
   },
   {
     "name": "Madagascar giant day gecko",
-    "votes": 12,
+    "votes": 11,
+    "habitatType": "Exhibit",
+    "animalCategory": "Reptiles",
+    "isReturning": false
+  },
+  {
+    "name": "Madagascar Day Gecko",
+    "votes": 1,
     "habitatType": "Exhibit",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -7885,7 +7892,7 @@
   },
   {
     "name": "Great bustard",
-    "votes": 4,
+    "votes": 5,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -13930,7 +13937,7 @@
   },
   {
     "name": "Kori Bustard",
-    "votes": 5,
+    "votes": 4,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
