@@ -504,7 +504,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 211,
+    "votes": 212,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -2243,7 +2243,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 118,
+    "votes": 119,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -2350,7 +2350,7 @@
   },
   {
     "name": "Leatherback sea turtle",
-    "votes": 21,
+    "votes": 22,
     "habitatType": "Aquarium",
     "animalCategory": "Reptiles",
     "isReturning": false
@@ -4819,7 +4819,7 @@
   },
   {
     "name": "Chinese giant salamander",
-    "votes": 65,
+    "votes": 66,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -4964,7 +4964,7 @@
   },
   {
     "name": "Olm",
-    "votes": 12,
+    "votes": 13,
     "habitatType": "Exhibit",
     "animalCategory": "Amphibians",
     "isReturning": false
@@ -6982,7 +6982,7 @@
   },
   {
     "name": "Blue jay",
-    "votes": 17,
+    "votes": 18,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -8416,7 +8416,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 120,
+    "votes": 121,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -8539,7 +8539,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 82,
+    "votes": 83,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true,
@@ -9718,7 +9718,7 @@
   },
   {
     "name": "Clouded leopard",
-    "votes": 121,
+    "votes": 122,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
@@ -10116,7 +10116,7 @@
   },
   {
     "name": "Blue-footed Booby",
-    "votes": 25,
+    "votes": 26,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -11965,7 +11965,7 @@
   },
   {
     "name": "Sockeye salmon",
-    "votes": 19,
+    "votes": 20,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
@@ -14457,7 +14457,7 @@
   },
   {
     "name": "Ruddy duck",
-    "votes": 2,
+    "votes": 3,
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
