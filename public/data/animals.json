@@ -2589,11 +2589,11 @@
   },
   {
     "name": "Xingu river ray",
-    "votes": 6,
+    "votes": 7,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false,
-    "alternativeNames": ["Spotted River Stingray"]
+    "alternativeNames": ["Spotted River Stingray", "black diamond stingray"]
   },
   {
     "name": "Arapaima",
@@ -8397,7 +8397,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Reptiles",
-    "isReturning": true
+    "isReturning": false
   },
   {
     "name": "American alligator",
@@ -9707,7 +9707,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": false
   },
   {
     "name": "Visayan warty pig",
@@ -10681,7 +10681,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true
+    "isReturning": false
   },
   {
     "name": "Domestic cattle",
@@ -10731,7 +10731,7 @@
     "votes": 1,
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
-    "isReturning": true,
+    "isReturning": false,
     "alternativeNames": [
       "Panamanian white-headed capuchin",
       "Central American white-faced capuchin"
@@ -12833,13 +12833,6 @@
   {
     "name": "Giant freshwater stingray",
     "votes": 7,
-    "habitatType": "Aquarium",
-    "animalCategory": "Fish",
-    "isReturning": false
-  },
-  {
-    "name": "Black diamond stingray",
-    "votes": 1,
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -16414,7 +16407,7 @@
     "name": "Northern right whale dolphin",
     "votes": 2,
     "habitatType": "Aquarium",
-    "animalCategory": "Fish",
+    "animalCategory": "Mammals",
     "isReturning": false
   },
   {
@@ -16977,18 +16970,17 @@
     "alternativeNames": ["virile crayfish", "eastern crayfish"]
   },
   {
-    "name": "Neolissochilus pnar",
+    "name": "Pnar cave mahseer",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
-    "isReturning": false,
-    "alternativeNames": ["northern blindfish"]
+    "animalCategory": "Fish",
+    "isReturning": false
   },
   {
     "name": "Northern cavefish",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
+    "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["northern blindfish"]
   },
@@ -16996,7 +16988,7 @@
     "name": "Waterfall climbing cave fish",
     "votes": 1,
     "habitatType": "Aquarium",
-    "animalCategory": "Invertebrates",
+    "animalCategory": "Fish",
     "isReturning": false,
     "alternativeNames": ["cave angel fish"]
   },
