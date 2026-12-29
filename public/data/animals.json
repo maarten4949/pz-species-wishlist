@@ -1,7 +1,7 @@
 [
   {
     "name": "Bat-eared fox",
-    "votes": 51,
+    "votes": 52,
     "scientificName": "Otocyon megalotis",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -79,7 +79,7 @@
   },
   {
     "name": "Capybara",
-    "votes": 271,
+    "votes": 272,
     "scientificName": "Hydrochoerus hydrochaeris",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -106,7 +106,7 @@
   },
   {
     "name": "Moose",
-    "votes": 211,
+    "votes": 212,
     "scientificName": "Alces alces",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -115,7 +115,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 254,
+    "votes": 255,
     "scientificName": "Panthera onca",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -373,7 +373,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 182,
+    "votes": 183,
     "scientificName": "Chrysocyon brachyurus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -382,7 +382,7 @@
   },
   {
     "name": "American black bear",
-    "votes": 122,
+    "votes": 123,
     "scientificName": "Ursus americanus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -640,7 +640,7 @@
   },
   {
     "name": "Ring tailed coati",
-    "votes": 131,
+    "votes": 132,
     "scientificName": "Nasua nasua",
     "subspecificName": "",
     "alternativeNames": [
@@ -1506,7 +1506,7 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 95,
+    "votes": 96,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -1532,7 +1532,7 @@
   },
   {
     "name": "Rocky mountain goat",
-    "votes": 28,
+    "votes": 29,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -1679,7 +1679,7 @@
   },
   {
     "name": "Patagonian mara",
-    "votes": 77,
+    "votes": 78,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -2423,7 +2423,7 @@
   },
   {
     "name": "Rock hyrax",
-    "votes": 37,
+    "votes": 38,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -3492,7 +3492,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 213,
+    "votes": 214,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3501,7 +3501,7 @@
   },
   {
     "name": "Alligator gar",
-    "votes": 81,
+    "votes": 82,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3519,7 +3519,7 @@
   },
   {
     "name": "American paddlefish",
-    "votes": 26,
+    "votes": 27,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3818,7 +3818,7 @@
   },
   {
     "name": "Lake sturgeon",
-    "votes": 19,
+    "votes": 20,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -7716,7 +7716,7 @@
   },
   {
     "name": "California condor",
-    "votes": 67,
+    "votes": 68,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -7779,7 +7779,7 @@
   },
   {
     "name": "Burrowing owl",
-    "votes": 80,
+    "votes": 81,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8471,7 +8471,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 174,
+    "votes": 175,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8565,7 +8565,7 @@
   },
   {
     "name": "Roseate spoonbill",
-    "votes": 150,
+    "votes": 151,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8646,7 +8646,7 @@
   },
   {
     "name": "Atlantic puffin",
-    "votes": 212,
+    "votes": 213,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -8706,7 +8706,7 @@
   },
   {
     "name": "Budgerigar",
-    "votes": 33,
+    "votes": 34,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -9046,7 +9046,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 252,
+    "votes": 253,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -9556,7 +9556,7 @@
   },
   {
     "name": "Laughing kookaburra",
-    "votes": 169,
+    "votes": 170,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -9876,7 +9876,7 @@
   },
   {
     "name": "Southern ground hornbill",
-    "votes": 42,
+    "votes": 43,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -10840,7 +10840,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 257,
+    "votes": 258,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -10897,7 +10897,7 @@
   },
   {
     "name": "Tasmanian devil",
-    "votes": 113,
+    "votes": 114,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -10972,7 +10972,7 @@
   },
   {
     "name": "Red-necked wallaby",
-    "votes": 127,
+    "votes": 128,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11110,7 +11110,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 141,
+    "votes": 142,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11200,7 +11200,7 @@
   },
   {
     "name": "Red Kangaroo",
-    "votes": 218,
+    "votes": 219,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11306,7 +11306,7 @@
   },
   {
     "name": "Lar Gibbon",
-    "votes": 86,
+    "votes": 87,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11318,7 +11318,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 125,
+    "votes": 126,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11327,7 +11327,7 @@
   },
   {
     "name": "Cougar",
-    "votes": 196,
+    "votes": 197,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11349,7 +11349,7 @@
   },
   {
     "name": "Reindeer",
-    "votes": 119,
+    "votes": 120,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11448,7 +11448,7 @@
   },
   {
     "name": "Koala",
-    "votes": 209,
+    "votes": 210,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11502,7 +11502,7 @@
   },
   {
     "name": "Raccoon",
-    "votes": 123,
+    "votes": 124,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11514,7 +11514,7 @@
   },
   {
     "name": "Red Fox",
-    "votes": 159,
+    "votes": 160,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11586,7 +11586,7 @@
   },
   {
     "name": "Grey seal",
-    "votes": 127,
+    "votes": 128,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11598,7 +11598,7 @@
   },
   {
     "name": "Red river hog",
-    "votes": 89,
+    "votes": 90,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11875,7 +11875,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 219,
+    "votes": 220,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -12196,7 +12196,7 @@
   },
   {
     "name": "Okapi",
-    "votes": 235,
+    "votes": 236,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -12205,7 +12205,7 @@
   },
   {
     "name": "Plains bison",
-    "votes": 130,
+    "votes": 131,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -12262,7 +12262,7 @@
   },
   {
     "name": "Nine-banded armadillo",
-    "votes": 69,
+    "votes": 70,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -12671,7 +12671,7 @@
   },
   {
     "name": "Striped skunk",
-    "votes": 29,
+    "votes": 30,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -12734,7 +12734,7 @@
   },
   {
     "name": "Scimitar-horned oryx",
-    "votes": 31,
+    "votes": 32,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -13254,7 +13254,7 @@
   },
   {
     "name": "Hamadryas baboon",
-    "votes": 67,
+    "votes": 68,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -13850,7 +13850,7 @@
   },
   {
     "name": "Black-tailed prairie dog",
-    "votes": 48,
+    "votes": 49,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -14172,7 +14172,7 @@
   },
   {
     "name": "Pronghorn antelope",
-    "votes": 60,
+    "votes": 61,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -14828,7 +14828,7 @@
   },
   {
     "name": "red-bellied pacu",
-    "votes": 17,
+    "votes": 18,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
