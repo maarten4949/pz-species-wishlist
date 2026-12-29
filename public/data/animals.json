@@ -11,8 +11,8 @@
   {
     "name": "Mediterranean miniature donkey",
     "votes": 4,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Equus asinus",
+    "subspecificName": "(Mediterranean miniature donkey)",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -20,8 +20,8 @@
   {
     "name": "Poitou Donkey",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Equus asinus",
+    "subspecificName": "(Poitou Donkey)",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -41,7 +41,7 @@
   {
     "name": "Alpaca",
     "votes": 34,
-    "scientificName": "",
+    "scientificName": "Lama pacos",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -98,7 +98,7 @@
   {
     "name": "Pacarana",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Dinomys branickii",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -107,7 +107,7 @@
   {
     "name": "Moose",
     "votes": 211,
-    "scientificName": "",
+    "scientificName": "Alces alces",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -116,7 +116,7 @@
   {
     "name": "Jaguar",
     "votes": 254,
-    "scientificName": "",
+    "scientificName": "Panthera onca",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -125,7 +125,7 @@
   {
     "name": "Spectacled Bear",
     "votes": 81,
-    "scientificName": "",
+    "scientificName": "Tremarctos ornatus",
     "subspecificName": "",
     "alternativeNames": [
       "Andean bear"
@@ -137,7 +137,7 @@
   {
     "name": "Polar Bear",
     "votes": 269,
-    "scientificName": "",
+    "scientificName": "Ursus maritimus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -146,7 +146,7 @@
   {
     "name": "Black-backed jackal",
     "votes": 14,
-    "scientificName": "",
+    "scientificName": "Lupulella mesomelas",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -155,7 +155,7 @@
   {
     "name": "Red Wolf",
     "votes": 56,
-    "scientificName": "",
+    "scientificName": "Canis rufus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -164,7 +164,7 @@
   {
     "name": "Asian leopard cat",
     "votes": 8,
-    "scientificName": "",
+    "scientificName": "Prionailurus bengalensis",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -173,8 +173,11 @@
   {
     "name": "Tsushima leopard cat",
     "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Prionailurus bengalensis",
+    "subspecificName": "euptilura",
+    "alternativeNames": [
+      "Amur leopard cat"
+    ],
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -182,7 +185,7 @@
   {
     "name": "Asian golden cat",
     "votes": 18,
-    "scientificName": "",
+    "scientificName": "Catopuma temminckii",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -191,8 +194,8 @@
   {
     "name": "Asiatic lion",
     "votes": 13,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Panthera leo",
+    "subspecificName": "leo",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -200,7 +203,7 @@
   {
     "name": "Black-footed cat",
     "votes": 7,
-    "scientificName": "",
+    "scientificName": "Felis nigripes",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -209,8 +212,20 @@
   {
     "name": "European Wildcat",
     "votes": 23,
-    "scientificName": "",
+    "scientificName": "Felis silvestris",
     "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Scottish wildcat",
+    "votes": 24,
+    "scientificName": "Felis silvestris",
+    "subspecificName": "",
+    "alternativeNames": [
+      "Highland cat"
+    ],
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -218,7 +233,7 @@
   {
     "name": "Fishing cat",
     "votes": 38,
-    "scientificName": "",
+    "scientificName": "Prionailurus viverrinus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -227,7 +242,7 @@
   {
     "name": "Marbled cat",
     "votes": 3,
-    "scientificName": "",
+    "scientificName": "Pardofelis marmorata",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -236,7 +251,7 @@
   {
     "name": "Iberian lynx",
     "votes": 6,
-    "scientificName": "",
+    "scientificName": "Lynx pardinus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -245,7 +260,7 @@
   {
     "name": "Canadian lynx",
     "votes": 26,
-    "scientificName": "",
+    "scientificName": "Lynx canadensis",
     "subspecificName": "",
     "alternativeNames": [
       "Canada lynx"
@@ -257,8 +272,8 @@
   {
     "name": "Siberian lynx",
     "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Lynx lynx",
+    "subspecificName": "wrangeli",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -266,7 +281,7 @@
   {
     "name": "Serval",
     "votes": 124,
-    "scientificName": "",
+    "scientificName": "Leptailurus serval",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -275,8 +290,26 @@
   {
     "name": "Walrus",
     "votes": 198,
-    "scientificName": "",
+    "scientificName": "Odobenus rosmarus",
     "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Atlantic Walrus",
+    "votes": 0,
+    "scientificName": "Odobenus rosmarus",
+    "subspecificName": "rosmarus",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Pacific Walrus",
+    "votes": 0,
+    "scientificName": "Odobenus rosmarus",
+    "subspecificName": "divergens",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -284,7 +317,7 @@
   {
     "name": "Harbour seal",
     "votes": 119,
-    "scientificName": "",
+    "scientificName": "Phoca vitulina",
     "subspecificName": "",
     "alternativeNames": [
       "Harbor seal"
@@ -296,7 +329,7 @@
   {
     "name": "Leopard seal",
     "votes": 50,
-    "scientificName": "",
+    "scientificName": "Hydrurga leptonyx",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -305,7 +338,7 @@
   {
     "name": "Spotted seal",
     "votes": 5,
-    "scientificName": "",
+    "scientificName": "Phoca largha",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -314,7 +347,7 @@
   {
     "name": "Crabeater seal",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Lobodon carcinophaga",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -323,7 +356,7 @@
   {
     "name": "Steller sea lion",
     "votes": 55,
-    "scientificName": "",
+    "scientificName": "Eumetopias jubatus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -332,7 +365,7 @@
   {
     "name": "South american sea lion",
     "votes": 10,
-    "scientificName": "",
+    "scientificName": "Otaria flavescens",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -341,7 +374,7 @@
   {
     "name": "Maned Wolf",
     "votes": 182,
-    "scientificName": "",
+    "scientificName": "Chrysocyon brachyurus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -350,7 +383,7 @@
   {
     "name": "American black bear",
     "votes": 122,
-    "scientificName": "",
+    "scientificName": "Ursus americanus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -359,17 +392,26 @@
   {
     "name": "Kodiak brown bear",
     "votes": 14,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "middendorffi",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
+    "name": "Himalayan Brown Bear",
+    "votes": 6,
+    "scientificName": "Ursus arctos",
+    "subspecificName": "isabellinus",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": true
+  },
+  {
     "name": "Kamchatka brown bear",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "beringianus",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -377,8 +419,8 @@
   {
     "name": "East Siberian brown bear",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "collaris",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -386,8 +428,8 @@
   {
     "name": "Ussuri brown bear",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "lasiotus",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -395,8 +437,8 @@
   {
     "name": "Marsican brown bear",
     "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "marsicanus",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -404,8 +446,8 @@
   {
     "name": "Tibetan brown bear",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "pruinosus",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -413,8 +455,8 @@
   {
     "name": "Cantabrian brown bear",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "pyrenaicus",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -422,8 +464,8 @@
   {
     "name": "Syrian brown bear",
     "votes": 3,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "syriacus",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -431,8 +473,8 @@
   {
     "name": "Gobi brown bear",
     "votes": 3,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Ursus arctos",
+    "subspecificName": "gobiensis",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -440,7 +482,7 @@
   {
     "name": "Aardwolf",
     "votes": 43,
-    "scientificName": "",
+    "scientificName": "Proteles cristatus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -449,7 +491,7 @@
   {
     "name": "African civet",
     "votes": 27,
-    "scientificName": "",
+    "scientificName": "Civettictis civetta",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -458,7 +500,7 @@
   {
     "name": "Banded Civet",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Hemigalus derbyanus[",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -467,7 +509,7 @@
   {
     "name": "Small indian civet",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Viverricula indica",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -476,7 +518,7 @@
   {
     "name": "Black footed ferret",
     "votes": 26,
-    "scientificName": "",
+    "scientificName": "Mustela nigripes",
     "subspecificName": "",
     "alternativeNames": [
       "Black-footed Ferret"
@@ -488,7 +530,7 @@
   {
     "name": "Ferret",
     "votes": 8,
-    "scientificName": "",
+    "scientificName": "Mustela furo",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -497,7 +539,7 @@
   {
     "name": "Banded mongoose",
     "votes": 11,
-    "scientificName": "",
+    "scientificName": "Mungos mungo",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -506,7 +548,7 @@
   {
     "name": "Common genet",
     "votes": 8,
-    "scientificName": "",
+    "scientificName": "Genetta genetta",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -515,7 +557,7 @@
   {
     "name": "Giant Forest Genet",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Genetta victoriae",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -524,7 +566,7 @@
   {
     "name": "Dwarf mongoose",
     "votes": 6,
-    "scientificName": "",
+    "scientificName": "Helogale parvula",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -533,7 +575,7 @@
   {
     "name": "Indian Grey Mongoose",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Urva edwardsii",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -542,7 +584,16 @@
   {
     "name": "Eurasian otter",
     "votes": 19,
-    "scientificName": "",
+    "scientificName": "Lutra lutra",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Ring-tailed vontsira",
+    "votes": 3,
+    "scientificName": "Galidia elegans",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -551,8 +602,8 @@
   {
     "name": "Eastern ring tailed mongoose",
     "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Galidia elegans",
+    "subspecificName": "elegans",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -560,7 +611,7 @@
   {
     "name": "Masked palm civet",
     "votes": 5,
-    "scientificName": "",
+    "scientificName": "Paguma larvata",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -569,7 +620,7 @@
   {
     "name": "European pine marten",
     "votes": 37,
-    "scientificName": "",
+    "scientificName": "Martes martes",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -578,7 +629,7 @@
   {
     "name": "American marten",
     "votes": 3,
-    "scientificName": "",
+    "scientificName": "Martes americana",
     "subspecificName": "",
     "alternativeNames": [
       "American pine marten"
@@ -590,7 +641,7 @@
   {
     "name": "Ring tailed coati",
     "votes": 131,
-    "scientificName": "",
+    "scientificName": "Nasua nasua",
     "subspecificName": "",
     "alternativeNames": [
       "South American Coati",
@@ -604,7 +655,7 @@
   {
     "name": "Ringtail",
     "votes": 7,
-    "scientificName": "",
+    "scientificName": "Bassariscus astutus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -613,7 +664,7 @@
   {
     "name": "Yellow-throated marten",
     "votes": 10,
-    "scientificName": "",
+    "scientificName": "Martes flavigula",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -622,7 +673,7 @@
   {
     "name": "Japanese Marten",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Martes melampus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -631,7 +682,7 @@
   {
     "name": "Nilgiri marten",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Martes gwatkinsii",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -640,7 +691,16 @@
   {
     "name": "Kinkajou",
     "votes": 19,
-    "scientificName": "",
+    "scientificName": "Potos flavus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Sea otter",
+    "votes": 214,
+    "scientificName": "Enhydra lutris",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -649,8 +709,8 @@
   {
     "name": "Southern Sea otter",
     "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Enhydra lutris",
+    "subspecificName": "nereis",
     "alternativeNames": [
       "California sea otter"
     ],
@@ -659,10 +719,13 @@
     "isReturning": false
   },
   {
-    "name": "Sea otter",
-    "votes": 214,
-    "scientificName": "",
-    "subspecificName": "",
+    "name": "Alaskan sea otter",
+    "votes": 0,
+    "scientificName": "Enhydra lutris",
+    "subspecificName": "kenyoni",
+    "alternativeNames": [
+      "Northern sea otter"
+    ],
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -11697,15 +11760,6 @@
     "isReturning": false
   },
   {
-    "name": "Ring-tailed vontsira",
-    "votes": 3,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
     "name": "Japanese dwarf flying squirrel",
     "votes": 15,
     "scientificName": "",
@@ -14001,15 +14055,6 @@
     "isReturning": true
   },
   {
-    "name": "Himalayan Brown Bear",
-    "votes": 6,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": true
-  },
-  {
     "name": "Tamworth Pig",
     "votes": 8,
     "scientificName": "",
@@ -15795,18 +15840,6 @@
     "subspecificName": "",
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
-  },
-  {
-    "name": "Scottish wildcat",
-    "votes": 24,
-    "scientificName": "",
-    "subspecificName": "",
-    "alternativeNames": [
-      "Highland cat"
-    ],
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
     "isReturning": false
   },
   {
