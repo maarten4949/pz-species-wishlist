@@ -106,7 +106,7 @@
   },
   {
     "name": "Moose",
-    "votes": 212,
+    "votes": 213,
     "scientificName": "Alces alces",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -136,7 +136,7 @@
   },
   {
     "name": "Polar Bear",
-    "votes": 270,
+    "votes": 271,
     "scientificName": "Ursus maritimus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -289,7 +289,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 198,
+    "votes": 200,
     "scientificName": "Odobenus rosmarus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -316,7 +316,7 @@
   },
   {
     "name": "Harbour seal",
-    "votes": 119,
+    "votes": 120,
     "scientificName": "Phoca vitulina",
     "subspecificName": "",
     "alternativeNames": [
@@ -373,7 +373,7 @@
   },
   {
     "name": "Maned Wolf",
-    "votes": 183,
+    "votes": 184,
     "scientificName": "Chrysocyon brachyurus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -517,7 +517,7 @@
   },
   {
     "name": "Black footed ferret",
-    "votes": 26,
+    "votes": 27,
     "scientificName": "Mustela nigripes",
     "subspecificName": "",
     "alternativeNames": [
@@ -699,7 +699,7 @@
   },
   {
     "name": "Sea otter",
-    "votes": 214,
+    "votes": 216,
     "scientificName": "Enhydra lutris",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -732,7 +732,7 @@
   },
   {
     "name": "North American river otter",
-    "votes": 61,
+    "votes": 62,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -823,7 +823,7 @@
   },
   {
     "name": "Aye-Aye",
-    "votes": 60,
+    "votes": 61,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -1017,7 +1017,7 @@
   },
   {
     "name": "Geoffroy's spider monkey",
-    "votes": 61,
+    "votes": 62,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -1416,7 +1416,7 @@
   },
   {
     "name": "Musk Ox",
-    "votes": 145,
+    "votes": 146,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -1506,7 +1506,7 @@
   },
   {
     "name": "Rocky mountain elk",
-    "votes": 96,
+    "votes": 97,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -1625,7 +1625,7 @@
   },
   {
     "name": "North American porcupine",
-    "votes": 36,
+    "votes": 37,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -1884,7 +1884,7 @@
   },
   {
     "name": "Common patas monkey",
-    "votes": 8,
+    "votes": 9,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -2432,7 +2432,7 @@
   },
   {
     "name": "Short beaked echidna",
-    "votes": 85,
+    "votes": 86,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -2760,7 +2760,7 @@
   },
   {
     "name": "Red-footed tortoise",
-    "votes": 12,
+    "votes": 13,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -3027,7 +3027,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 121,
+    "votes": 122,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -3161,8 +3161,8 @@
   },
   {
     "name": "False killer whale",
-    "votes": 11,
-    "scientificName": "",
+    "votes": 12,
+    "scientificName": "Pseudorca crassidens",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -3287,7 +3287,7 @@
   },
   {
     "name": "Epaulette shark",
-    "votes": 20,
+    "votes": 21,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3461,7 +3461,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 240,
+    "votes": 241,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3836,7 +3836,7 @@
   },
   {
     "name": "Neon tetra",
-    "votes": 5,
+    "votes": 6,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -4219,7 +4219,7 @@
   {
     "name": "Achilles tang",
     "votes": 5,
-    "scientificName": "",
+    "scientificName": "Acanthurus achilles",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -4228,7 +4228,7 @@
   {
     "name": "Desjardin's sailfin tang",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Zebrasoma desjardinii",
     "subspecificName": "",
     "alternativeNames": [
       "Red Sea sailfin tang",
@@ -4268,7 +4268,7 @@
   {
     "name": "Clown surgeonfish",
     "votes": 0,
-    "scientificName": "",
+    "scientificName": "Acanthurus lineatus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -4354,7 +4354,7 @@
   },
   {
     "name": "Green moray eel",
-    "votes": 123,
+    "votes": 124,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -4516,8 +4516,8 @@
   },
   {
     "name": "Amazon river dolphin",
-    "votes": 64,
-    "scientificName": "",
+    "votes": 65,
+    "scientificName": "Inia geoffrensis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -4526,7 +4526,7 @@
   {
     "name": "Ganges river dolphin",
     "votes": 3,
-    "scientificName": "",
+    "scientificName": "Platanista gangetica",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -4535,7 +4535,7 @@
   {
     "name": "Indus river dolphin",
     "votes": 4,
-    "scientificName": "",
+    "scientificName": "Platanista minor",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -4543,9 +4543,9 @@
   },
   {
     "name": "Atlantic Bottlenose dolphin",
-    "votes": 158,
-    "scientificName": "",
-    "subspecificName": "",
+    "votes": 159,
+    "scientificName": "Tursiops truncatus",
+    "subspecificName": "truncatus",
     "alternativeNames": [
       "common bottlenose dolphin"
     ],
@@ -4555,8 +4555,8 @@
   },
   {
     "name": "Beluga",
-    "votes": 197,
-    "scientificName": "",
+    "votes": 199,
+    "scientificName": "Delphinapterus leucas",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -4600,8 +4600,8 @@
   },
   {
     "name": "Orca",
-    "votes": 189,
-    "scientificName": "",
+    "votes": 190,
+    "scientificName": "Orcinus orca",
     "subspecificName": "",
     "alternativeNames": [
       "Killer Whale"
@@ -4639,8 +4639,8 @@
   },
   {
     "name": "Yangtzee finless porpoise",
-    "votes": 7,
-    "scientificName": "",
+    "votes": 8,
+    "scientificName": "Neophocaena asiaeorientalis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -4649,7 +4649,7 @@
   {
     "name": "Short-finned pilot whale",
     "votes": 9,
-    "scientificName": "",
+    "scientificName": "Globicephala macrorhynchus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -5432,6 +5432,15 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+{
+    "name": "Geen sea urchin",
+    "votes": 1,
+    "scientificName": "Strongylocentrotus droebachiensis",
+    "subspecificName": "",
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Box jellyfish",
     "votes": 4,
@@ -5558,6 +5567,15 @@
     "animalCategory": "Invertebrates",
     "isReturning": false
   },
+{
+    "name": "Gumboot Chiton",
+    "votes": 1,
+    "scientificName": "Cryptochiton stelleri",
+    "subspecificName": "",
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
   {
     "name": "Oahu tree snail",
     "votes": 1,
@@ -5650,7 +5668,7 @@
   },
   {
     "name": "Hairy-headed leafcutter ant",
-    "votes": 20,
+    "votes": 21,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -5722,8 +5740,8 @@
   },
   {
     "name": "Pacific giant octopus",
-    "votes": 204,
-    "scientificName": "",
+    "votes": 205,
+    "scientificName": "Enteroctopus dofleini",
     "subspecificName": "",
     "habitatType": "Exhibit",
     "animalCategory": "Invertebrates",
@@ -6153,16 +6171,18 @@
   },
   {
     "name": "Lined seahorse",
-    "votes": 3,
-    "scientificName": "",
+    "votes": 4,
+    "scientificName": "Hippocampus erectus",
     "subspecificName": "",
+    "alternativeNames": [
+      "northern seahorse","spotted seahorse"],
     "habitatType": "Exhibit",
     "animalCategory": "Fish",
     "isReturning": false
   },
   {
     "name": "Leafy sea dragon",
-    "votes": 84,
+    "votes": 85,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -7058,7 +7078,7 @@
   },
   {
     "name": "Panther chameleon",
-    "votes": 67,
+    "votes": 68,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -8147,7 +8167,7 @@
   },
   {
     "name": "Canadian goose",
-    "votes": 57,
+    "votes": 58,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -8252,7 +8272,7 @@
   },
   {
     "name": "White-faced whistling-duck",
-    "votes": 31,
+    "votes": 32,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8414,7 +8434,7 @@
   },
   {
     "name": "Common loon",
-    "votes": 11,
+    "votes": 12,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8525,7 +8545,7 @@
   },
   {
     "name": "Grey-crowned crane",
-    "votes": 122,
+    "votes": 123,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -8685,7 +8705,7 @@
   },
   {
     "name": "Tufted puffin",
-    "votes": 7,
+    "votes": 8,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8804,7 +8824,7 @@
   {
     "name": "Hyacinth macaw",
     "votes": 146,
-    "scientificName": "",
+    "scientificName": "Anodorhynchus hyacinthinus",
     "subspecificName": "",
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -9024,9 +9044,10 @@
   },
   {
     "name": "Red and green macaw",
-    "votes": 9,
-    "scientificName": "",
+    "votes": 10,
+    "scientificName": "Ara chloropterus",
     "subspecificName": "",
+    "alternativeNames": ["green-winged macaw"],
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9608,7 +9629,7 @@
   },
   {
     "name": "Nicobar pigeon",
-    "votes": 27,
+    "votes": 28,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -9719,9 +9740,9 @@
   },
   {
     "name": "Silkie chicken",
-    "votes": 6,
-    "scientificName": "",
-    "subspecificName": "",
+    "votes": 7,
+    "scientificName": "Gallus gallus domesticus",
+    "subspecificName": "Silkie chicken",
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9903,7 +9924,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 110,
+    "votes": 111,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -10500,7 +10521,7 @@
   },
   {
     "name": "Red-legged seriema",
-    "votes": 13,
+    "votes": 14,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -10684,7 +10705,7 @@
   {
     "name": "Brazilian tanager",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Ramphocelus bresilia",
     "subspecificName": "",
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -10747,7 +10768,7 @@
   {
     "name": "Palawan peacock-pheasant",
     "votes": 4,
-    "scientificName": "",
+    "scientificName": "Polyplectron napoleonis",
     "subspecificName": "",
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -10809,7 +10830,7 @@
   },
   {
     "name": "Red-crowned crane",
-    "votes": 81,
+    "votes": 82,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -10840,7 +10861,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 258,
+    "votes": 259,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11110,7 +11131,7 @@
   },
   {
     "name": "American alligator",
-    "votes": 143,
+    "votes": 144,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11140,7 +11161,7 @@
   },
   {
     "name": "Arctic Fox",
-    "votes": 125,
+    "votes": 127,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11484,7 +11505,7 @@
   },
   {
     "name": "Platypus",
-    "votes": 145,
+    "votes": 146,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11502,7 +11523,7 @@
   },
   {
     "name": "Raccoon",
-    "votes": 125,
+    "votes": 126,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11875,7 +11896,7 @@
   },
   {
     "name": "Giant anteater",
-    "votes": 220,
+    "votes": 221,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11920,7 +11941,7 @@
   },
   {
     "name": "Japanese macaque",
-    "votes": 50,
+    "votes": 51,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -12942,7 +12963,7 @@
   },
   {
     "name": "Egyptian fruit bat",
-    "votes": 46,
+    "votes": 47,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -13387,7 +13408,7 @@
   {
     "name": "Pygmy Right Whale",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Caperea marginata",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -13396,7 +13417,7 @@
   {
     "name": "North Atlantic Right Whale",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Eubalaena glacialis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -13405,7 +13426,7 @@
   {
     "name": "Southern right whale",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Eubalaena australis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -13414,7 +13435,7 @@
   {
     "name": "Bowhead whale",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Balaena mysticetus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -13850,7 +13871,7 @@
   },
   {
     "name": "Black-tailed prairie dog",
-    "votes": 49,
+    "votes": 50,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -14119,9 +14140,9 @@
   },
   {
     "name": "Sussex Chicken",
-    "votes": 18,
-    "scientificName": "",
-    "subspecificName": "",
+    "votes": 19,
+    "scientificName": "Gallus gallus domesticus",
+    "subspecificName": "Sussex Chicken",
     "habitatType": "Terrestrial",
     "animalCategory": "Birds",
     "isReturning": true
@@ -14172,7 +14193,7 @@
   },
   {
     "name": "Pronghorn antelope",
-    "votes": 61,
+    "votes": 62,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -14626,7 +14647,7 @@
   },
   {
     "name": "Jersey Cow",
-    "votes": 1,
+    "votes": 2,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -14653,7 +14674,7 @@
   },
   {
     "name": "Domestic Horse",
-    "votes": 14,
+    "votes": 15,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -14856,7 +14877,7 @@
   {
     "name": "Indo-Pacifc Bottlenose dolphin",
     "votes": 6,
-    "scientificName": "",
+    "scientificName": "Tursiops aduncus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -14865,8 +14886,8 @@
   {
     "name": "Maui dolphin",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Cephalorhynchus hectori",
+    "subspecificName": "maui",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -14981,7 +15002,7 @@
   },
   {
     "name": "Narwhal",
-    "votes": 26,
+    "votes": 27,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -15422,9 +15443,10 @@
   },
   {
     "name": "Tambaqui",
-    "votes": 15,
+    "votes": 16,
     "scientificName": "",
     "subspecificName": "",
+    "alternativeNames": ["Black Pacu"],
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -15476,7 +15498,7 @@
   },
   {
     "name": "Eastern gray squirrel",
-    "votes": 6,
+    "votes": 7,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -15808,7 +15830,7 @@
   },
   {
     "name": "Ochre sea star",
-    "votes": 1,
+    "votes": 2,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -16314,7 +16336,7 @@
   {
     "name": "Fin Whale",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Balaenoptera physalus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -16880,8 +16902,9 @@
   {
     "name": "Powderblue Surgeonfish",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Acanthurus leucosternon",
     "subspecificName": "",
+    "alternativeNames": ["Powderblue tang"],
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
     "isReturning": false
@@ -17895,7 +17918,7 @@
   {
     "name": "Atlantic Blue Tang",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Acanthurus coeruleus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
@@ -17969,9 +17992,10 @@
   },
   {
     "name": "Grey Whale",
-    "votes": 4,
-    "scientificName": "",
+    "votes": 5,
+    "scientificName": "Eschrichtius robustus",
     "subspecificName": "",
+    "alternativeNames": ["Gray whale"],
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -17979,7 +18003,7 @@
   {
     "name": "Blue whale",
     "votes": 9,
-    "scientificName": "",
+    "scientificName": "Balaenoptera musculus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -18195,10 +18219,12 @@
   {
     "name": "Crested partridge",
     "votes": 6,
-    "scientificName": "",
+    "scientificName": "Rollulus rouloul",
     "subspecificName": "",
     "alternativeNames": [
-      "Crested wood partridge"
+     "Crested wood partridge","roul-roul",
+     "red-crowned wood partridge", "green wood quail",
+     "green wood partridge"
     ],
     "habitatType": "Aviary",
     "animalCategory": "Birds",
@@ -19000,7 +19026,7 @@
   },
   {
     "name": "Temminck’s tragopan",
-    "votes": 1,
+    "votes": 2,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -19893,7 +19919,7 @@
   {
     "name": "Humpback Whale",
     "votes": 12,
-    "scientificName": "",
+    "scientificName": "Megaptera novaeangliae",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -19902,7 +19928,7 @@
   {
     "name": "Sperm Whale",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Physeter macrocephalus",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -19911,8 +19937,9 @@
   {
     "name": "Common minke whale",
     "votes": 5,
-    "scientificName": "",
+    "scientificName": "Balaenoptera acutorostrata",
     "subspecificName": "",
+    "alternativeNames": ["northern minke whale"],
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -20062,7 +20089,7 @@
   {
     "name": "Melon-headed whale",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Peponocephala electra",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20071,7 +20098,7 @@
   {
     "name": "Heaviside's Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Cephalorhynchus heavisidii",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20080,7 +20107,7 @@
   {
     "name": "Fraser's Dolphin",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Lagenodelphis hosei",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20089,8 +20116,8 @@
   {
     "name": "South Island Hector's dolphin",
     "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
+    "scientificName": "Cephalorhynchus hectori",
+    "subspecificName": "hectori",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -20098,7 +20125,7 @@
   {
     "name": "Indo-Pacific humpback dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Sousa chinensis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20107,7 +20134,7 @@
   {
     "name": "Hourglass Dolphin",
     "votes": 3,
-    "scientificName": "",
+    "scientificName": "Cephalorhynchus cruciger",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20116,7 +20143,7 @@
   {
     "name": "White-beaked Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Lagenorhynchus albirostris",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20125,7 +20152,7 @@
   {
     "name": "Burrunan Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Tursiops australis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20134,7 +20161,7 @@
   {
     "name": "Irrawaddy Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Orcaella brevirostris",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20143,7 +20170,7 @@
   {
     "name": "Peale's Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Cephalorhynchus australis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20152,7 +20179,7 @@
   {
     "name": "Chilean Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Cephalorhynchus eutropia",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20161,7 +20188,7 @@
   {
     "name": "Clymene Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Stenella clymene",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -20170,7 +20197,7 @@
   {
     "name": "Spinner Dolphin",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Stenella longirostris",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -21552,7 +21579,7 @@
   {
     "name": "Northern right whale dolphin",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Lissodelphis borealis",
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Mammals",
@@ -22415,7 +22442,7 @@
   },
   {
     "name": "Call duck",
-    "votes": 2,
+    "votes": 3,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -23698,7 +23725,7 @@
   },
   {
     "name": "Seba’s Short-Tailed Bat",
-    "votes": 4,
+    "votes": 5,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
