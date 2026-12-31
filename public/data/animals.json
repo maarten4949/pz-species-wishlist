@@ -733,7 +733,7 @@
   {
     "name": "North American river otter",
     "votes": 63,
-    "scientificName": "",
+    "scientificName": "Lontra canadensis",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -742,7 +742,7 @@
   {
     "name": "Southern river otter",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Lontra provocax",
     "subspecificName": "",
     "alternativeNames": [
       "South American river otter"
@@ -754,7 +754,7 @@
   {
     "name": "Spotted-necked otter",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Hydrictis maculicollis",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -763,7 +763,7 @@
   {
     "name": "Rakali",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Hydromys chrysogaster",
     "subspecificName": "",
     "alternativeNames": [
       "rabe",
@@ -785,7 +785,7 @@
   {
     "name": "western mountain coati",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Nasua narica",
     "subspecificName": "",
     "alternativeNames": [
       "western dwarf coati"
@@ -797,7 +797,7 @@
   {
     "name": "Yellow mongoose",
     "votes": 6,
-    "scientificName": "",
+    "scientificName": "Cynictis penicillata",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -806,7 +806,7 @@
   {
     "name": "Egyptian mongoose",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Herpestes ichneumon",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -815,7 +815,7 @@
   {
     "name": "White-tailed mongoose",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Ichneumia albicauda",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -824,7 +824,7 @@
   {
     "name": "Aye-Aye",
     "votes": 63,
-    "scientificName": "",
+    "scientificName": "Daubentonia madagascariensis",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -833,7 +833,7 @@
   {
     "name": "Silvery gibbon",
     "votes": 6,
-    "scientificName": "",
+    "scientificName": "Hylobates moloch",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -842,8 +842,13 @@
   {
     "name": "Silver langur",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Trachypithecus cristatus",
     "subspecificName": "",
+    "alternativeNames": [
+      "Silvery lutung",
+      "Silvered leaf monkey",
+      "Silvery langur"
+    ],
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -851,7 +856,7 @@
   {
     "name": "Dusky Langur",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Trachypithecus obscurus",
     "subspecificName": "",
     "alternativeNames": [
       "Dusky Leaf Monkey",
@@ -863,10 +868,70 @@
     "isReturning": false
   },
   {
+    "name": "East Javan langur",
+    "votes": 5,
+    "scientificName": "Trachypithecus auratus",
+    "subspecificName": "",
+    "alternativeNames": [
+      "Javan lutung"
+    ],
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Gee’s Golden Langur",
+    "votes": 1,
+    "scientificName": "Trachypithecus geei",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Francois langur",
+    "votes": 9,
+    "scientificName": "Trachypithecus francoisi",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Northern Plains grey langur",
+    "votes": 6,
+    "scientificName": "Semnopithecus entellus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Nilgiri Langur",
     "votes": 1,
-    "scientificName": "",
+    "scientificName": "Semnopithecus johnii",
     "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Hanuman langur",
+    "votes": 2,
+    "scientificName": "Semnopithecus entellus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Red-shanked douc",
+    "votes": 20,
+    "scientificName": "Pygathrix nemaeus",
+    "subspecificName": "",
+    "alternativeNames": [
+      "Red-shanked douc langur"
+    ],
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -874,7 +939,7 @@
   {
     "name": "Black Howler",
     "votes": 96,
-    "scientificName": "",
+    "scientificName": "Alouatta caraya",
     "subspecificName": "",
     "alternativeNames": [
       "black-and-gold howler",
@@ -888,7 +953,7 @@
   {
     "name": "Columbian red howler",
     "votes": 22,
-    "scientificName": "",
+    "scientificName": "Alouatta seniculus",
     "subspecificName": "",
     "alternativeNames": [
       "Colombian red howler",
@@ -901,7 +966,7 @@
   {
     "name": "Mantled guereza",
     "votes": 70,
-    "scientificName": "",
+    "scientificName": "Colobus guereza",
     "subspecificName": "",
     "alternativeNames": [
       "black-and-white colobus monkey"
@@ -913,7 +978,7 @@
   {
     "name": "Black lemur",
     "votes": 8,
-    "scientificName": "",
+    "scientificName": "Eulemur macaco",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -922,7 +987,7 @@
   {
     "name": "Blue eyed black lemur",
     "votes": 7,
-    "scientificName": "",
+    "scientificName": "Eulemur flavifrons",
     "subspecificName": "",
     "alternativeNames": [
       "Blue-eyed Black Lemur"
@@ -932,27 +997,9 @@
     "isReturning": false
   },
   {
-    "name": "Brown-mantled tamarin",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Common Squirrel monkey",
-    "votes": 92,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
     "name": "Crowned lemur",
     "votes": 4,
-    "scientificName": "",
+    "scientificName": "Eulemur coronatus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -961,7 +1008,7 @@
   {
     "name": "Mongoose lemur",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Eulemur mongoz",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -970,29 +1017,221 @@
   {
     "name": "Red-bellied Lemur",
     "votes": 2,
-    "scientificName": "",
+    "scientificName": "Eulemur rubriventer",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
+  },
+  {
+    "name": "White-headed lemur",
+    "votes": 1,
+    "scientificName": "Eulemur albifrons",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Brown lemur",
+    "votes": 4,
+    "scientificName": "Eulemur fulvus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Black-and-white ruffed lemur",
+    "votes": 32,
+    "scientificName": "Varecia variegata",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": true
+  },
+  {
+    "name": "Red ruffed lemur",
+    "votes": 52,
+    "scientificName": "Varecia rubra",
+    "subspecificName": "",
+    "alternativeNames": [
+      "Red-Ruffed Lemur"
+    ],
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": true
+  },
+  {
+    "name": "Alaotran gentle lemur",
+    "votes": 1,
+    "scientificName": "Hapalemur alaotrensis",
+    "subspecificName": "",
+    "alternativeNames": [
+      "Lac Alaotra bamboo lemur"
+    ],
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Mouse lemur",
+    "votes": 2,
+    "scientificName": "(Genus) Microcebus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Goodman's mouse lemur",
+    "votes": 1,
+    "scientificName": "(Genus) Microcebus",
+    "subspecificName": "lehilahytsara",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Fat-tailed Dwarf Lemur",
+    "votes": 1,
+    "scientificName": "Cheirogaleus medius",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Coquerel's Sifaka",
+    "votes": 41,
+    "scientificName": "Propithecus coquereli",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": true
   },
   {
     "name": "Diademed sifaka",
     "votes": 3,
-    "scientificName": "",
+    "scientificName": "Propithecus diadema",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
   },
   {
-    "name": "East Javan langur",
-    "votes": 5,
-    "scientificName": "",
+    "name": "Crowned sifaka",
+    "votes": 1,
+    "scientificName": "Propithecus coronatus",
     "subspecificName": "",
-    "alternativeNames": [
-      "Javan lutung"
-    ],
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Silky sifaka",
+    "votes": 1,
+    "scientificName": "Propithecus candidus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Common Squirrel monkey",
+    "votes": 92,
+    "scientificName": "Saimiri sciureus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Central American squirrel monkey",
+    "votes": 1,
+    "scientificName": "Saimiri oerstedii",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Bolivian squirrel monkey",
+    "votes": 3,
+    "scientificName": "Saimiri boliviensis",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Black-capped squirrel monkey",
+    "votes": 3,
+    "scientificName": "Saimiri boliviensis",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Ecuadorian Squirrel Monkey",
+    "votes": 1,
+    "scientificName": "Saimiri cassiquiarensis",
+    "subspecificName": "macrodon",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Humboldt's squirrel monkey",
+    "votes": 2,
+    "scientificName": "Saimiri cassiquiarensis",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Brown-mantled tamarin",
+    "votes": 1,
+    "scientificName": "Leontocebus fuscicollis",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Bearded emperor tamarin",
+    "votes": 1,
+    "scientificName": "Saguinus imperator",
+    "subspecificName": "subgrisescens",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Emperor tamarin",
+    "votes": 31,
+    "scientificName": "Saguinus imperator",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Cotton top tamarin",
+    "votes": 29,
+    "scientificName": "Saguinus oedipus",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
+    "name": "Golden-headed lion tamarin",
+    "votes": 3,
+    "scientificName": "Leontopithecus chrysomelas",
+    "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1032,16 +1271,7 @@
   {
     "name": "Gelada",
     "votes": 45,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Northern Plains grey langur",
-    "votes": 6,
-    "scientificName": "",
+    "scientificName": "Theropithecus gelada",
     "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
@@ -1098,63 +1328,6 @@
       "yellow-breasted capuchin",
       "buff-headed capuchin"
     ],
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Bearded emperor tamarin",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Emperor tamarin",
-    "votes": 31,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Red-shanked douc",
-    "votes": 20,
-    "scientificName": "",
-    "subspecificName": "",
-    "alternativeNames": [
-      "Red-shanked douc langur"
-    ],
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Hanuman langur",
-    "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Mouse lemur",
-    "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Goodman's mouse lemur",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -1842,33 +2015,6 @@
       "Northern lesser bushbaby",
       "Northern lesser galago"
     ],
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Central American squirrel monkey",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Bolivian squirrel monkey",
-    "votes": 3,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Cotton top tamarin",
-    "votes": 29,
-    "scientificName": "",
-    "subspecificName": "",
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": false
@@ -12883,54 +13029,6 @@
     "isReturning": true
   },
   {
-    "name": "Black-and-white ruffed lemur",
-    "votes": 32,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": true
-  },
-  {
-    "name": "Fat-tailed Dwarf Lemur",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "White-headed lemur",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Red ruffed lemur",
-    "votes": 52,
-    "scientificName": "",
-    "subspecificName": "",
-    "alternativeNames": [
-      "Red-Ruffed Lemur"
-    ],
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": true
-  },
-  {
-    "name": "Coquerel's Sifaka",
-    "votes": 41,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": true
-  },
-  {
     "name": "Aldabra giant tortoise",
     "votes": 12,
     "scientificName": "",
@@ -13558,15 +13656,6 @@
     "habitatType": "Terrestrial",
     "animalCategory": "Mammals",
     "isReturning": true
-  },
-  {
-    "name": "Ecuadorian Squirrel Monkey",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
   },
   {
     "name": "Lesula",
@@ -18095,15 +18184,6 @@
     "isReturning": true
   },
   {
-    "name": "Golden-headed lion tamarin",
-    "votes": 3,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
     "name": "Bald uakari",
     "votes": 6,
     "scientificName": "",
@@ -18700,15 +18780,6 @@
     "isReturning": false
   },
   {
-    "name": "Francois langur",
-    "votes": 9,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
     "name": "Shingleback skink",
     "votes": 3,
     "scientificName": "",
@@ -18846,15 +18917,6 @@
     "subspecificName": "",
     "habitatType": "Aviary",
     "animalCategory": "Birds",
-    "isReturning": false
-  },
-  {
-    "name": "Brown lemur",
-    "votes": 4,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
     "isReturning": false
   },
   {
@@ -20676,24 +20738,6 @@
     "isReturning": false
   },
   {
-    "name": "Crowned sifaka",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Silky sifaka",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
     "name": "Sunda flying lemur",
     "votes": 3,
     "scientificName": "",
@@ -21794,15 +21838,6 @@
     "isReturning": false
   },
   {
-    "name": "Humboldt's squirrel monkey",
-    "votes": 2,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
     "name": "Black-headed weaver",
     "votes": 2,
     "scientificName": "",
@@ -22093,15 +22128,6 @@
     "isReturning": false
   },
   {
-    "name": "Black-capped squirrel monkey",
-    "votes": 3,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
     "name": "Common wallaroo",
     "votes": 1,
     "scientificName": "",
@@ -22228,15 +22254,6 @@
     "subspecificName": "",
     "habitatType": "Aquarium",
     "animalCategory": "Fish",
-    "isReturning": false
-  },
-  {
-    "name": "Gee’s Golden Langur",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
     "isReturning": false
   },
   {
@@ -23861,15 +23878,6 @@
   },
   {
     "name": "Sunda Stink-badger",
-    "votes": 1,
-    "scientificName": "",
-    "subspecificName": "",
-    "habitatType": "Terrestrial",
-    "animalCategory": "Mammals",
-    "isReturning": false
-  },
-  {
-    "name": "Alaotran gentle lemur",
     "votes": 1,
     "scientificName": "",
     "subspecificName": "",
