@@ -732,7 +732,7 @@
   },
   {
     "name": "North American river otter",
-    "votes": 62,
+    "votes": 63,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -873,7 +873,7 @@
   },
   {
     "name": "Black Howler",
-    "votes": 95,
+    "votes": 96,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -942,7 +942,7 @@
   },
   {
     "name": "Common Squirrel monkey",
-    "votes": 91,
+    "votes": 92,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -1017,7 +1017,7 @@
   },
   {
     "name": "Geoffroy's spider monkey",
-    "votes": 65,
+    "votes": 66,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -1122,7 +1122,7 @@
   },
   {
     "name": "Red-shanked douc",
-    "votes": 19,
+    "votes": 20,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -3027,7 +3027,7 @@
   },
   {
     "name": "Giant manta ray",
-    "votes": 124,
+    "votes": 125,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -3461,7 +3461,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 242,
+    "votes": 243,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3755,7 +3755,7 @@
   },
   {
     "name": "European eel",
-    "votes": 3,
+    "votes": 4,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -4249,7 +4249,7 @@
   },
   {
     "name": "Great Barracuda",
-    "votes": 27,
+    "votes": 28,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -4480,7 +4480,7 @@
   },
   {
     "name": "Yellow boxfish",
-    "votes": 2,
+    "votes": 3,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -7078,7 +7078,7 @@
   },
   {
     "name": "Panther chameleon",
-    "votes": 70,
+    "votes": 71,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -7898,7 +7898,7 @@
   },
   {
     "name": "Snowy Owl",
-    "votes": 173,
+    "votes": 174,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8545,7 +8545,7 @@
   },
   {
     "name": "Grey-crowned crane",
-    "votes": 125,
+    "votes": 126,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -8648,7 +8648,7 @@
   },
   {
     "name": "Great white pelican",
-    "votes": 91,
+    "votes": 92,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8859,7 +8859,7 @@
   },
   {
     "name": "Kea",
-    "votes": 54,
+    "votes": 55,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -9054,7 +9054,7 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 68,
+    "votes": 69,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -9067,7 +9067,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 259,
+    "votes": 260,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -10870,7 +10870,7 @@
   },
   {
     "name": "California sea lion",
-    "votes": 263,
+    "votes": 264,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11348,7 +11348,7 @@
   },
   {
     "name": "Fennec fox",
-    "votes": 128,
+    "votes": 129,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11478,7 +11478,7 @@
   },
   {
     "name": "Koala",
-    "votes": 217,
+    "votes": 218,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11496,7 +11496,7 @@
   },
   {
     "name": "Mandrill",
-    "votes": 96,
+    "votes": 97,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11607,7 +11607,7 @@
   },
   {
     "name": "Pygmy hippopotamus",
-    "votes": 113,
+    "votes": 114,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11914,7 +11914,7 @@
   },
   {
     "name": "North Island brown kiwi",
-    "votes": 78,
+    "votes": 80,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -11989,7 +11989,7 @@
   },
   {
     "name": "Quokka",
-    "votes": 61,
+    "votes": 62,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -13085,6 +13085,16 @@
     "isReturning": false
   },
   {
+    "name": "Red scorpionfish",
+    "votes": 1,
+    "scientificName": "",
+    "subspecificName": "",
+    "alternativeNames": ["Largescaled scorpionfish", "Bigscale scorpionfish"],
+    "habitatType": "Exhibit",
+    "animalCategory": "Fish",
+    "isReturning": false
+  },
+  {
     "name": "Peacock Bass",
     "votes": 7,
     "scientificName": "",
@@ -13970,7 +13980,7 @@
   },
   {
     "name": "Little penguin",
-    "votes": 80,
+    "votes": 81,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -17008,7 +17018,7 @@
   },
   {
     "name": "Resplendent quetzal",
-    "votes": 38,
+    "votes": 39,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -21359,7 +21369,7 @@
   },
   {
     "name": "Nudibranch",
-    "votes": 5,
+    "votes": 6,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
