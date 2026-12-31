@@ -115,7 +115,7 @@
   },
   {
     "name": "Jaguar",
-    "votes": 260,
+    "votes": 261,
     "scientificName": "Panthera onca",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -3492,7 +3492,7 @@
   },
   {
     "name": "Arapaima",
-    "votes": 216,
+    "votes": 217,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3564,7 +3564,7 @@
   },
   {
     "name": "Cardinal tetra",
-    "votes": 5,
+    "votes": 6,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3908,7 +3908,7 @@
   },
   {
     "name": "Red bellied piranha",
-    "votes": 162,
+    "votes": 163,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -5731,7 +5731,7 @@
   },
   {
     "name": "Orchid mantis",
-    "votes": 19,
+    "votes": 20,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -6108,7 +6108,7 @@
   },
   {
     "name": "Common seahorse",
-    "votes": 19,
+    "votes": 20,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -6973,7 +6973,7 @@
   },
   {
     "name": "King cobra",
-    "votes": 98,
+    "votes": 99,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -7715,7 +7715,7 @@
   },
   {
     "name": "Bearded vulture",
-    "votes": 79,
+    "votes": 80,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -7961,7 +7961,7 @@
   },
   {
     "name": "Bald eagle",
-    "votes": 181,
+    "votes": 182,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -7979,7 +7979,7 @@
   },
   {
     "name": "Harpy eagle",
-    "votes": 150,
+    "votes": 151,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8272,7 +8272,7 @@
   },
   {
     "name": "White-faced whistling-duck",
-    "votes": 32,
+    "votes": 33,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8491,7 +8491,7 @@
   },
   {
     "name": "Scarlet ibis",
-    "votes": 177,
+    "votes": 178,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8639,7 +8639,7 @@
   },
   {
     "name": "European white stork",
-    "votes": 48,
+    "votes": 49,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8929,7 +8929,7 @@
   },
   {
     "name": "Palm cockatoo",
-    "votes": 54,
+    "votes": 55,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -8938,7 +8938,7 @@
   },
   {
     "name": "White Cockatoo",
-    "votes": 4,
+    "votes": 5,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -9054,7 +9054,7 @@
   },
   {
     "name": "Spix's macaw",
-    "votes": 67,
+    "votes": 68,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -9067,7 +9067,7 @@
   },
   {
     "name": "Scarlet macaw",
-    "votes": 258,
+    "votes": 259,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -9140,6 +9140,15 @@
       "lilac-crowned parrot",
       "Finsch's parrot"
     ],
+    "habitatType": "Aviary",
+    "animalCategory": "Birds",
+    "isReturning": false
+  },
+  {
+    "name": "Saint Vincent amazon",
+    "votes": 1,
+    "scientificName": "",
+    "subspecificName": "",
     "habitatType": "Aviary",
     "animalCategory": "Birds",
     "isReturning": false
@@ -9897,7 +9906,7 @@
   },
   {
     "name": "Southern ground hornbill",
-    "votes": 45,
+    "votes": 46,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -9924,7 +9933,7 @@
   },
   {
     "name": "Victoria crowned pigeon",
-    "votes": 112,
+    "votes": 113,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -10278,7 +10287,7 @@
   },
   {
     "name": "Mallard",
-    "votes": 60,
+    "votes": 61,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -10368,7 +10377,7 @@
   },
   {
     "name": "Galah cockatoo",
-    "votes": 21,
+    "votes": 22,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -10437,7 +10446,7 @@
   },
   {
     "name": "Golden parakeet",
-    "votes": 1,
+    "votes": 2,
     "scientificName": "",
     "subspecificName": "",
     "alternativeNames": [
@@ -11077,7 +11086,7 @@
   },
   {
     "name": "Indian Peafowl",
-    "votes": 170,
+    "votes": 171,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -11469,7 +11478,7 @@
   },
   {
     "name": "Koala",
-    "votes": 216,
+    "votes": 217,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -12875,7 +12884,7 @@
   },
   {
     "name": "Black-and-white ruffed lemur",
-    "votes": 31,
+    "votes": 32,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -13323,7 +13332,7 @@
   },
   {
     "name": "Keel-billed toucan",
-    "votes": 7,
+    "votes": 8,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -15714,7 +15723,7 @@
   },
   {
     "name": "Praying Mantis",
-    "votes": 4,
+    "votes": 5,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -16999,7 +17008,7 @@
   },
   {
     "name": "Resplendent quetzal",
-    "votes": 37,
+    "votes": 38,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -17983,7 +17992,7 @@
   },
   {
     "name": "Bluestreak Cleaner Wrasse",
-    "votes": 2,
+    "votes": 3,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
