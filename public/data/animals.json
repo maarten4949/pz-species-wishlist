@@ -193,7 +193,7 @@
   },
   {
     "name": "Asiatic lion",
-    "votes": 13,
+    "votes": 14,
     "scientificName": "Panthera leo",
     "subspecificName": "leo",
     "habitatType": "Terrestrial",
@@ -289,7 +289,7 @@
   },
   {
     "name": "Walrus",
-    "votes": 200,
+    "votes": 201,
     "scientificName": "Odobenus rosmarus",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -538,7 +538,7 @@
   },
   {
     "name": "Banded mongoose",
-    "votes": 11,
+    "votes": 12,
     "scientificName": "Mungos mungo",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -1040,7 +1040,7 @@
   },
   {
     "name": "Northern Plains grey langur",
-    "votes": 5,
+    "votes": 6,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -1778,7 +1778,7 @@
   },
   {
     "name": "African Forest Elephant",
-    "votes": 7,
+    "votes": 8,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -2026,7 +2026,7 @@
   },
   {
     "name": "Vervet monkey",
-    "votes": 7,
+    "votes": 8,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -2693,7 +2693,7 @@
   },
   {
     "name": "Nile crocodile",
-    "votes": 85,
+    "votes": 86,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -3170,7 +3170,7 @@
   },
   {
     "name": "Leatherback sea turtle",
-    "votes": 23,
+    "votes": 24,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -3461,7 +3461,7 @@
   },
   {
     "name": "Whale shark",
-    "votes": 241,
+    "votes": 242,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aquarium",
@@ -5668,7 +5668,7 @@
   },
   {
     "name": "Hairy-headed leafcutter ant",
-    "votes": 21,
+    "votes": 22,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -7273,7 +7273,7 @@
   },
   {
     "name": "Indian Python",
-    "votes": 1,
+    "votes": 2,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -7354,7 +7354,7 @@
   },
   {
     "name": "Jackson's chameleon",
-    "votes": 20,
+    "votes": 21,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Exhibit",
@@ -8630,7 +8630,7 @@
   },
   {
     "name": "Marabou stork",
-    "votes": 52,
+    "votes": 53,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -10131,7 +10131,7 @@
   },
   {
     "name": "Ruppell's vulture",
-    "votes": 1,
+    "votes": 2,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -11403,7 +11403,7 @@
   },
   {
     "name": "King penguin",
-    "votes": 119,
+    "votes": 120,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -12301,7 +12301,7 @@
   },
   {
     "name": "Topi",
-    "votes": 6,
+    "votes": 7,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -13275,7 +13275,7 @@
   },
   {
     "name": "Hamadryas baboon",
-    "votes": 68,
+    "votes": 69,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -15368,7 +15368,7 @@
   },
   {
     "name": "Vulturine Guinea Fowl",
-    "votes": 5,
+    "votes": 6,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -17223,6 +17223,15 @@
     "isReturning": false
   },
   {
+    "name": "African Rhinoceros Beetle",
+    "votes": 1,
+    "scientificName": "Oryctes monoceros",
+    "subspecificName": "",
+    "habitatType": "Exhibit",
+    "animalCategory": "Invertebrates",
+    "isReturning": false
+  },
+  {
     "name": "Satanic Leaf-Tailed Gecko",
     "votes": 3,
     "scientificName": "",
@@ -18840,7 +18849,7 @@
   },
   {
     "name": "Red-billed hornbill",
-    "votes": 2,
+    "votes": 3,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -20222,6 +20231,15 @@
     "isReturning": false
   },
   {
+    "name": "Plains Pocket Gopher",
+    "votes": 1,
+    "scientificName": "Geomys bursarius",
+    "subspecificName": "",
+    "habitatType": "Terrestrial",
+    "animalCategory": "Mammals",
+    "isReturning": false
+  },
+  {
     "name": "Antarctic Fur Seal",
     "votes": 2,
     "scientificName": "",
@@ -21206,7 +21224,7 @@
   },
   {
     "name": "Indian Wolf",
-    "votes": 2,
+    "votes": 3,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
@@ -22881,7 +22899,7 @@
   },
   {
     "name": "Yellow billed stork",
-    "votes": 2,
+    "votes": 3,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Aviary",
@@ -23815,7 +23833,7 @@
   },
   {
     "name": "Indian leopard",
-    "votes": 6,
+    "votes": 7,
     "scientificName": "",
     "subspecificName": "",
     "habitatType": "Terrestrial",
